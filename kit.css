@@ -89,3 +89,9 @@ body.kit { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; background
   .kit-back { font-size: 14px; white-space: nowrap; }
 }
 .kit-why { margin: -8px 0 24px; padding: 14px 18px; border-left: 4px solid #7B5CF0; background: #F4F1FE; border-radius: 0 12px 12px 0; font-size: 16px; color: #3C4043; max-width: 820px; }
+.kit-drive { padding: 18px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECEDEF; }
+.kit-drive p { margin: 0 0 12px; font-size: 15px; color: #3C4043; }
+.kit-drive .kit-drive-name { font-weight: 800; color: #1A1A1A; font-size: 16px; }
+.kit-btn-out { display: inline-flex; background: #FFFFFF; color: #2F6FDF !important; border: 2px solid #2F6FDF; box-shadow: none; }
+.kit-btn-out:hover { background: #EEF3FD; }
+.kit-left { text-align: left; }
