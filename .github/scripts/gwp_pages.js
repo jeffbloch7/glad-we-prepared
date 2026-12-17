@@ -94,7 +94,7 @@ function head({ title, desc, canonical, depth, type, ld }) {
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${up}prepared.css?v=5">
+  <link rel="stylesheet" href="${up}prepared.css?v=6">
   <link rel="stylesheet" href="${up}ai.css?v=1">
   <link rel="stylesheet" href="${up}guides.css?v=1">
   <script type="application/ld+json">${json(ld)}</script>
@@ -128,6 +128,7 @@ function foot(depth) {
   var p = document.getElementById('gd-print'); if (p) p.addEventListener('click', function () { window.print(); });
 })();
 </script>
+<a class="gwp-kit-fab" href="${up}kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
 </body>
 </html>
 `;
