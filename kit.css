@@ -95,3 +95,5 @@ body.kit { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; background
 .kit-btn-out { display: inline-flex; background: #FFFFFF; color: #2F6FDF !important; border: 2px solid #2F6FDF; box-shadow: none; }
 .kit-btn-out:hover { background: #EEF3FD; }
 .kit-left { text-align: left; }
+.kit-btn-add { display: flex; margin-top: 10px; }
+.kit-btn-add[hidden] { display: none; }

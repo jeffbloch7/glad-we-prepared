@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="prepared.css?v=6">
-  <link rel="stylesheet" href="kit.css?v=3">
+  <link rel="stylesheet" href="kit.css?v=4">
 </head>
 <body class="kit">
 <header class="kit-header">
@@ -52,8 +52,9 @@
         </label>
 
         <p class="kit-total" id="total">Today: <strong>$129</strong></p>
-        <a class="kit-btn" id="buy-btn" href="#">Reserve my kit</a>
-        <p class="kit-fine">Pre-order: your download arrives in January 2027. We'll email you a secure payment link to complete your order.</p>
+        <a class="kit-btn" id="buy-btn" href="#">Get the kit: $129</a>
+        <a class="kit-btn kit-btn-sm kit-btn-out kit-btn-add" id="monthly-btn" href="#" hidden>Then add Monthly Updates: $10/month</a>
+        <p class="kit-fine" id="buy-note">Instant download through Gumroad. The "Setup night" and "Fill your drive" guides arrive in January 2027 as a free update.</p>
         <p class="kit-gift"><a href="#" id="gift-btn">Buying it for parents or family? Send it as a gift</a></p>
       </aside>
     </div>
@@ -177,7 +178,8 @@
 <script>
 (function () {
   // Where the buy button goes. Swap in the Gumroad product link once it exists.
-  var BUY_URL = '';
+  var BUY_URL = 'https://jeffbloch.gumroad.com/l/edhvps';
+  var MONTHLY_URL = 'https://jeffbloch.gumroad.com/l/hxrjbl';
   var CONTACT = 'contact@gladweprepared.com';
   var LAUNCH_ENDS = new Date('2027-02-01T00:00:00');
   // Amazon Associates tag. When set, the drive link earns a commission and shows the disclosure.
@@ -192,9 +194,12 @@
   }
   function update() {
     var monthly = addon.checked;
-    total.innerHTML = 'Today: <strong>$129</strong>' + (monthly ? ' <span>then $10/month for updates</span>' : '');
+    total.innerHTML = monthly ? 'Today: <strong>$139</strong> <span>($129 kit + first month of updates, then $10/month)</span>' : 'Today: <strong>$129</strong>';
+    var mb = document.getElementById('monthly-btn');
     if (BUY_URL) {
-      buyBtn.href = BUY_URL + (monthly ? (BUY_URL.indexOf('?') < 0 ? '?' : '&') + 'monthly=1' : '');
+      buyBtn.href = BUY_URL;
+      mb.href = MONTHLY_URL;
+      mb.hidden = !monthly;
     } else {
       buyBtn.href = mail('Reserve my Complete Prep Kit',
         'Hi,\n\nPlease reserve a Complete Prep Kit for me at the $129 launch price.\n\n' +
@@ -202,7 +207,8 @@
         'Devices we use (iPhone, Android, Windows, Mac):\n\nThanks!');
     }
   }
-  giftBtn.href = mail('Complete Prep Kit as a gift',
+  if (BUY_URL) { giftBtn.href = BUY_URL; giftBtn.textContent = 'Buying it for family? Choose "Give as a gift" at checkout'; }
+  else giftBtn.href = mail('Complete Prep Kit as a gift',
     'Hi,\n\nI would like to send a Complete Prep Kit as a gift.\n\nRecipient name:\nRecipient email:\nA short note to include:\n\nThanks!');
   if (AMAZON_TAG) {
     var dl = document.getElementById('drive-link');
