@@ -88,3 +88,4 @@ body.kit { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; background
   .kit-brand { font-size: 17px; white-space: nowrap; }
   .kit-back { font-size: 14px; white-space: nowrap; }
 }
+.kit-why { margin: -8px 0 24px; padding: 14px 18px; border-left: 4px solid #7B5CF0; background: #F4F1FE; border-radius: 0 12px 12px 0; font-size: 16px; color: #3C4043; max-width: 820px; }
