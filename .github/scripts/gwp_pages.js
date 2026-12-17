@@ -237,7 +237,7 @@ ${groups.map(([name, gs]) => `  <section class="ai-card">
 }
 
 function sitemap(data) {
-  const pages = ['', 'guides/', 'ai.html', 'news.html', 'about.html', 'privacy.html']
+  const pages = ['', 'guides/', 'kit.html', 'ai.html', 'news.html', 'about.html', 'privacy.html']
     .concat(data.GUIDES.map((g) => `guides/${slugOf(g)}.html`));
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -262,6 +262,7 @@ ${data.GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${slugOf(g)}.html): ${g.
 - [All guides by situation](${SITE}/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
 - [AI or not AI](${SITE}/ai.html): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
 - [AI news and AI Fear Index](${SITE}/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
+- [Complete Prep Kit](${SITE}/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](${SITE}/about.html): how the advice is chosen and checked.
 `;
 }

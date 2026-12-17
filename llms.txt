@@ -37,4 +37,5 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 - [All guides by situation](https://gladweprepared.com/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
 - [AI or not AI](https://gladweprepared.com/ai.html): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
 - [AI news and AI Fear Index](https://gladweprepared.com/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
+- [Complete Prep Kit](https://gladweprepared.com/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](https://gladweprepared.com/about.html): how the advice is chosen and checked.
