@@ -19,6 +19,7 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 - [Earthquake: what to do during and after](https://gladweprepared.com/guides/earthquake-what-to-do.html): Drop, cover and hold on, then stay safe through aftershocks.
 - [When cards and ATMs stop working](https://gladweprepared.com/guides/cards-and-atms-not-working.html): Keep a little cash, keep key papers handy, and know who to call.
 - [Stay in touch when phones and internet are down](https://gladweprepared.com/guides/stay-in-touch-when-phones-are-down.html): Text instead of calling, save your battery, and have a backup plan on paper.
+- [Keep all of Wikipedia on your phone or laptop, offline](https://gladweprepared.com/guides/keep-wikipedia-offline.html): Download Wikipedia once with the free Kiwix app, then look things up with no internet at all.
 - [Stay cool when the air conditioning is out](https://gladweprepared.com/guides/stay-cool-without-air-conditioning.html): Find cool air, drink water, and know the signs of heat stroke.
 - [Protect your lungs from wildfire smoke](https://gladweprepared.com/guides/wildfire-smoke-protect-your-lungs.html): Check the air, make one clean room, and use the right mask.
 - [Lock your credit at all 3 credit bureaus](https://gladweprepared.com/guides/freeze-your-credit-all-3-bureaus.html): A free credit freeze stops strangers from opening accounts in your name.
