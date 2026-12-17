@@ -53,7 +53,11 @@ const SLUGS = {
   scammed: 'money-stolen-online-what-to-do',
   locked: 'locked-out-of-email-or-social-media',
   travel: 'disaster-while-traveling',
-  wikipedia: 'keep-wikipedia-offline'
+  wikipedia: 'keep-wikipedia-offline',
+  cell: 'cell-phone-service-down',
+  pharmacy: 'cyberattack-pharmacy-doctor-hospital',
+  appsdown: 'apps-websites-cloud-services-down',
+  backup: 'back-up-files-ransomware'
 };
 
 function loadData() {
@@ -209,11 +213,11 @@ ${fact ? `    <aside class="ai-card gd-fact" aria-label="This happened before">
 
 function guideIndex(data, bySlug) {
   const url = `${SITE}/guides/`;
-  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'How-to guides for power outages, storms and shortages', url,
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'How-to guides for cyberattacks, tech outages, power outages and storms', url,
     hasPart: data.GUIDES.map((g) => ({ '@type': 'Article', headline: g.title, url: `${SITE}/guides/${slugOf(g)}.html` })) };
   const groups = data.SITS.filter((s) => s[0] !== 'all').map((s) => [s[1], data.GUIDES.filter((g) => g.sits.includes(s[0]))]).filter((x) => x[1].length);
-  return head({ title: 'How-to guides for outages, storms and shortages | Glad We Prepared', desc: `${data.GUIDES.length} short, sourced guides: what to do first, then step by step. Power outages, winter storms, tornadoes, earthquakes, floods, heat, smoke, scams and more.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
-  <h1 class="gd-title">Step-by-step how-tos: for natural or cyber disasters</h1>
+  return head({ title: 'How-to guides for cyberattacks, outages and storms | Glad We Prepared', desc: `${data.GUIDES.length} short, sourced guides: what to do first, then step by step. Cyberattacks, card, phone and internet outages, scams, power outages, storms and more.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  <h1 class="gd-title">Step-by-step how-tos: for cyber or natural disasters</h1>
   <p class="ai-lead gd-lead">Each guide starts with what to do right now, then the steps, with sources from the CDC, FEMA, Ready.gov and other official agencies.</p>
   <section class="ai-card">
     <h2>All ${data.GUIDES.length} guides</h2>
@@ -244,7 +248,7 @@ ${pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${p === 'news.html' ?
 function llms(data) {
   return `# Glad We Prepared
 
-> Free, plain-language preparedness guides for the U.S. public: what to do first, then step by step, when the systems we all rely on falter (long power outages, winter storms, tornadoes, earthquakes, floods, heat, wildfire smoke, bank or internet outages, scams and identity theft). Every guide cites official sources such as the CDC, FEMA, Ready.gov, EPA, CPSC, FTC and the U.S. State Department. Tone: calm and practical. "Small steps. Less worry."
+> Free, plain-language preparedness guides for the U.S. public: what to do first, then step by step, when the systems we all rely on are hacked or fail. Cyber disasters come first: cyberattacks on pharmacies, hospitals and stores, card, bank and payment app outages, cell phone and internet failures, cloud outages, ransomware, scams and identity theft. Also long power outages, winter storms, tornadoes, earthquakes, floods, heat and wildfire smoke. Every guide cites official sources such as the CDC, FEMA, Ready.gov, FBI, CISA, FCC, FTC and the U.S. State Department. Tone: calm and practical. "Small steps. Less worry."
 
 Each guide opens with a "Do this now" list, then detailed steps, safety warnings, a short historical example and its sources. Facts checked ${CHECKED}. No accounts and no personal data collected.
 
@@ -254,7 +258,7 @@ ${data.GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${slugOf(g)}.html): ${g.
 
 ## Other sections
 
-- [All guides by situation](${SITE}/guides/): guides grouped by power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke, bank or internet outage, scams and travel.
+- [All guides by situation](${SITE}/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
 - [AI or not AI](${SITE}/ai.html): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
 - [AI news and AI Fear Index](${SITE}/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
 - [About Glad We Prepared](${SITE}/about.html): how the advice is chosen and checked.
@@ -276,7 +280,7 @@ ${body}
   fs.writeFileSync(path.join(ROOT, file), html);
 }
 
-const ABOUT = `  <p class="ai-lead gd-lead">Glad We Prepared is a free, calm, practical guide to getting ready for the disruptions that really happen: long power outages, winter storms, tornadoes, earthquakes, floods, heat waves, wildfire smoke, bank or internet outages, scams and identity theft.</p>
+const ABOUT = `  <p class="ai-lead gd-lead">Glad We Prepared is a free, calm, practical guide to getting ready for the disruptions that really happen. Today that increasingly means cyber disasters: cyberattacks on pharmacies, hospitals and stores, card, bank, phone and internet outages, ransomware, scams and identity theft. It also covers long power outages, winter storms, tornadoes, earthquakes, floods, heat waves and wildfire smoke.</p>
   <section class="ai-card">
     <h2>Why it exists</h2>
     <p>Most preparedness advice online is either too thin ("have a kit") or too frightening. We wanted something in between: small, sensible steps that help in everyday emergencies, explained in plain language, without fear or sales pressure. Most preparation never gets used, and that is a good thing.</p>
@@ -292,7 +296,7 @@ const ABOUT = `  <p class="ai-lead gd-lead">Glad We Prepared is a free, calm, pr
   </section>
   <section class="ai-card">
     <h2>How we keep it accurate</h2>
-    <p>Facts are checked against the linked sources and re-checked regularly. Each page shows when it was last checked. If you spot a mistake or something out of date, please <a href="mailto:jeff@assistantready.com?subject=Glad%20We%20Prepared%20correction">tell us</a> and we will fix it.</p>
+    <p>Facts are checked against the linked sources and re-checked regularly. Each page shows when it was last checked. If you spot a mistake or something out of date, please <a href="mailto:contact@gladweprepared.com?subject=Glad%20We%20Prepared%20correction">tell us</a> and we will fix it.</p>
   </section>
   <section class="ai-card">
     <h2>Not professional advice</h2>
