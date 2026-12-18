@@ -1,7 +1,151 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-17T20:57Z",
+ "updated": "2026-12-18T16:39Z",
  "news": [
+  {
+   "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-18T16:33Z",
+   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-18T16:00Z",
+   "summary": "The feature is powered by a new model called GPT-Live-1.2",
+   "tag": "AI"
+  },
+  {
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "outlet": "Wired",
+   "date": "2026-12-18T16:00Z",
+   "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "outlet": "The Guardian",
+   "date": "2026-12-18T14:57Z",
+   "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+   "outlet": "The Guardian",
+   "date": "2026-12-18T14:00Z",
+   "summary": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading...",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "outlet": "The Verge",
+   "date": "2026-12-18T13:00Z",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to…",
+   "tag": "AI"
+  },
+  {
+   "title": "Doctors fear AI could hurt patients, but they’re still training it",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-18T12:51Z",
+   "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence…",
+   "tag": "AI"
+  },
+  {
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "outlet": "Wired",
+   "date": "2026-12-18T12:00Z",
+   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+   "tag": "AI"
+  },
+  {
+   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+   "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+   "outlet": "Wired",
+   "date": "2026-12-18T11:00Z",
+   "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+   "tag": "AI"
+  },
+  {
+   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+   "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+   "outlet": "Wired",
+   "date": "2026-12-18T10:30Z",
+   "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
+   "tag": "AI"
+  },
+  {
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "outlet": "The Guardian",
+   "date": "2026-12-18T09:00Z",
+   "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an…",
+   "tag": "AI"
+  },
+  {
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "outlet": "The Guardian",
+   "date": "2026-12-18T08:22Z",
+   "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect…",
+   "tag": "Safety"
+  },
+  {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-18T07:06Z",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "tag": "AI"
+  },
+  {
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "outlet": "The Verge",
+   "date": "2026-12-18T02:01Z",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
+   "tag": "AI"
+  },
+  {
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-18T01:32Z",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "tag": "AI"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-17T22:16Z",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-17T21:45Z",
+   "summary": "OpenAI canceled plans to unveil the gadget this year.",
+   "tag": "AI"
+  },
+  {
+   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+   "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+   "outlet": "Wired",
+   "date": "2026-12-17T21:19Z",
+   "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+   "tag": "AI"
+  },
   {
    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
@@ -83,14 +227,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
-   "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T16:59Z",
-   "summary": "Suggestions for improving your wellbeing are more plentiful than ever – and some may even be on to something Every year, the wellness industry churns out new products and practices that it claims are finally – finally! – the real secret to being well…",
-   "tag": "AI"
-  },
-  {
    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
    "outlet": "TechCrunch",
@@ -107,27 +243,19 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "url": "https://therecord.media/google-ai-overview-ftc",
-   "outlet": "The Record",
-   "date": "2026-12-17T14:30Z",
-   "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
-   "tag": "AI"
-  },
-  {
-   "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T14:00Z",
-   "summary": "Amid the clamour of cyber-attacks and international AI disruption, even the sounds of Test cricket and the siren call of a comfy beach can’t invoke the usual year’s end torpor Ever since the researchers at Anthropic warned a few months back that artificial…",
-   "tag": "Safety"
-  },
-  {
    "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
    "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
    "outlet": "The Guardian",
    "date": "2026-12-17T14:00Z",
    "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called…",
+   "tag": "AI"
+  },
+  {
+   "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+   "outlet": "The Guardian",
+   "date": "2026-12-17T14:00Z",
+   "summary": "It’s harder than ever to stop running through scenarios. I don’t want to read the next chapter of this narrative Ever since the researchers at Anthropic warned a few months back that artificial intelligence could kill all humans within a decade, I’ve probably…",
    "tag": "AI"
   },
   {
@@ -147,68 +275,12 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T12:02Z",
-   "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son…",
-   "tag": "AI"
-  },
-  {
-   "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T12:00Z",
-   "summary": "The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose The solution to our high-stakes battles over AI and copyright is expanding beyond an all-or-nothing framework of fair use, instead looking to one…",
-   "tag": "AI"
-  },
-  {
-   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "outlet": "Wired",
-   "date": "2026-12-17T11:45Z",
-   "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-   "tag": "AI"
-  },
-  {
-   "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-   "outlet": "Wired",
-   "date": "2026-12-17T10:00Z",
-   "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-   "tag": "AI"
-  },
-  {
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "outlet": "MIT Technology Review",
    "date": "2026-12-17T09:40Z",
    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a…",
    "tag": "Safety"
-  },
-  {
-   "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T08:36Z",
-   "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high…",
-   "tag": "AI"
-  },
-  {
-   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-   "outlet": "The Guardian",
-   "date": "2026-12-17T06:00Z",
-   "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen…",
-   "tag": "AI"
-  },
-  {
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T04:53Z",
-   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "tag": "AI"
   },
   {
    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -224,38 +296,6 @@ window.GWP_NEWS = {
    "outlet": "BBC News",
    "date": "2026-12-17T01:19Z",
    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "tag": "AI"
-  },
-  {
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T01:09Z",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "tag": "AI"
-  },
-  {
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T00:21Z",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-   "tag": "AI"
-  },
-  {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-16T21:15Z",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "tag": "AI"
-  },
-  {
-   "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-   "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-   "outlet": "Wired",
-   "date": "2026-12-16T20:45Z",
-   "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
    "tag": "AI"
   },
   {
@@ -280,46 +320,6 @@ window.GWP_NEWS = {
    "outlet": "The Verge",
    "date": "2026-12-16T18:20Z",
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that…",
-   "tag": "AI"
-  },
-  {
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-16T17:49Z",
-   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "outlet": "The Verge",
-   "date": "2026-12-16T16:33Z",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually…",
-   "tag": "AI"
-  },
-  {
-   "title": "Photoshop and Lightroom will let you disable generative AI",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "outlet": "The Verge",
-   "date": "2026-12-16T15:45Z",
-   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with…",
-   "tag": "AI"
-  },
-  {
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-16T13:30Z",
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key…",
-   "tag": "AI"
-  },
-  {
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-16T13:00Z",
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
    "tag": "AI"
   }
  ],
