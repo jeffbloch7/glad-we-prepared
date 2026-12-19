@@ -36,3 +36,8 @@ section[tabindex="-1"]:focus, nav[tabindex="-1"]:focus { outline: none; }
 .gwp-kit-fab:hover { background: #E5A42A; }
 body:has(.gwp-kit-fab) { padding-bottom: 72px; }
 @media print { .gwp-kit-fab { display: none !important; } }
+/* "It already happens" stat tiles: swipe sideways on phones instead of stacking. */
+@media (max-width: 700px) {
+  .gwp-stats { flex-wrap: nowrap !important; justify-content: flex-start !important; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px !important; margin: 0 -24px !important; padding-left: 24px !important; padding-right: 24px !important; }
+  .gwp-stats > li { flex: 0 0 78% !important; scroll-snap-align: start; }
+}

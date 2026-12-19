@@ -34,3 +34,35 @@ details.nw-how summary { font-weight: 800; cursor: pointer; color: #1458B8; min-
 @media (max-width: 720px) {
   .nw-index-top { grid-template-columns: 1fr; }
 }
+/* Recent news + browse by topic (2026-12-19). */
+.ai-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.nw-sub { margin: -4px 0 12px; color: #5F6368; font-size: 15px; }
+.nw-recent { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.nw-item-big { border-top: 5px solid #2F6FDF; }
+.nw-item-big h3 { font-size: 19px; }
+.nw-compact .nw-item { padding: 12px 16px; }
+.nw-compact .nw-item h3 { font-size: 17px; margin: 4px 0; }
+.nw-tag { text-transform: none; letter-spacing: 0; }
+.nw-t-safety.nw-tag { background: #FBE4E1; color: #8E271E; }
+.nw-t-family.nw-tag { background: #FCE7F1; color: #9D174D; }
+.nw-t-jobs.nw-tag { background: #E3F6EC; color: #17633F; }
+.nw-t-rules.nw-tag { background: #FDF0E2; color: #8A4A07; }
+.nw-t-tools.nw-tag { background: #EEF3FE; color: #1F4E8C; }
+.nw-t-other.nw-tag { background: #F1EDFE; color: #5B3FD0; }
+.nw-browse { margin-top: 8px; }
+.nw-search { display: flex; align-items: center; gap: 10px; background: #fff; border: 2px solid #DCE6F7; border-radius: 999px; padding: 0 16px; min-height: 50px; margin: 0 0 14px; }
+.nw-search input { flex: 1; border: none; outline: none; font: inherit; font-size: 16px; min-height: 46px; background: transparent; min-width: 0; }
+.nw-search:focus-within { border-color: #2F6FDF; }
+.nw-topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin: 0 0 14px; }
+.nw-topics button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 2px solid #E6E8EC; background: #fff; color: #1A1A1A; font-family: inherit; }
+.nw-topics button span { font-size: 22px; }
+.nw-topics button b { font-size: 15px; font-weight: 800; line-height: 1.25; }
+.nw-topics button small { font-size: 13px; color: #5F6368; font-weight: 600; }
+.nw-topics button[aria-pressed="true"] { border-color: #2F6FDF; background: #EEF3FE; box-shadow: 0 3px 0 #2F6FDF; }
+.nw-count { font-size: 13px; font-weight: 700; color: #5F6368; margin: 0 0 8px; }
+@media (max-width: 720px) {
+  .nw-recent { grid-template-columns: 1fr; }
+  .nw-topics { grid-template-columns: 1fr 1fr; }
+}
+.nw-item-big p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.nw-more { margin-top: 12px; min-height: 46px; padding: 0 20px; border-radius: 999px; border: 2px solid #2F6FDF; background: #fff; color: #2F6FDF; font-weight: 800; font-size: 15px; font-family: inherit; }
