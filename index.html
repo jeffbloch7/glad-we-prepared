@@ -334,12 +334,13 @@
 <p style="margin: 0; font-size: 14px; line-height: 1.45; flex-grow: 1; color: #1A1A1A">{{ t.text }}</p>
 <sc-if value="{{ t.showCost }}" hint-placeholder-val="{{ false }}"><div style="{{ t.costStyle }}">Cost: {{ t.cost }}</div></sc-if>
 <div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
+<sc-if value="{{ t.justAdded }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size: 13px; line-height: 1.4; font-weight: 700; color: #17633F; padding-right: 52px">Added to My plan. <button onClick="{{ t.goPlan }}" style="background: none; border: none; padding: 0; color: #1458B8; font-weight: 800; font-size: 13px; text-decoration: underline">See it and send it to yourself</button></div></sc-if>
 <div style="display: flex; gap: 8px; align-items: center">
 <button onClick="{{ t.collect }}" aria-pressed="{{ t.pressed }}" style="{{ t.btnStyle }}">{{ t.btnLabel }}</button>
 <button onClick="{{ t.toggleHelp }}" aria-expanded="{{ t.helpOpen }}" aria-label="What does Add to my plan do?" title="What does Add to my plan do?" style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #D7DAE0; background: #FFFFFF; color: #2F6FDF; font-size: 18px; font-weight: 800">?</button>
 </div>
 <sc-if value="{{ t.showHelp }}" hint-placeholder-val="{{ false }}">
-<div role="note" style="position: absolute; left: 12px; right: 12px; bottom: 70px; z-index: 2; background: #1A1A1A; color: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,0.18)">Saves this tip to <strong>My plan</strong> at the bottom of the Prepare area, so you can come back and act on it. Tap again to remove it. Saved only on this device.</div>
+<div role="note" style="position: absolute; left: 12px; right: 12px; bottom: 70px; z-index: 2; background: #1A1A1A; color: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,0.18)">Saves this tip to <strong>My plan</strong>, your to-do list at the bottom of Prepare. From there you can email or text the list to yourself. Tap again to remove it.</div>
 </sc-if>
 </div>
 <span style="position: absolute; right: 12px; bottom: 66px; width: 42px; height: 42px; border-radius: 50%; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">LV{{ t.lvl }}</span>
@@ -421,10 +422,9 @@
 </div>
 </div>
 </section>
-<section style="margin-top: 32px; background: #EEF3FE; border-top: 6px solid #2F6FDF; border-radius: 20px; padding: 24px 28px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between">
-<div style="font-size: 14px; font-weight: 800; letter-spacing: 0.12em; color: #3B4A6B">MY PLAN ({{ collectedCount }})</div>
-</div>
+<section id="gwp-myplan" tabindex="-1" style="margin-top: 32px; background: #EEF3FE; border-top: 6px solid #2F6FDF; border-radius: 20px; padding: 24px 28px; scroll-margin-top: 16px">
+<h2 style="font-weight: 700; font-size: 26px; margin: 0 0 4px">My plan ({{ collectedCount }})</h2>
+<p style="margin: 0; color: #3B4A6B; font-size: 15px; line-height: 1.55; max-width: 720px">Every tip you tap <strong>Add to my plan</strong> on lands here, as your personal to-do list. Send it to yourself by email or text so it is always with you. No account, and nothing is sent to us.</p>
 <sc-if value="{{ kitEmpty }}" hint-placeholder-val="{{ false }}">
 <div style="margin-top: 14px; border: 2px dashed #B9C6E4; border-radius: 14px; padding: 18px; color: #5F6368; font-style: italic">Your plan is empty so far. Tap "Add to my plan" on any tip card above, or in Learn.</div>
 </sc-if>
@@ -437,6 +437,15 @@
 </div>
 </sc-for>
 </div>
+<sc-if value="{{ hasPlan }}" hint-placeholder-val="{{ false }}">
+<div class="gwp-noprint" style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<span style="font-weight: 800; font-size: 15px; margin-right: 4px">Send it to yourself:</span>
+<a href="{{ sendPlan.mail }}" style="{{ sendPlan.mainPill }}">Email my plan</a>
+<a href="{{ sendPlan.sms }}" style="{{ sendPlan.pill }}">Text my plan</a>
+<button onClick="{{ sendPlan.copy }}" style="{{ sendPlan.pill }}">Copy the list</button>
+<span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F">{{ sendPlan.msg }}</span>
+</div>
+</sc-if>
 </section>
 
 <section style="margin-top: 24px; background: #FFFFFF; border-radius: 20px; padding: 24px 28px; box-shadow: 0 2px 0 #E6E8EC">
@@ -576,12 +585,13 @@
 <p style="margin: 0; font-size: 14px; line-height: 1.45; flex-grow: 1; color: #1A1A1A">{{ t.text }}</p>
 <sc-if value="{{ t.showCost }}" hint-placeholder-val="{{ false }}"><div style="{{ t.costStyle }}">Cost: {{ t.cost }}</div></sc-if>
 <div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
+<sc-if value="{{ t.justAdded }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size: 13px; line-height: 1.4; font-weight: 700; color: #17633F; padding-right: 52px">Added to My plan. <button onClick="{{ t.goPlan }}" style="background: none; border: none; padding: 0; color: #1458B8; font-weight: 800; font-size: 13px; text-decoration: underline">See it and send it to yourself</button></div></sc-if>
 <div style="display: flex; gap: 8px; align-items: center">
 <button onClick="{{ t.collect }}" aria-pressed="{{ t.pressed }}" style="{{ t.btnStyle }}">{{ t.btnLabel }}</button>
 <button onClick="{{ t.toggleHelp }}" aria-expanded="{{ t.helpOpen }}" aria-label="What does Add to my plan do?" title="What does Add to my plan do?" style="flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #D7DAE0; background: #FFFFFF; color: #2F6FDF; font-size: 18px; font-weight: 800">?</button>
 </div>
 <sc-if value="{{ t.showHelp }}" hint-placeholder-val="{{ false }}">
-<div role="note" style="position: absolute; left: 12px; right: 12px; bottom: 70px; z-index: 2; background: #1A1A1A; color: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,0.18)">Saves this tip to <strong>My plan</strong> at the bottom of the Prepare area, so you can come back and act on it. Tap again to remove it. Saved only on this device.</div>
+<div role="note" style="position: absolute; left: 12px; right: 12px; bottom: 70px; z-index: 2; background: #1A1A1A; color: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,0.18)">Saves this tip to <strong>My plan</strong>, your to-do list at the bottom of Prepare. From there you can email or text the list to yourself. Tap again to remove it.</div>
 </sc-if>
 </div>
 <span style="position: absolute; right: 12px; bottom: 66px; width: 42px; height: 42px; border-radius: 50%; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">LV{{ t.lvl }}</span>
@@ -790,6 +800,6 @@
 
   </template>
 <a class="gwp-kit-fab" href="kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
-  <script src="app.js?v=29"></script>
+  <script src="app.js?v=30"></script>
 </body>
 </html>

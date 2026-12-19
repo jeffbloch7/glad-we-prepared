@@ -1176,7 +1176,9 @@ class Component extends DCLogic {
         helpOpen: s.helpTip === id ? 'true' : 'false', showHelp: s.helpTip === id,
         toggleHelp: () => this.setState({ helpTip: this.state.helpTip === id ? null : id }),
         btnStyle: 'flex:1;min-height:44px;border-radius:999px;font-weight:800;font-size:14px;border:none;' + (on ? 'background:#2BB673;color:#fff;box-shadow:0 3px 0 #1E8C57' : 'background:#2F6FDF;color:#fff;box-shadow:0 3px 0 #1F55B8'),
-        collect: () => { const c = Object.assign({}, this.state.collected); c[id] = !c[id]; this.setState({ collected: c }); } };
+        justAdded: on && s.lastAdded === id,
+        goPlan: () => { this.setState({ area: 'prep', lastAdded: null }); window.gwpGo('gwp-myplan'); },
+        collect: () => { const c = Object.assign({}, this.state.collected); c[id] = !c[id]; this.setState({ collected: c, lastAdded: c[id] ? id : null }); } };
     };
     const prepTips = TIPS.filter((r) => r[1] === s.level && r[2] === s.topic).map(tipView);
     const deck = TIPS.filter((r) => (s.deckLevel === 'all' || r[1] === s.deckLevel) && (s.deckTopic === 'all' || r[2] === s.deckTopic)).map(tipView);
@@ -1185,6 +1187,19 @@ class Component extends DCLogic {
     const topicChips = [['all', 'All topics'], ['money', 'Money'], ['comms', 'Communications'], ['food', 'Food and water'], ['family', 'Family'], ['ai', 'AI-era safety']].map(([k, label]) => ({ label, pressed: s.deckTopic === k ? 'true' : 'false', style: chip(s.deckTopic === k), pick: () => this.setState({ deckTopic: k }) }));
     const collectedCount = TIPS.filter((r) => s.collected[r[0]]).length;
     const kit = TIPS.filter((r) => s.collected[r[0]]).map(tipView);
+    const planText = 'My preparedness plan from Glad We Prepared:\n\n' + kit.map((k, i) => (i + 1) + '. ' + k.title + ': ' + k.text).join('\n\n') + '\n\nhttps://gladweprepared.com/#prepare';
+    const planPill = 'display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #2F6FDF;background:#FFFFFF;color:#2F6FDF;font-weight:800;font-size:14px;text-decoration:none';
+    const sendPlan = {
+      mail: 'mailto:?subject=' + encodeURIComponent('My preparedness plan') + '&body=' + encodeURIComponent(planText),
+      sms: 'sms:?&body=' + encodeURIComponent(planText),
+      pill: planPill, mainPill: planPill.replace('background:#FFFFFF;color:#2F6FDF', 'background:#2F6FDF;color:#FFFFFF'),
+      msg: s.planMsg || '',
+      copy: () => {
+        const ok = () => this.setState({ planMsg: 'Copied. Paste it into a note, email or text.' });
+        const no = () => this.setState({ planMsg: 'Copying is not available here. Use Email or Text instead.' });
+        try { navigator.clipboard.writeText(planText).then(ok, no); } catch (e) { no(); }
+      }
+    };
 
 
     const PCAT = { official: ['Official agencies', '#1458B8'], money: ['Financial planners', '#17784A'], home: ['Homesteaders', '#B35C00'], survival: ['Survival experts', '#6B3FA0'], elder: ['Depression-era grandparent', '#8A5A2B'] };
@@ -1360,7 +1375,7 @@ class Component extends DCLogic {
       panelQ: s.panelQ, setPanelQ: (e) => this.setState({ panelQ: e.target.value, panelAsked: false }), panelSamples, panelCats, panelList, panelPicked, panelCount: s.panelPicked.length,
       panelAsked: s.panelAsked && s.panelPicked.length > 0, panelAnswers, panelTopic: sit.topic.toUpperCase(), panelNoneMatched: !sitKey,
       askPanel: () => this.setState({ panelAsked: true, panelSeen: markSeen(this.state.panelQ) }),
-      prepTips, deck, kit, kitEmpty: kit.length === 0, deckCount: deck.length, lvlChips, topicChips, collectedCount, tipTotal: TIPS.length,
+      prepTips, deck, kit, kitEmpty: kit.length === 0, hasPlan: kit.length > 0, sendPlan, deckCount: deck.length, lvlChips, topicChips, collectedCount, tipTotal: TIPS.length,
       showCost: !!s.showCost, costPressed: s.showCost ? 'true' : 'false', costLabel: s.showCost ? 'Hide cost estimates' : 'Show cost estimates',
       toggleCost: () => this.setState({ showCost: !this.state.showCost }),
       costToggleStyle: 'min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:800;' + (s.showCost ? 'background:#1E8C57;color:#fff;border:2px solid #1E8C57' : 'background:#fff;color:#1E8C57;border:2px solid #BFE3CF'),
