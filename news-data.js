@@ -1,7 +1,15 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-19T15:44Z",
+ "updated": "2026-12-19T20:01Z",
  "news": [
+  {
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "outlet": "The Guardian",
+   "date": "2026-12-19T17:00Z",
+   "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive…",
+   "tag": "Safety"
+  },
   {
    "title": "The year AI got better, and the backlash got worse",
    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -27,11 +35,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
    "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
    "outlet": "The Guardian",
    "date": "2026-12-19T14:00Z",
-   "summary": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender has been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a…",
+   "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a…",
    "tag": "Safety"
   },
   {
@@ -128,14 +136,6 @@ window.GWP_NEWS = {
    "outlet": "The Guardian",
    "date": "2026-12-18T19:37Z",
    "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence…",
-   "tag": "AI"
-  },
-  {
-   "title": "Christmas: never as starry as advertised | Brief letters",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
-   "outlet": "The Guardian",
-   "date": "2026-12-18T17:34Z",
-   "summary": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern ( ‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold, 16 December ), but surely…",
    "tag": "AI"
   },
   {
