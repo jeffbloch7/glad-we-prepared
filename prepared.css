@@ -11,7 +11,7 @@ button { font-family: inherit; cursor: pointer; }
 textarea { font-family: inherit; }
 :focus-visible { outline: 3px solid #2F6FDF; outline-offset: 3px; }
 @media (max-width: 600px) {
-  h1 { font-size: 40px !important; }
+  h1:not(.gwp-h1-sm) { font-size: 40px !important; }
   .gwp-pop { left: 0 !important; right: auto !important; }
 }
 .gwp-print-only { display: none; }
