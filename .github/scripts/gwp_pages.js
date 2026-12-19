@@ -91,7 +91,12 @@ function head({ title, desc, canonical, depth, type, ld }) {
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${canonical}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://gladweprepared.com/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Glad We Prepared: Someday you'll be glad you prepared. Guides for cyberattacks, scams, bank, phone, internet and power outages.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gladweprepared.com/share.png">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${up}prepared.css?v=6">
