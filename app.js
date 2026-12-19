@@ -894,7 +894,7 @@ class Component extends DCLogic {
       match: ['Matches official guidance', '#E3F6EC', '#17633F'],
       reasonable: ['Goes further, reasonable', '#E4EEFB', '#1F4E8C'],
       caution: ['Goes further, use caution', '#FCEFD9', '#7A420A'],
-      conflict: ['Use caution: some tips conflict with evidence', '#FBE4E1', '#8E271E']
+      conflict: ['Use caution: this tip conflicts with historical evidence', '#FBE4E1', '#8E271E']
     };
     const pill = (f) => 'background:' + FLAGS[f][1] + ';color:' + FLAGS[f][2] + ';padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800';
 
@@ -971,7 +971,7 @@ class Component extends DCLogic {
         family: ['Pre-agreed off-grid meeting points.'] }
     ];
     const curRaw = L[s.level - 1];
-    const cur = Object.assign({}, curRaw, { flag: FLAGS[curRaw.flagKey][0], flagStyle: pill(curRaw.flagKey) });
+    const cur = Object.assign({}, curRaw, { flag: curRaw.flagKey === 'conflict' ? 'Use caution: some tips here conflict with historical evidence' : FLAGS[curRaw.flagKey][0], flagStyle: pill(curRaw.flagKey) });
     const levels = L.map((l) => {
       const on = l.n === s.level;
       const reached = l.n <= s.level;
