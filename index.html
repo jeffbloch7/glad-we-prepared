@@ -202,6 +202,7 @@
 </div>
 </sc-if>
 </div>
+<sc-if value="{{ g.hasPage }}" hint-placeholder-val="{{ false }}"><a href="{{ g.page }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px; text-decoration: none">Open as its own page</a></sc-if>
 <button onClick="{{ g.print }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px">Print this guide</button>
 <button onClick="{{ g.toggle }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px">Close</button>
 </div>
@@ -815,6 +816,7 @@
   </template>
 <a class="gwp-kit-fab" href="kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
   <script src="faqs.js?v=1"></script>
-  <script src="app.js?v=31"></script>
+  <script src="guide-pages.js?v=1"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>
