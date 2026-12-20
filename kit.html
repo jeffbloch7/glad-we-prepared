@@ -48,7 +48,7 @@
         <p class="kit-badge" id="launch-badge">Launch price</p>
         <h2 id="buy-title" class="kit-sr">Price</h2>
         <div class="kit-price-row">
-          <span class="kit-price">$129</span>
+          <span class="kit-price">$99</span>
           <span class="kit-price-note">one time</span>
         </div>
         <p class="kit-price-later">Goes to <strong>$249</strong> on February 1, 2027.</p>
@@ -75,8 +75,8 @@
           </span>
         </label>
 
-        <p class="kit-total" id="total">Today: <strong>$129</strong></p>
-        <a class="kit-btn" id="buy-btn" href="#">Get the kit: $129</a>
+        <p class="kit-total" id="total">Today: <strong>$99</strong></p>
+        <a class="kit-btn" id="buy-btn" href="#">Get the kit: $99</a>
         <a class="kit-btn kit-btn-sm kit-btn-out kit-btn-add" id="monthly-btn" href="#" hidden>Then add Monthly Updates: $10/month</a>
         <p class="kit-fine" id="buy-note">Instant download through Gumroad. The "Setup night" walkthrough with phone screenshots follows soon as a free update.</p>
         <p class="kit-gift"><a href="#" id="gift-btn">Buying it for parents or family? Send it as a gift</a></p>
@@ -92,7 +92,7 @@
         <table class="kit-table">
           <thead><tr><th scope="col"></th><th scope="col">Do it yourself</th><th scope="col">Hardware survival box</th><th scope="col" class="kit-us">Complete Prep Kit</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Price</th><td>Free</td><td>About $300</td><td class="kit-us">$129</td></tr>
+            <tr><th scope="row">Price</th><td>Free</td><td>About $300</td><td class="kit-us">$99</td></tr>
             <tr><th scope="row">Plain-English setup help</td><td>No</td><td>Some</td><td class="kit-us">Yes, step by step</td></tr>
             <tr><th scope="row">Practical how-to guides for real emergencies</th><td>Find them yourself</td><td>Mixed</td><td class="kit-us">Yes, 20+</td></tr>
             <tr><th scope="row">Download size</th><td>Up to 200 GB on your own</td><td>Comes loaded</td><td class="kit-us">Under 5 MB, plus free libraries you choose</td></tr>
@@ -102,7 +102,7 @@
           </tbody>
         </table>
       </div>
-      <div class="kit-compare-cta"><a class="kit-btn" href="#buy">Get the kit: $129</a><span>30-day money-back guarantee</span></div>
+      <div class="kit-compare-cta"><a class="kit-btn" href="#buy">Get the kit: $99</a><span>30-day money-back guarantee</span></div>
       <p class="kit-note">Hardware price based on Prepper Disk Premium ($297) and the Kiwix Preppers hotspot (CHF 280) as listed in December 2026.</p>
     </div>
   </section>
@@ -198,14 +198,14 @@
     <div class="kit-wrap">
       <h2>Small steps. Less worry.</h2>
       <p class="kit-sub">The next outage may come from a hacker, not a hurricane. Set it up once and you'll be glad you did.</p>
-      <a class="kit-btn kit-btn-lg" href="#buy">Get the Complete Prep Kit: $129</a>
+      <a class="kit-btn kit-btn-lg" href="#buy">Get the Complete Prep Kit: $99</a>
       <p class="kit-fine kit-fine-dark">Launch price ends January 31, 2027 · 30-day money-back guarantee</p>
     </div>
   </section>
 </main>
 
 <div class="kit-sticky" id="sticky" hidden>
-  <span><strong>$129</strong> launch price</span>
+  <span><strong>$99</strong> launch price</span>
   <a class="kit-btn kit-btn-sm" href="#buy">Get the kit</a>
 </div>
 
@@ -233,7 +233,7 @@
   }
   function update() {
     var monthly = addon.checked;
-    total.innerHTML = monthly ? 'Today: <strong>$139</strong> <span>($129 kit + first month of updates, then $10/month)</span>' : 'Today: <strong>$129</strong>';
+    total.innerHTML = monthly ? 'Today: <strong>$109</strong> <span>($99 kit + first month of updates, then $10/month)</span>' : 'Today: <strong>$99</strong>';
     var mb = document.getElementById('monthly-btn');
     if (BUY_URL) {
       buyBtn.href = BUY_URL;
@@ -241,7 +241,7 @@
       mb.hidden = !monthly;
     } else {
       buyBtn.href = mail('Reserve my Complete Prep Kit',
-        'Hi,\n\nPlease reserve a Complete Prep Kit for me at the $129 launch price.\n\n' +
+        'Hi,\n\nPlease reserve a Complete Prep Kit for me at the $99 launch price.\n\n' +
         'Monthly Updates ($10/month): ' + (monthly ? 'Yes, please add them' : 'No thanks') + '\n' +
         'Devices we use (iPhone, Android, Windows, Mac):\n\nThanks!');
     }

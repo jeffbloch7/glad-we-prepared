@@ -280,7 +280,7 @@ ${data.GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${slugOf(g)}.html): ${g.
 - [AI or not AI](${SITE}/ai/): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
 ${data.AI ? data.AI.levels.map((l) => `  - [Level ${l.n}: ${l.title}](${SITE}/ai/${aiSlug(l)}.html): ${l.oneLine}`).join('\n') : ''}
 - [AI news and AI Fear Index](${SITE}/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
-- [Complete Prep Kit](${SITE}/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
+- [Complete Prep Kit](${SITE}/kit.html): a $99 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](${SITE}/about.html): how the advice is chosen and checked.
 `;
 }
