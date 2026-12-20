@@ -64,11 +64,22 @@ KINDS = [
     {
         'name': 'power outage',
         'query': '("power outage" OR "power outages" OR "without power" OR "lost power" OR blackout)',
-        'must': re.compile(r'\b(power outages?|without power|lost power|lose power|blackouts?|power (is )?(out|restored))\b', re.I),
-        'avoid': re.compile(r'\b(movie|film|game|album|song|nfl|nba)\b', re.I),
+        'must': re.compile(r'\b(power outages?|without power|lost power|lose power|losing power|power (is |was )?(out|restored|cut)|(power|grid|electric\w*) blackouts?|blackouts? (hit|across|leave|leaves|left))\b', re.I),
+        'avoid': re.compile(r'\b(tv|television|broadcast|media|movie|film|game|album|song|nfl|nba|league|club)\b', re.I),
     },
 ]
 MAX_AGE_DAYS = 4
+# Our readers are mostly in the US, so a US story from the last 2 days wins
+# over a newer story from elsewhere.
+US_DAYS = 2
+STATES = ('Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|'
+          'Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|'
+          'Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|'
+          'North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|'
+          'South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming')
+US_WORDS = re.compile(r'\b(U\.S\.|US|USA|America\w*|nationwide|' + STATES + r'|Los Angeles|Chicago|Houston|Phoenix|'
+                      r'Atlanta|Seattle|Boston|Dallas|Denver|Miami|Detroit|FAA|FBI|CISA|FEMA|Verizon|AT&T|T-Mobile|'
+                      r'Comcast|Xfinity|Spectrum|Microsoft|Google|Amazon|AWS|Apple|Meta|Cloudflare|PG&E|Duke Energy)\b')
 
 
 def fetch(url, timeout=30):
@@ -104,6 +115,7 @@ def search(query):
 
 
 def pick(kind, used):
+    matches = []
     for item in search(kind['query']):
         t = item['title']
         if NOW - item['when'] > dt.timedelta(days=MAX_AGE_DAYS):
@@ -113,9 +125,14 @@ def pick(kind, used):
         key = re.sub(r'\W+', ' ', t.lower())[:60]
         if key in used:
             continue
-        used.add(key)
-        return item
-    return None
+        item['key'] = key
+        matches.append(item)
+    if not matches:
+        return None
+    us = [i for i in matches if US_WORDS.search(i['title']) and NOW - i['when'] <= dt.timedelta(days=US_DAYS)]
+    best = (us or matches)[0]
+    used.add(best['key'])
+    return best
 
 
 def nice_date(d):
