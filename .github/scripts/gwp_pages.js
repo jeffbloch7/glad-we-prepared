@@ -24,7 +24,7 @@ const path = require('path');
 const SITE = 'https://gladweprepared.com';
 const INDEXABLE = true;
 const CHECKED = 'December 2026';
-const CHECKED_ISO = '2026-12-17';
+const CHECKED_ISO = '2026-12-20';
 
 // The site folder: prepared/ inside AssistantReady, or the repository root on gladweprepared.com.
 const REPO = path.resolve(__dirname, '..', '..');
@@ -66,7 +66,11 @@ function loadData() {
   const end = src.indexOf('class Component');
   if (start < 0 || end < 0) throw new Error('Could not find the guide data in app.js');
   const code = src.slice(start, end) + '\n;return { SITS, HISTORY, GUIDES };';
-  return new Function(code)();
+  const data = new Function(code)();
+  // Common questions per guide live in faqs.js (GUIDE_FAQS), shared with the planner.
+  const fp = path.join(ROOT, 'faqs.js');
+  data.FAQS = fs.existsSync(fp) ? new Function(fs.readFileSync(fp, 'utf8') + '\n;return GUIDE_FAQS;')() : {};
+  return data;
 }
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -150,12 +154,14 @@ function guidePage(g, data, bySlug) {
   const sits = g.sits.map((s) => (data.SITS.find((x) => x[0] === s) || [s, s])[1]);
   const fact = data.HISTORY[g.fact];
   const shareText = `This short guide could help us: "${g.title}." ${url}`;
+  const faq = (data.FAQS && data.FAQS[g.id]) || [];
   const steps = g.now.map((t, i) => ({ '@type': 'HowToStep', position: i + 1, name: t.split(/(?<=\.)\s/)[0], text: t }));
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Article', '@id': url + '#article', headline: g.title, description: g.summary, url, inLanguage: 'en-US',
       dateModified: CHECKED_ISO, isAccessibleForFree: true, about: sits,
       publisher: { '@type': 'Organization', name: 'Glad We Prepared', url: SITE + '/' },
       citation: g.sources.filter((s) => /^https?:/.test(s[1])).map((s) => ({ '@type': 'CreativeWork', name: s[0], url: s[1] })) },
+    ...(faq.length ? [{ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
     { '@type': 'HowTo', name: g.title, description: g.summary, totalTime: 'PT' + (parseInt(g.time, 10) || 3) + 'M', step: steps },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Glad We Prepared', item: SITE + '/' },
@@ -195,7 +201,12 @@ ${fact ? `    <aside class="ai-card gd-fact" aria-label="This happened before">
       <p>${esc(fact.t)}</p>
       <p class="ai-small">Source: <a href="${esc(fact.url)}">${esc(fact.src)}</a></p>
     </aside>` : ''}
-    <section class="ai-card" aria-labelledby="src">
+${faq.length ? `    <section class="ai-card gd-faq" aria-labelledby="faq">
+      <h2 id="faq">Common questions</h2>
+${faq.map(([q, a]) => `      <h3>${esc(q)}</h3>
+      <p>${esc(a)}</p>`).join('\n')}
+    </section>
+` : ''}    <section class="ai-card" aria-labelledby="src">
       <h2 id="src">Sources</h2>
       <ul>
       ${g.sources.map((s) => `<li><a href="${esc(linkFor(s[1], bySlug))}">${esc(s[0])}</a></li>`).join('\n      ')}
@@ -243,7 +254,8 @@ ${groups.map(([name, gs]) => `  <section class="ai-card">
 
 function sitemap(data) {
   const pages = ['', 'guides/', 'kit.html', 'ai.html', 'news.html', 'about.html', 'privacy.html']
-    .concat(data.GUIDES.map((g) => `guides/${slugOf(g)}.html`));
+    .concat(data.GUIDES.map((g) => `guides/${slugOf(g)}.html`))
+    .concat(data.AI ? ['ai/'].concat(data.AI.levels.map((l) => `ai/${aiSlug(l)}.html`)) : []);
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${p === 'news.html' ? new Date().toISOString().slice(0, 10) : CHECKED_ISO}</lastmod></url>`).join('\n')}
@@ -265,7 +277,8 @@ ${data.GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${slugOf(g)}.html): ${g.
 ## Other sections
 
 - [All guides by situation](${SITE}/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
-- [AI or not AI](${SITE}/ai.html): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
+- [AI or not AI](${SITE}/ai/): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
+${data.AI ? data.AI.levels.map((l) => `  - [Level ${l.n}: ${l.title}](${SITE}/ai/${aiSlug(l)}.html): ${l.oneLine}`).join('\n') : ''}
 - [AI news and AI Fear Index](${SITE}/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
 - [Complete Prep Kit](${SITE}/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](${SITE}/about.html): how the advice is chosen and checked.
@@ -336,6 +349,116 @@ const PRIVACY = `  <p class="ai-lead gd-lead">Short version: we never collect or
     <p>Our guides link to official agencies and other trusted sites. Those sites have their own privacy policies.</p>
   </section>`;
 
+/* ---------- AI or not AI: one plain page per level ---------- */
+function loadAI() {
+  const fp = path.join(ROOT, 'ai-levels.js');
+  if (!fs.existsSync(fp)) return null;
+  const w = {};
+  new Function('window', fs.readFileSync(fp, 'utf8'))(w);
+  const js = fs.readFileSync(path.join(ROOT, 'ai.js'), 'utf8');
+  const m = /var WHO = (\{[\s\S]*?\n  \});/.exec(js);
+  w.GWP_AI.WHO = m ? new Function('return ' + m[1])() : {};
+  return w.GWP_AI;
+}
+// Short, readable addresses for the AI levels. A new level without an entry gets one from its title.
+const AI_SLUGS = { 1: 'what-is-ai', 2: 'how-chatbots-work', 3: 'ai-in-everyday-life', 4: 'ai-jobs-and-money', 5: 'getting-ai-to-do-what-we-mean',
+  6: 'ai-debate-camps', 7: 'who-controls-ai', 8: 'could-ai-get-out-of-control', 9: 'thinking-clearly-about-ai-risk', 10: 'ai-rules-and-the-big-debate' };
+const aiSlug = (l) => `level-${l.n}-` + (AI_SLUGS[l.n] || l.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+const aiLink = (n, u) => `<a href="${esc(u)}">${esc(n)}</a>`;
+const aiList = (items) => '<ul>' + items.map((t) => `<li>${esc(t)}</li>`).join('') + '</ul>';
+
+function aiLevelPage(ai, l) {
+  const L = ai.levels;
+  const slug = aiSlug(l);
+  const url = `${SITE}/ai/${slug}.html`;
+  const title = `AI or not AI, Level ${l.n}: ${l.title}`;
+  let h = `<main class="ai-wrap gd-main">
+  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">AI or not AI</a></nav>
+  <article>
+  <div class="ai-level-head"><p class="ai-kicker">AI or not AI · Level ${l.n} of 10</p>
+  <h1>${esc(l.title)}</h1>
+  <p class="ai-oneline"><strong>In one sentence:</strong> ${esc(l.oneLine)}</p></div>
+`;
+  l.body.forEach((b) => { h += `  <section class="ai-card"><h2>${esc(b.h)}</h2>${b.html}</section>\n`; });
+  if (l.camps) {
+    h += '  <section class="ai-card"><h2>The seven camps, as their supporters see it</h2><div class="ai-camps">';
+    l.camps.forEach((c) => {
+      h += `<div class="ai-camp" style="border-top-color:${esc(c.color)}"><h3>${esc(c.name)}</h3><p class="ai-small">${esc(c.who)}</p><p>${esc(c.view)}</p>` +
+        (c.quote ? `<blockquote>${esc(c.quote)} <cite>${aiLink(c.qsrc, c.qurl)}</cite></blockquote>` : `<p class="ai-small">Read more: ${aiLink(c.qsrc, c.qurl)}</p>`) + '</div>';
+    });
+    h += '</div></section>\n';
+  }
+  if (l.policies) {
+    h += '  <section class="ai-card"><h2>The menu of options</h2><p>These are the main ideas on the table. Each has a real argument for it and a real problem.</p><div class="ai-policies">';
+    l.policies.forEach((p) => { h += `<div class="ai-policy"><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><p class="ai-pro"><strong>For:</strong> ${esc(p[2])}</p><p class="ai-con"><strong>Against:</strong> ${esc(p[3])}</p></div>`; });
+    h += '</div></section>\n';
+  }
+  if (l.debate) {
+    h += '  <section class="ai-card"><h2>The big debate</h2><p>Three characters on stage, plus a question from the audience. They are <strong>composites, not real people</strong>: every line is built from things real leaders and scientists have said or written, and the links under each line show where.</p>';
+    l.debate.forEach((d) => {
+      const w = ai.WHO[d.who] || { name: d.who, role: '', color: '#5F6368' };
+      h += `<div class="ai-line ai-line-${esc(d.who)}"><div class="ai-who" style="color:${esc(w.color)}">${esc(w.name)} <span>${esc(w.role)}</span></div><p>${esc(d.line)}</p>` +
+        (d.basis ? `<p class="ai-basis">Based on: ${d.basis.map((b) => aiLink(b[0], b[1])).join(' · ')}</p>` : '') + '</div>';
+    });
+    h += '</section>\n';
+  }
+  h += `  <div class="ai-sides"><div class="ai-side ai-side-w"><h2 class="gd-h3">Worried side says</h2>${aiList(l.sides.worried)}</div><div class="ai-side ai-side-h"><h2 class="gd-h3">Hopeful side says</h2>${aiList(l.sides.hopeful)}</div></div>\n`;
+  l.know.forEach((k) => { h += `  <div class="ai-know"><div class="ai-label">Did you know?</div>${esc(k.t)} ${aiLink(k.src, k.url)}</div>\n`; });
+  h += `  <div class="ai-sayit"><div class="ai-label">The debate</div>${aiList(l.sayIt)}</div>
+  <div class="ai-grid2"><section class="ai-card"><h2>Words to know</h2><dl class="ai-terms">${l.terms.map((t) => `<dt>${esc(t[0])}</dt><dd>${esc(t[1])}</dd>`).join('')}</dl></section>
+  <section class="ai-card"><h2>Talk it over</h2>${aiList(l.talk)}</section></div>
+  <p class="ai-sources"><strong>Sources and further reading:</strong> ${l.sources.map((x) => aiLink(x[0], x[1])).join(' · ')}</p>
+  <p class="ai-small">Facts checked ${esc(ai.asOf || CHECKED)}. We present many sides and do not tell you what to think.</p>
+  <section class="ai-card gd-share" aria-labelledby="share">
+    <h2 id="share">Share this level</h2>
+    <p>
+      <a class="ai-btn" href="sms:?&amp;body=${encodeURIComponent(title + ' ' + url)}">Text message</a>
+      <a class="ai-btn ai-btn-o" href="mailto:?subject=${encodeURIComponent(title)}&amp;body=${encodeURIComponent(url)}">Email</a>
+      <button type="button" class="ai-btn ai-btn-o" id="gd-copy" data-url="${url}">Copy link</button>
+    </p>
+    <p class="ai-small"><a href="../ai.html#level-${l.n}">Open the interactive version, with "where do you stand" questions</a></p>
+  </section>
+  </article>
+  <nav class="ai-pager" aria-label="Levels">
+    ${l.n > 1 ? `<a class="ai-btn ai-btn-o" href="${aiSlug(L[l.n - 2])}.html">← Level ${l.n - 1}</a>` : '<a class="ai-btn ai-btn-o" href="index.html">← All levels</a>'}
+    ${l.n < L.length ? `<a class="ai-btn" href="${aiSlug(L[l.n])}.html">Level ${l.n + 1}: ${esc(L[l.n].title)} →</a>` : '<a class="ai-btn" href="index.html">All levels →</a>'}
+  </nav>
+</main>
+`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Article', '@id': url + '#article', headline: title, description: l.oneLine, url, inLanguage: 'en-US', dateModified: CHECKED_ISO,
+      isAccessibleForFree: true, isPartOf: { '@type': 'CreativeWorkSeries', name: 'AI or not AI', url: `${SITE}/ai/` },
+      publisher: { '@type': 'Organization', name: 'Glad We Prepared', url: SITE + '/' },
+      citation: l.sources.map((x) => ({ '@type': 'CreativeWork', name: x[0], url: x[1] })) },
+    { '@type': 'DefinedTermSet', name: `Words to know: ${l.title}`, hasDefinedTerm: l.terms.map((t) => ({ '@type': 'DefinedTerm', name: t[0], description: t[1] })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Glad We Prepared', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'AI or not AI', item: `${SITE}/ai/` },
+      { '@type': 'ListItem', position: 3, name: `Level ${l.n}: ${l.title}`, item: url }] }
+  ] };
+  return head({ title: `${title} | Glad We Prepared`, desc: l.oneLine, canonical: url, depth: 1, type: 'article', ld })
+    .replace('guides.css?v=1">', 'guides.css?v=1">') + h + foot(1);
+}
+
+function aiIndex(ai) {
+  const url = `${SITE}/ai/`;
+  const desc = 'A calm, 10-level guide to the AI debate that shows both sides: what AI is, jobs, scams, who controls it, the risks, and the rules being argued over.';
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'AI or not AI: a 10-level guide to the AI debate', url, description: desc,
+    hasPart: ai.levels.map((l) => ({ '@type': 'Article', headline: `Level ${l.n}: ${l.title}`, url: `${SITE}/ai/${aiSlug(l)}.html` })) };
+  return head({ title: 'AI or not AI: a 10-level guide to the AI debate | Glad We Prepared', desc, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  <p class="ai-kicker">AI or not AI</p>
+  <h1 class="gd-title">A 10-level guide to the AI debate</h1>
+  <p class="ai-lead gd-lead">${esc(desc)} Start at Level 1 or jump to what interests you. We present many sides and do not tell you what to think.</p>
+  <section class="ai-card">
+    <ol class="gd-list">
+    ${ai.levels.map((l) => `<li><a href="${aiSlug(l)}.html">Level ${l.n}: ${esc(l.title)}</a><br><span class="ai-small">${esc(l.oneLine)}</span></li>`).join('\n    ')}
+    </ol>
+  </section>
+  <p><a class="ai-btn ai-btn-o" href="../ai.html">Open the interactive version</a></p>
+</main>
+` + foot(1);
+}
+
 const ROBOTS = `# Glad We Prepared welcomes search engines and AI assistants.
 User-agent: *
 Allow: /
@@ -345,6 +468,7 @@ Sitemap: ${SITE}/sitemap.xml
 
 function main() {
   const data = loadData();
+  data.AI = loadAI();
   const bySlug = {};
   data.GUIDES.forEach((g) => { bySlug[g.id] = slugOf(g); });
   const outDir = path.join(ROOT, 'guides');
@@ -369,7 +493,21 @@ function main() {
   const links = '<ul>\n' + data.GUIDES.map((g) => `<li><a href="guides/${slugOf(g)}.html">${esc(g.title)}</a></li>`).join('\n') + '\n</ul>\n';
   const ih2 = ih.replace(/(<!-- gwp-guides:start[^>]*-->\n)[\s\S]*?(<!-- gwp-guides:end -->)/, (m, a, b) => a + links + b);
   if (ih2 !== ih) fs.writeFileSync(ip, ih2);
-  console.log(`Built ${data.GUIDES.length} guide pages, guides/index.html, sitemap.xml, llms.txt, robots.txt, about.html, privacy.html`);
+  // AI or not AI: one plain page per level, plus a list page and links in ai.html's <noscript>.
+  if (data.AI) {
+    const aiDir = path.join(ROOT, 'ai');
+    fs.mkdirSync(aiDir, { recursive: true });
+    const aiKeep = new Set(['index.html']);
+    data.AI.levels.forEach((l) => { aiKeep.add(aiSlug(l) + '.html'); fs.writeFileSync(path.join(aiDir, aiSlug(l) + '.html'), aiLevelPage(data.AI, l)); });
+    fs.readdirSync(aiDir).filter((f) => f.endsWith('.html') && !aiKeep.has(f)).forEach((f) => fs.unlinkSync(path.join(aiDir, f)));
+    fs.writeFileSync(path.join(aiDir, 'index.html'), aiIndex(data.AI));
+    const ap = path.join(ROOT, 'ai.html');
+    const ah = fs.readFileSync(ap, 'utf8');
+    const al = '<ul>\n' + data.AI.levels.map((l) => `<li><a href="ai/${aiSlug(l)}.html">Level ${l.n}: ${esc(l.title)}</a></li>`).join('\n') + '\n</ul>\n';
+    const ah2 = ah.replace(/(<!-- gwp-ai:start[^>]*-->\n)[\s\S]*?(<!-- gwp-ai:end -->)/, (m, a, b) => a + al + b);
+    if (ah2 !== ah) fs.writeFileSync(ap, ah2);
+  }
+  console.log(`Built ${data.GUIDES.length} guide pages, ${data.AI ? data.AI.levels.length + ' AI level pages, ' : ''}guides/index.html, sitemap.xml, llms.txt, robots.txt, about.html, privacy.html`);
 }
 
 main();

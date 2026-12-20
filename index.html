@@ -182,6 +182,12 @@
 <sc-for list="{{ g.warn }}" as="w" hint-placeholder-count="2"><li>{{ w.text }}</li></sc-for>
 </ul>
 </div>
+<sc-if value="{{ g.hasFaq }}" hint-placeholder-val="{{ false }}">
+<div style="background: #F7F9FD; border: 1px solid #DCE6F7; border-radius: 12px; padding: 14px 16px">
+<div style="font-size: 13px; font-weight: 800; letter-spacing: 0.12em; color: #1F4E8C; margin-bottom: 8px">COMMON QUESTIONS</div>
+<sc-for list="{{ g.faq }}" as="qa" hint-placeholder-count="3"><div style="margin: 0 0 10px"><div style="font-weight: 800; font-size: 15px; line-height: 1.4">{{ qa.q }}</div><div style="font-size: 15px; line-height: 1.5; color: #3C4043">{{ qa.a }}</div></div></sc-for>
+</div>
+</sc-if>
 <div style="font-size: 13px; color: #5F6368; line-height: 1.6">Sources: <sc-for list="{{ g.sources }}" as="src" hint-placeholder-count="2"><a href="{{ src.url }}" style="font-weight: 700; margin-right: 12px">{{ src.name }}</a></sc-for></div>
 <div class="gwp-noprint" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start">
 <div class="gwp-noprint" style="position: relative">
@@ -808,6 +814,7 @@
 
   </template>
 <a class="gwp-kit-fab" href="kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
-  <script src="app.js?v=30"></script>
+  <script src="faqs.js?v=1"></script>
+  <script src="app.js?v=31"></script>
 </body>
 </html>
