@@ -995,11 +995,14 @@ class Component extends DCLogic {
     const actions = curRaw[s.topic].map((t) => ({ text: t }));
     const noActions = actions.length === 0;
     const checked = s.checked || {};
-    const checklist = T.filter(([k]) => curRaw[k].length > 0).map(([k, label]) => {
-      const items = curRaw[k].map((text, i) => {
-        const id = 'ck-' + curRaw.n + '-' + k + '-' + i;
+    // Levels build on each other: the checklist for Level N also lists Levels 1 to N-1, marked,
+    // so picking a higher level never skips the basics. Ticks are saved per level, so they carry over.
+    const upTo = L.slice(0, curRaw.n);
+    const checklist = T.filter(([k]) => upTo.some((lv) => lv[k].length > 0)).map(([k, label]) => {
+      const items = upTo.reduce((all, lv) => all.concat(lv[k].map((text, i) => [lv.n, text, i])), []).map(([ln, text, i]) => {
+        const id = 'ck-' + ln + '-' + k + '-' + i;
         const on = !!checked[id];
-        return { id, text, on: on ? 'true' : 'false',
+        return { id, text, on: on ? 'true' : 'false', hasTag: ln < curRaw.n, tag: 'Level ' + ln,
           textStyle: on ? 'text-decoration: line-through; color: #5F6368' : '',
           toggle: () => { const c = Object.assign({}, this.state.checked); c[id] = !c[id]; this.setState({ checked: c }); } };
       });
@@ -1007,7 +1010,12 @@ class Component extends DCLogic {
     });
     const checkIds = checklist.reduce((all, g) => all.concat(g.items), []);
     const checkDone = checkIds.filter((it) => it.on === 'true').length;
-    const checkNote = curRaw.n > 1 ? 'It builds on Level ' + (curRaw.n - 1) + ', so finish that one first.' : 'This is the starting point most experts agree on.';
+    const earlier = curRaw.n === 2 ? 'Level 1' : 'Levels 1 to ' + (curRaw.n - 1);
+    const checkNote = curRaw.n > 1 ? 'It includes everything from ' + earlier + ', marked, so nothing basic gets skipped.' : 'This is the starting point most experts agree on.';
+    // The same idea for "What to do": earlier levels' steps for this topic, shown under the new ones.
+    const foundation = L.slice(0, curRaw.n - 1).reduce((all, lv) => all.concat(lv[s.topic].map((t) => ({ text: t, tag: 'Level ' + lv.n }))), []);
+    const hasFoundation = foundation.length > 0;
+    const foundationTitle = 'Already in place? The basics from ' + earlier;
 
     const E = [
       { level: 1, f: 'match', title: 'Build a Kit', who: 'FEMA, Ready.gov', url: 'https://www.ready.gov/kit', summary: 'The national baseline list: water, food, radio, light, first aid, and some cash for several days.' },
@@ -1385,7 +1393,7 @@ class Component extends DCLogic {
       showCost: !!s.showCost, costPressed: s.showCost ? 'true' : 'false', costLabel: s.showCost ? 'Hide cost estimates' : 'Show cost estimates',
       toggleCost: () => this.setState({ showCost: !this.state.showCost }),
       costToggleStyle: 'min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:800;' + (s.showCost ? 'background:#1E8C57;color:#fff;border:2px solid #1E8C57' : 'background:#fff;color:#1E8C57;border:2px solid #BFE3CF'),
-      noActions, checklist, checkDone, checkTotal: checkIds.length, checkNote,
+      noActions, checklist, checkDone, checkTotal: checkIds.length, checkNote, foundation, hasFoundation, foundationTitle,
       saveCode: s.saveCode || '', hasSaveCode: !!s.saveCode, saveMsg: s.saveMsg || '', restoreText: s.restoreText || '',
       makeCode: () => this.setState({ saveCode: window.gwpEncode(this.state), saveMsg: 'Here is your save code. Copy it or download it, and keep it somewhere safe.' }),
       copyCode: () => {

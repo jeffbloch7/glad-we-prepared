@@ -302,6 +302,14 @@
 </sc-for>
 </ul>
 <sc-if value="{{ noActions }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5F6368">Nothing new at this level. Keep up the habits from Levels 1 to 3: they cover most AI-era scams.</p></sc-if>
+<sc-if value="{{ hasFoundation }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 18px; background: #F7F9FD; border: 1px solid #DCE6F7; border-radius: 14px; padding: 14px 16px">
+<h3 style="font-size: 15px; margin: 0 0 8px; color: #1F4E8C">{{ foundationTitle }}</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3C4043">
+<sc-for list="{{ foundation }}" as="fd" hint-placeholder-count="3"><li><span style="display: inline-block; margin-right: 6px; padding: 0 8px; border-radius: 999px; background: #EEF1F6; color: #3B4A6B; font-size: 12px; font-weight: 800">{{ fd.tag }}</span>{{ fd.text }}</li></sc-for>
+</ul>
+</div>
+</sc-if>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; padding-top: 20px; border-top: 2px solid #EFF1F4; font-size: 14px; line-height: 1.5">
 <div style="flex: 1 1 200px"><div style="color: #5F6368; margin-bottom: 4px">Who recommends this</div><div style="font-weight: 700">{{ cur.backers }}</div></div>
 <div style="flex: 0 1 140px"><div style="color: #5F6368; margin-bottom: 4px">Relative cost</div><div style="font-weight: 700">{{ cur.cost }}</div></div>
@@ -394,7 +402,7 @@
 <h3 style="{{ g.headStyle }}">{{ g.label }}</h3>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px">
 <sc-for list="{{ g.items }}" as="it" hint-placeholder-count="3">
-<li><label for="{{ it.id }}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 32px; font-size: 15px; line-height: 1.45; cursor: pointer"><input type="checkbox" id="{{ it.id }}" checked="{{ it.on }}" onChange="{{ it.toggle }}" style="flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: #1E8C57"><span style="{{ it.textStyle }}">{{ it.text }}</span></label></li>
+<li><label for="{{ it.id }}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 32px; font-size: 15px; line-height: 1.45; cursor: pointer"><input type="checkbox" id="{{ it.id }}" checked="{{ it.on }}" onChange="{{ it.toggle }}" style="flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: #1E8C57"><span style="{{ it.textStyle }}"><sc-if value="{{ it.hasTag }}" hint-placeholder-val="{{ false }}"><span style="display: inline-block; margin-right: 6px; padding: 0 8px; border-radius: 999px; background: #EEF1F6; color: #3B4A6B; font-size: 12px; font-weight: 800; text-decoration: none">{{ it.tag }}</span></sc-if>{{ it.text }}</span></label></li>
 </sc-for>
 </ul>
 </div>
@@ -817,6 +825,6 @@
 <a class="gwp-kit-fab" href="kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
   <script src="faqs.js?v=1"></script>
   <script src="guide-pages.js?v=1"></script>
-  <script src="app.js?v=32"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>
