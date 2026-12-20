@@ -47,5 +47,5 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
   - [Level 9: Thinking clearly: odds, values and proof](https://gladweprepared.com/ai/level-9-thinking-clearly-about-ai-risk.html): Smart people disagree about AI partly over facts, but mostly over how to act when nobody knows the odds. These are the tools to think it through.
   - [Level 10: The rules, and the big debate](https://gladweprepared.com/ai/level-10-ai-rules-and-the-big-debate.html): Where AI rules stand today, the menu of options, and a debate between two tech CEOs and a scientist who wants it unplugged.
 - [AI news and AI Fear Index](https://gladweprepared.com/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
-- [Complete Prep Kit](https://gladweprepared.com/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
+- [Complete Prep Kit](https://gladweprepared.com/kit.html): a $99 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](https://gladweprepared.com/about.html): how the advice is chosen and checked.

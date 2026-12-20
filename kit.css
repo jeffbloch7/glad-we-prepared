@@ -122,3 +122,15 @@ body.kit { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; background
 @media (max-width: 860px) {
   .kit-plan, .kit-weeks { grid-template-columns: 1fr; }
 }
+
+/* Printed book offer */
+.kit-print-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+.kit-print-card { position: relative; padding: 22px; border-radius: 16px; background: #FFFFFF; border: 1px solid #ECEDEF; display: flex; flex-direction: column; }
+.kit-print-card .kit-ticks { flex: 1; margin: 8px 0 18px; }
+.kit-print-card .kit-btn { align-self: flex-start; display: inline-flex; }
+.kit-print-best { border: 2px solid #2F6FDF; }
+.kit-print-best .kit-badge { position: absolute; top: -12px; left: 18px; margin: 0; }
+.kit-print-name { margin: 0; font-weight: 800; font-size: 18px; color: #1A1A1A; }
+.kit-print-price { margin: 4px 0 0; font-weight: 800; font-size: 32px; color: #1A1A1A; }
+.kit-print-terms { margin-top: 16px; max-width: 760px; }
+@media (max-width: 720px) { .kit-print-grid { grid-template-columns: 1fr; } }
