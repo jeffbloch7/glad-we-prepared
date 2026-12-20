@@ -1,7 +1,87 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-19T20:01Z",
+ "updated": "2026-12-20T16:00Z",
  "news": [
+  {
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "outlet": "The Guardian",
+   "date": "2026-12-20T14:00Z",
+   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of…",
+   "tag": "Safety"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "outlet": "The Verge",
+   "date": "2026-12-20T11:59Z",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has…",
+   "tag": "AI"
+  },
+  {
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "outlet": "Wired",
+   "date": "2026-12-20T10:30Z",
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "tag": "AI"
+  },
+  {
+   "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+   "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+   "outlet": "The Guardian",
+   "date": "2026-12-20T08:00Z",
+   "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture…",
+   "tag": "Safety"
+  },
+  {
+   "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+   "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+   "outlet": "The Guardian",
+   "date": "2026-12-20T07:00Z",
+   "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and…",
+   "tag": "Safety"
+  },
+  {
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+   "outlet": "The Guardian",
+   "date": "2026-12-20T02:27Z",
+   "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on…",
+   "tag": "Safety"
+  },
+  {
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-20T00:40Z",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "tag": "AI"
+  },
+  {
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-19T23:05Z",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "tag": "AI"
+  },
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-19T20:43Z",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "tag": "AI"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-19T20:05Z",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "tag": "AI"
+  },
   {
    "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
@@ -27,14 +107,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-   "outlet": "The Guardian",
-   "date": "2026-12-19T14:00Z",
-   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands…",
-   "tag": "AI"
-  },
-  {
    "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
    "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
    "outlet": "The Guardian",
@@ -43,27 +115,19 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "outlet": "The Guardian",
+   "date": "2026-12-19T14:00Z",
+   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands…",
+   "tag": "AI"
+  },
+  {
    "title": "‘It’s me but not me’: can AI give good beauty advice?",
    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
    "outlet": "The Guardian",
    "date": "2026-12-19T12:00Z",
    "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following…",
-   "tag": "AI"
-  },
-  {
-   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "outlet": "The Guardian",
-   "date": "2026-12-19T12:00Z",
-   "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first…",
-   "tag": "AI"
-  },
-  {
-   "title": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
-   "outlet": "The Guardian",
-   "date": "2026-12-19T11:00Z",
-   "summary": "Continue reading...",
    "tag": "AI"
   },
   {
@@ -120,22 +184,6 @@ window.GWP_NEWS = {
    "outlet": "TechCrunch",
    "date": "2026-12-18T20:48Z",
    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "tag": "AI"
-  },
-  {
-   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-   "outlet": "The Guardian",
-   "date": "2026-12-18T19:38Z",
-   "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned from Google, where I led the…",
-   "tag": "AI"
-  },
-  {
-   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "outlet": "The Guardian",
-   "date": "2026-12-18T19:37Z",
-   "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence…",
    "tag": "AI"
   },
   {
@@ -275,38 +323,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T18:29Z",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "outlet": "Wired",
-   "date": "2026-12-17T18:16Z",
-   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-   "tag": "AI"
-  },
-  {
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "outlet": "The Verge",
-   "date": "2026-12-17T18:12Z",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's…",
-   "tag": "AI"
-  },
-  {
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T18:09Z",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "tag": "AI"
-  },
-  {
    "title": "These 10 charts show what changed in AI in 2026",
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "outlet": "MIT Technology Review",
@@ -321,6 +337,70 @@ window.GWP_NEWS = {
    "date": "2026-12-17T03:28Z",
    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
    "tag": "Safety"
+  },
+  {
+   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-16T18:47Z",
+   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+   "tag": "AI"
+  },
+  {
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-16T17:49Z",
+   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "tag": "AI"
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-16T13:30Z",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key…",
+   "tag": "AI"
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-16T13:00Z",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
+   "tag": "AI"
+  },
+  {
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-16T12:15Z",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-15T08:24Z",
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
+   "tag": "AI"
+  },
+  {
+   "title": "We might be easier to clone than we think",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-14T18:07Z",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor…",
+   "tag": "AI"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-14T10:00Z",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those…",
+   "tag": "AI"
   }
  ],
  "outlets": [
@@ -595,5 +675,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
