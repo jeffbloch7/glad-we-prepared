@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://gladweprepared.com/share.png">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="prepared.css?v=8">
-  <link rel="stylesheet" href="kit.css?v=5">
+  <link rel="stylesheet" href="kit.css?v=6">
 </head>
 <body class="kit">
 <header class="kit-header">
@@ -80,6 +80,7 @@
         <a class="kit-btn kit-btn-sm kit-btn-out kit-btn-add" id="monthly-btn" href="#" hidden>Then add Monthly Updates: $10/month</a>
         <p class="kit-fine" id="buy-note">Instant download through Gumroad. The "Setup night" walkthrough with phone screenshots follows soon as a free update.</p>
         <p class="kit-gift"><a href="#" id="gift-btn">Buying it for parents or family? Send it as a gift</a></p>
+        <p class="kit-gift"><a href="#print">Prefer paper? See the printed book</a></p>
       </aside>
     </div>
   </section>
@@ -135,6 +136,37 @@
     </div>
   </section>
 
+  <section class="kit-section kit-alt" id="print">
+    <div class="kit-wrap">
+      <h2>Prefer it on paper?</h2>
+      <p class="kit-sub">Get the guides as a printed, spiral-bound book that lies flat on the counter and works with no power at all. Made to order and shipped to you within 2 weeks.</p>
+      <div class="kit-print-grid">
+        <div class="kit-print-card">
+          <p class="kit-print-name">Printed Book</p>
+          <p class="kit-print-price">$149</p>
+          <ul class="kit-ticks kit-ticks-dark">
+            <li>All 25 guides, the level checklists and fill-in family plan pages</li>
+            <li>Full color, spiral-bound, printed front and back</li>
+            <li>Ships to US addresses within 2 weeks, shipping included</li>
+          </ul>
+          <a class="kit-btn kit-btn-out" id="print-btn" href="#">Order the printed book: $149</a>
+        </div>
+        <div class="kit-print-card kit-print-best">
+          <p class="kit-badge">Best value</p>
+          <p class="kit-print-name">Printed Book + Complete Prep Kit</p>
+          <p class="kit-print-price">$199</p>
+          <ul class="kit-ticks kit-ticks-dark">
+            <li>Everything in the printed book</li>
+            <li>Plus the full digital kit, downloaded right away: offline guides, 21-Day Ready Plan, Fill your drive guide</li>
+            <li>Ships to US addresses within 2 weeks, shipping included</li>
+          </ul>
+          <a class="kit-btn" id="print-kit-btn" href="#">Order the book + kit: $199</a>
+        </div>
+      </div>
+      <p class="kit-fine kit-left kit-print-terms"><strong>Printed orders are final sale.</strong> Each book is printed just for you, so printed orders, including the book + kit bundle, are not covered by the money-back guarantee and cannot be refunded. If your book arrives damaged or misprinted, email us within 10 days of delivery with a photo and we'll send a replacement free.</p>
+    </div>
+  </section>
+
   <section class="kit-section kit-alt" id="drive">
     <div class="kit-wrap kit-two">
       <div>
@@ -172,8 +204,8 @@
         <h2>Built on trusted public guidance</h2>
         <p class="kit-sub">Our guides are written in plain words from public guidance by Ready.gov, FEMA, CDC, EPA, FoodSafety.gov and the American Red Cross, with sources listed in each guide. These organizations do not endorse this product.</p>
         <div class="kit-guarantee">
-          <span class="kit-seal" aria-hidden="true">30</span>
-          <p><strong>10-day money-back guarantee.</strong> If the kit isn't useful to your family, email us within 10 days for a full refund. No questions asked.</p>
+          <span class="kit-seal" aria-hidden="true">10</span>
+          <p><strong>10-day money-back guarantee.</strong> If the digital kit isn't useful to your family, email us within 10 days for a full refund. No questions asked. Printed books are final sale.</p>
         </div>
       </div>
     </div>
@@ -183,7 +215,8 @@
     <div class="kit-wrap kit-faq">
       <h2>Questions</h2>
       <details><summary>What kind of disasters does it cover?</summary><p>Mostly the modern kind: bank, card and payment outages, internet and cell blackouts, ransomware attacks on hospitals, stores and fuel suppliers, scams and identity theft. It also covers natural events like storms and earthquakes, because the steps overlap.</p></details>
-      <details><summary>Is this a physical kit?</summary><p>No. It's a digital download, so there's nothing to ship. You put it on the laptop, phone or USB drive you already have.</p></details>
+      <details><summary>Is this a physical kit?</summary><p>The Complete Prep Kit is a digital download, so there's nothing to ship. You put it on the laptop, phone or USB drive you already have. If you want paper, <a href="#print">order the printed book</a> ($149, or $199 with the digital kit). It ships within 2 weeks.</p></details>
+      <details><summary>Can I return the printed book?</summary><p>No. Printed books are made to order, so they are final sale and not covered by the money-back guarantee. If yours arrives damaged or misprinted, email us within 10 days of delivery and we'll replace it free.</p></details>
       <details><summary>How big is the download?</summary><p>The kit is a small download, under 5 MB, and downloads in seconds. The big free libraries are optional. Our "Fill your drive" guide shows you how to add them, at the size you have room for, straight from their free official sources.</p></details>
       <details><summary>Do I need to buy a USB drive?</summary><p>Not for the kit itself. You only need extra space if you want the large offline libraries. A 128 or 256 GB drive is plenty; see our pick above.</p></details>
       <details><summary>Do I need to be good with computers?</summary><p>No. The "Setup night" walkthrough shows every click with a screenshot. If you can download a file and copy it to a USB drive, you can do this.</p></details>
@@ -218,6 +251,10 @@
 (function () {
   // Where the buy button goes. Swap in the Gumroad product link once it exists.
   var BUY_URL = 'https://jeffbloch.gumroad.com/l/edhvps';
+  // Printed book ($149) and printed book + kit ($199). Paste the Gumroad links here once they exist;
+  // until then the buttons open an email order to CONTACT.
+  var PRINT_URL = '';
+  var PRINT_KIT_URL = '';
   var MONTHLY_URL = 'https://jeffbloch.gumroad.com/l/hxrjbl';
   var CONTACT = 'contact@gladweprepared.com';
   var LAUNCH_ENDS = new Date('2027-02-01T00:00:00');
@@ -257,6 +294,14 @@
   }
   document.getElementById('drive-wait').href = mail('Preloaded drive waitlist',
     'Hi,\n\nPlease let me know when the preloaded Glad We Prepared drive is available.\n\nThanks!');
+  function printOrder(name, price) {
+    return mail('Order: ' + name + ' (' + price + ')',
+      'Hi,\n\nI would like to order the ' + name + ' for ' + price + ', shipping included.\n' +
+      'I understand printed orders are final sale (damaged or misprinted copies are replaced free).\n\n' +
+      'Name:\nShipping address (US):\nPhone (for the delivery service):\n\nThanks!');
+  }
+  document.getElementById('print-btn').href = PRINT_URL || printOrder('Printed Book', '$149');
+  document.getElementById('print-kit-btn').href = PRINT_KIT_URL || printOrder('Printed Book + Complete Prep Kit', '$199');
   addon.addEventListener('change', update);
   update();
 
