@@ -847,6 +847,16 @@ const GUIDES = [
     sources: [['State Department: crisis response', 'https://travel.state.gov/en/international-travel/help-abroad/crisis-response.html'], ['State Department: be ready for a crisis abroad', 'https://travel.state.gov/content/travel/en/international-travel/before-you-go/crisis_and_disaster_abroad_be_ready.html'], ['National Weather Service: tsunami safety', 'https://www.weather.gov/safety/tsunami-during']] }
 ];
 
+/* How-to topics: each guide sits in one topic, in this order on the page. */
+const GUIDE_CATS = [
+  { k: 'money', name: 'Money, scams and identity', blurb: 'Cards down, stolen money, identity theft, locked accounts', icon: 'isCard', color: '#1F6F4A', tint: '#E3F6EC', ids: ['cash', 'scammed', 'idtheft', 'freeze', 'locked'] },
+  { k: 'tech', name: 'Phones, internet and apps', blurb: 'Cell and app outages, staying in touch, backups', icon: 'isPhone', color: '#1D4ED8', tint: '#E4EEFB', ids: ['cell', 'appsdown', 'contact', 'backup', 'wikipedia'] },
+  { k: 'health', name: 'Pharmacy, hospital and medicine', blurb: 'Cyberattacks on care, medical needs in an outage', icon: 'isHealth', color: '#BE185D', tint: '#FCE7F1', ids: ['pharmacy', 'medical'] },
+  { k: 'power', name: 'Power outages', blurb: 'Charging, generators, food, water, heat and cooling', icon: 'isBolt', color: '#B4590A', tint: '#FDF0E2', ids: ['car', 'generator', 'freezer', 'water', 'heat', 'cook', 'cool'] },
+  { k: 'nature', name: 'Storms, fires, quakes and travel', blurb: 'Tornadoes, quakes, floods, smoke, evacuating, travel', icon: 'isStorm', color: '#3B4A6B', tint: '#ECEFF5', ids: ['tornado', 'quake', 'flood', 'smoke', 'evacuate', 'travel'] }
+];
+const catOf = (id) => (GUIDE_CATS.find((c) => c.ids.includes(id)) || GUIDE_CATS[0]).k;
+
 /* The page's data and behavior (ported from the clickable prototype). */
 class Component extends DCLogic {
   constructor(props) {
@@ -855,7 +865,7 @@ class Component extends DCLogic {
       area: null,
       level: 1,
       topic: 'money',
-      sit: 'all', openGuide: null, shareOpen: null, shareMsg: '', openSkill: null,
+      sit: 'all', openCat: null, openGuide: null, shareOpen: null, shareMsg: '', openSkill: null,
       collected: {}, deckLevel: 'all', deckTopic: 'all',
       panelQ: 'My bank app has been down for 3 days and my card keeps getting declined.', panelPicked: ['em', 'reg', 'coach', 'collapse', 'grandma'], panelCat: 'all', panelAsked: true, panelSeen: {},
       facts: 'All 4 of us safe at home. Cards and internet out since Tuesday. We have food and water for 2 weeks.',
@@ -866,7 +876,7 @@ class Component extends DCLogic {
   openFromHash(hash) {
     const g = /^#guide-([a-z]+)$/.exec(hash || '');
     if (g && GUIDES.some((x) => x.id === g[1])) {
-      this.setState({ area: 'howto', sit: 'all', openGuide: g[1], shareOpen: null });
+      this.setState({ area: 'howto', sit: 'all', openCat: catOf(g[1]), openGuide: g[1], shareOpen: null });
       window.gwpGo('guide-' + g[1]);
       return;
     }
@@ -884,16 +894,16 @@ class Component extends DCLogic {
       match: ['Matches official guidance', '#E3F6EC', '#17633F'],
       reasonable: ['Goes further, reasonable', '#E4EEFB', '#1F4E8C'],
       caution: ['Goes further, use caution', '#FCEFD9', '#7A420A'],
-      conflict: ['Use caution: some tips conflict with evidence', '#FBE4E1', '#8E271E']
+      conflict: ['Use caution: this tip conflicts with historical evidence', '#FBE4E1', '#8E271E']
     };
     const pill = (f) => 'background:' + FLAGS[f][1] + ';color:' + FLAGS[f][2] + ';padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800';
 
     const A = [
-      { k: 'prep', name: 'Prepare', icon: 'P', color: '#1E8C57', tint: '#E3F6EC', blurb: 'Your level, rated tips, checklist and plan' },
+      { k: 'prep', name: 'Prepare', icon: 'P', color: '#1E8C57', tint: '#E3F6EC', blurb: 'Pick how ready you want to be, then tick off your checklist' },
       { k: 'learn', name: 'Learn', icon: 'L', color: '#1458B8', tint: '#E4EEFB', blurb: 'Explainers, every rated tip, AI quotes and scam help' },
       { k: 'ai', name: 'AI or not AI', icon: 'A', color: '#7B5CF0', tint: '#F1EDFE', blurb: 'A 10-level guide to the AI debate', href: 'ai.html' },
       { k: 'good', name: 'Good news', icon: 'N', color: '#6B3FA0', tint: '#F1EBFA', blurb: 'History, perspective and people helping people' },
-      { k: 'howto', name: 'Step-by-step how-tos', icon: 'S', color: '#B4590A', tint: '#FDF0E2', blurb: 'For cyber or natural disasters' }
+      { k: 'howto', name: 'Step-by-step how-tos', icon: 'S', color: '#B4590A', tint: '#FDF0E2', blurb: 'Quick help for cyber or natural disasters, by topic' }
     ];
     const areas = A.map((a) => {
       const on = a.k === s.area;
@@ -909,7 +919,7 @@ class Component extends DCLogic {
     });
 
     const L = [
-      { n: 1, name: 'Weekend ready', flagKey: 'match', cost: 'Low',
+      { n: 1, dur: '3 days', name: 'Weekend ready', flagKey: 'match', cost: 'Low',
         scenario: 'A storm or outage knocks out power, cards and ATMs for a few days.',
         ai: ['Agree on a family code word for urgent calls.', 'Hang up on urgent money requests and call back on a number you know.', 'Never pay strangers with gift cards, wire transfers or crypto.', 'Turn on two-step sign-in for email and bank accounts.'],
         backers: 'FEMA (Ready.gov), UK "Be Ready," EU 72-hour advice',
@@ -919,7 +929,7 @@ class Component extends DCLogic {
         comms: ['Battery or hand-crank radio.', 'Charged power bank for each phone.', 'Text instead of calling when networks are busy.', 'Save phone and power bank battery for important calls and texts: skip scrolling, videos and games, and turn on low-power mode.'],
         food: ['3 days of food you can eat without cooking.', '1 gallon of water per person per day, for 3 days.', 'Flashlight and a first-aid kit.', 'A manual can opener, kept with your canned food.'],
         family: ['Choose one out-of-town contact for everyone to report to.', "Print everyone's phone numbers.", 'Lock doors and windows, and keep entry lights on at night.'] },
-      { n: 2, name: 'Two weeks steady', flagKey: 'match', cost: 'Low to medium',
+      { n: 2, dur: '2 weeks', name: 'Two weeks steady', flagKey: 'match', cost: 'Low to medium',
         scenario: 'A regional disaster leaves banks, cards or the internet down for one to two weeks.',
         ai: ['Turn on automatic updates for phones and computers.', 'Use a password manager.', 'Make social media private.', 'Walk older relatives through scam warning signs.'],
         backers: 'American Red Cross, CDC, Washington State, Sweden',
@@ -929,7 +939,7 @@ class Component extends DCLogic {
         comms: ['Walkie-talkies or GMRS radios for the household and neighbors.', 'Printed contact list and local map.'],
         food: ['Two weeks of water; replace stored water every 6 months.', 'Two weeks of shelf-stable food.', 'A 7-day supply of medicine.'],
         family: ['Agree a daily check-in time.', 'Give each relative a role: relay, document keeper, host.', 'Save a Facts, Feelings, Needs message template.', 'Get to know your neighbors and agree to watch out for each other.', 'Take photos of your valuables for a simple home inventory.'] },
-      { n: 3, name: 'Three-month cushion', flagKey: 'reasonable', cost: 'Medium',
+      { n: 3, dur: '3 months', name: 'Three-month cushion', flagKey: 'reasonable', cost: 'Medium',
         scenario: 'A job loss, a price spike, or months of patchy store shelves.',
         ai: ['Freeze your credit with all three credit bureaus.', 'Keep paper copies of key contacts and account recovery codes.'],
         backers: 'Michał Zalewski, The Prepared, The Survival Mom, Latter-day Saints guidance',
@@ -939,7 +949,7 @@ class Component extends DCLogic {
         comms: ['Entry-level ham radio license: about a week of study and about $40.'],
         food: ['A three-month pantry of foods you normally eat, rotated.', 'A water filter or purification method.', 'Extra medicine where your insurance allows.'],
         family: ['One relative or household member with a ham radio license.', 'A relative holds copies of your documents.'] },
-      { n: 4, name: 'Self-reliant home', flagKey: 'caution', cost: 'High',
+      { n: 4, dur: '6 to 12 months', name: 'Self-reliant home', flagKey: 'caution', cost: 'High',
         scenario: 'A long regional breakdown in food and fuel supply chains.',
         ai: [],
         backers: 'USU Extension food storage plan, homesteaders, Fernando "FerFAL" Aguirre',
@@ -949,7 +959,7 @@ class Component extends DCLogic {
         comms: ['Longer-range ham radio.', 'A neighborhood radio net.'],
         food: ['6 to 12 months of staples such as rice, beans and wheat.', 'A garden and rain catchment.', 'Solar power for essentials.'],
         family: ['A written plan for reuniting if travel is cut off.'] },
-      { n: 5, name: 'Collapse planning', flagKey: 'conflict', cost: 'Very high',
+      { n: 5, dur: '1 year +', name: 'Collapse planning', flagKey: 'conflict', cost: 'Very high',
         scenario: 'A lasting breakdown of law and order.',
         ai: [],
         backers: 'Fringe channels and authors',
@@ -961,12 +971,12 @@ class Component extends DCLogic {
         family: ['Pre-agreed off-grid meeting points.'] }
     ];
     const curRaw = L[s.level - 1];
-    const cur = Object.assign({}, curRaw, { flag: FLAGS[curRaw.flagKey][0], flagStyle: pill(curRaw.flagKey) });
+    const cur = Object.assign({}, curRaw, { flag: curRaw.flagKey === 'conflict' ? 'Use caution: some tips here conflict with historical evidence' : FLAGS[curRaw.flagKey][0], flagStyle: pill(curRaw.flagKey) });
     const levels = L.map((l) => {
       const on = l.n === s.level;
       const reached = l.n <= s.level;
       return {
-        n: l.n, name: l.name, pressed: on ? 'true' : 'false',
+        n: l.n, name: l.name, dur: l.dur, pressed: on ? 'true' : 'false',
         pick: () => this.setState({ level: l.n }),
         jump: () => { this.setState({ level: l.n }); window.gwpGo('gwp-levels'); },
         miniStyle: 'display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px 6px 6px;border-radius:999px;font-weight:800;font-size:15px;color:#1A1A1A;cursor:pointer;background:' + (on ? '#F1EDFE' : '#FFFFFF') + ';border:2px solid ' + (on ? '#7B5CF0' : '#E1E4EA'),
@@ -1166,7 +1176,9 @@ class Component extends DCLogic {
         helpOpen: s.helpTip === id ? 'true' : 'false', showHelp: s.helpTip === id,
         toggleHelp: () => this.setState({ helpTip: this.state.helpTip === id ? null : id }),
         btnStyle: 'flex:1;min-height:44px;border-radius:999px;font-weight:800;font-size:14px;border:none;' + (on ? 'background:#2BB673;color:#fff;box-shadow:0 3px 0 #1E8C57' : 'background:#2F6FDF;color:#fff;box-shadow:0 3px 0 #1F55B8'),
-        collect: () => { const c = Object.assign({}, this.state.collected); c[id] = !c[id]; this.setState({ collected: c }); } };
+        justAdded: on && s.lastAdded === id,
+        goPlan: () => { this.setState({ area: 'prep', lastAdded: null }); window.gwpGo('gwp-myplan'); },
+        collect: () => { const c = Object.assign({}, this.state.collected); c[id] = !c[id]; this.setState({ collected: c, lastAdded: c[id] ? id : null }); } };
     };
     const prepTips = TIPS.filter((r) => r[1] === s.level && r[2] === s.topic).map(tipView);
     const deck = TIPS.filter((r) => (s.deckLevel === 'all' || r[1] === s.deckLevel) && (s.deckTopic === 'all' || r[2] === s.deckTopic)).map(tipView);
@@ -1175,6 +1187,19 @@ class Component extends DCLogic {
     const topicChips = [['all', 'All topics'], ['money', 'Money'], ['comms', 'Communications'], ['food', 'Food and water'], ['family', 'Family'], ['ai', 'AI-era safety']].map(([k, label]) => ({ label, pressed: s.deckTopic === k ? 'true' : 'false', style: chip(s.deckTopic === k), pick: () => this.setState({ deckTopic: k }) }));
     const collectedCount = TIPS.filter((r) => s.collected[r[0]]).length;
     const kit = TIPS.filter((r) => s.collected[r[0]]).map(tipView);
+    const planText = 'My preparedness plan from Glad We Prepared:\n\n' + kit.map((k, i) => (i + 1) + '. ' + k.title + ': ' + k.text).join('\n\n') + '\n\nhttps://gladweprepared.com/#prepare';
+    const planPill = 'display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #2F6FDF;background:#FFFFFF;color:#2F6FDF;font-weight:800;font-size:14px;text-decoration:none';
+    const sendPlan = {
+      mail: 'mailto:?subject=' + encodeURIComponent('My preparedness plan') + '&body=' + encodeURIComponent(planText),
+      sms: 'sms:?&body=' + encodeURIComponent(planText),
+      pill: planPill, mainPill: planPill.replace('background:#FFFFFF;color:#2F6FDF', 'background:#2F6FDF;color:#FFFFFF'),
+      msg: s.planMsg || '',
+      copy: () => {
+        const ok = () => this.setState({ planMsg: 'Copied. Paste it into a note, email or text.' });
+        const no = () => this.setState({ planMsg: 'Copying is not available here. Use Email or Text instead.' });
+        try { navigator.clipboard.writeText(planText).then(ok, no); } catch (e) { no(); }
+      }
+    };
 
 
     const PCAT = { official: ['Official agencies', '#1458B8'], money: ['Financial planners', '#17784A'], home: ['Homesteaders', '#B35C00'], survival: ['Survival experts', '#6B3FA0'], elder: ['Depression-era grandparent', '#8A5A2B'] };
@@ -1309,6 +1334,21 @@ class Component extends DCLogic {
           try { window.print(); } catch (e) { done(); }
         } };
     });
+    const byId = {};
+    guides.forEach((g) => { byId[g.id] = g; });
+    const guideCats = GUIDE_CATS.map((c) => {
+      const open = s.openCat === c.k;
+      const list = c.ids.map((id) => byId[id]).filter(Boolean);
+      const out = { anchor: 'gcat-' + c.k, name: c.name, blurb: c.blurb, count: list.length + (list.length === 1 ? ' guide' : ' guides'),
+        open, expanded: open ? 'true' : 'false', guides: list,
+        toggle: () => this.setState({ openCat: open ? null : c.k, openGuide: null, shareOpen: null }),
+        boxStyle: 'background:#FFFFFF;border-radius:18px;box-shadow:0 3px 0 ' + (open ? c.color : '#D7DAE0') + ';border:2px solid ' + (open ? c.color : '#FFFFFF') + ';scroll-margin-top:16px',
+        iconStyle: 'flex:none;width:52px;height:52px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;color:' + c.color + ';background:' + c.tint,
+        countStyle: 'align-self:flex-start;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:' + c.tint + ';color:' + c.color,
+        chevStyle: 'flex:none;font-size:26px;line-height:1;color:' + c.color + ';transition:transform .15s;transform:rotate(' + (open ? '90deg' : '0deg') + ')' };
+      ['isCard', 'isPhone', 'isHealth', 'isBolt', 'isStorm'].forEach((k) => { out[k] = c.icon === k; });
+      return out;
+    });
     const history = HISTORY_ORDER.map((k) => HISTORY[k]);
     const skills = SKILLS.map((k) => {
       const open = s.openSkill === k.id;
@@ -1326,7 +1366,7 @@ class Component extends DCLogic {
       goAiTips: () => { this.setState({ area: 'learn', deckLevel: 'all', deckTopic: 'ai' }); window.gwpGo('gwp-deck'); },
       levels, cur, topics, topicLabel, actions, experts,
       fillWidth: ((s.level - 1) * 20) + '%',
-      shareSite, shareList, shareMsg, sitChips, guides, guideCount: guides.length, skills, history, quotes, scamLinks,
+      shareSite, shareList, shareMsg, sitChips, guides, guideCount: guides.length, guideCats, guideTotal: GUIDES.length, catTotal: GUIDE_CATS.length, skills, history, quotes, scamLinks,
       facts: s.facts, feelings: s.feelings, needs: s.needs,
       setFacts: (e) => this.setState({ facts: e.target.value }),
       setFeelings: (e) => this.setState({ feelings: e.target.value }),
@@ -1335,7 +1375,7 @@ class Component extends DCLogic {
       panelQ: s.panelQ, setPanelQ: (e) => this.setState({ panelQ: e.target.value, panelAsked: false }), panelSamples, panelCats, panelList, panelPicked, panelCount: s.panelPicked.length,
       panelAsked: s.panelAsked && s.panelPicked.length > 0, panelAnswers, panelTopic: sit.topic.toUpperCase(), panelNoneMatched: !sitKey,
       askPanel: () => this.setState({ panelAsked: true, panelSeen: markSeen(this.state.panelQ) }),
-      prepTips, deck, kit, kitEmpty: kit.length === 0, deckCount: deck.length, lvlChips, topicChips, collectedCount, tipTotal: TIPS.length,
+      prepTips, deck, kit, kitEmpty: kit.length === 0, hasPlan: kit.length > 0, sendPlan, deckCount: deck.length, lvlChips, topicChips, collectedCount, tipTotal: TIPS.length,
       showCost: !!s.showCost, costPressed: s.showCost ? 'true' : 'false', costLabel: s.showCost ? 'Hide cost estimates' : 'Show cost estimates',
       toggleCost: () => this.setState({ showCost: !this.state.showCost }),
       costToggleStyle: 'min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:800;' + (s.showCost ? 'background:#1E8C57;color:#fff;border:2px solid #1E8C57' : 'background:#fff;color:#1E8C57;border:2px solid #BFE3CF'),

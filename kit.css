@@ -97,3 +97,28 @@ body.kit { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; background
 .kit-left { text-align: left; }
 .kit-btn-add { display: flex; margin-top: 10px; }
 .kit-btn-add[hidden] { display: none; }
+/* "What you get" list inside the buy box. */
+.kit-get { margin: 0 0 16px; padding: 14px 16px; border-radius: 14px; background: #F7F9FD; border: 1px solid #DCE6F7; }
+.kit-get-title { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3B4A6B; }
+.kit-get ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 15px; font-weight: 600; }
+.kit-get li { display: flex; gap: 10px; align-items: flex-start; }
+.kit-get li span { flex: 0 0 22px; text-align: center; }
+.kit-get-more { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; }
+/* Comparison table, right under the hero, with its own buy button. */
+.kit-compare { padding-top: 40px; }
+.kit-compare-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 20px; }
+.kit-compare-cta .kit-btn { display: inline-flex; }
+.kit-compare-cta span { font-size: 14px; font-weight: 700; color: #1E8E3E; }
+/* 21-Day Ready Plan feature. */
+.kit-plan { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px; align-items: center; margin: 0 0 20px; padding: 24px; border-radius: 20px; background: linear-gradient(135deg, #EEF3FE, #F4F1FE); border: 2px solid #DCE6F7; }
+.kit-plan-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: #7B5CF0; color: #FFFFFF; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+.kit-plan h3 { margin: 0 0 6px; font-size: 24px; font-weight: 800; }
+.kit-plan p { margin: 0; font-size: 16px; color: #3C4043; }
+.kit-weeks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.kit-weeks li { background: #FFFFFF; border-radius: 14px; padding: 14px; box-shadow: 0 2px 0 #DCE6F7; display: flex; flex-direction: column; gap: 4px; }
+.kit-weeks strong { font-size: 13px; font-weight: 800; color: #7B5CF0; text-transform: uppercase; letter-spacing: 0.05em; }
+.kit-weeks span { font-size: 17px; font-weight: 800; }
+.kit-weeks em { font-style: normal; font-size: 14px; color: #5F6368; }
+@media (max-width: 860px) {
+  .kit-plan, .kit-weeks { grid-template-columns: 1fr; }
+}
