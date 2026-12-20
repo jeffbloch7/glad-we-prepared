@@ -1283,8 +1283,8 @@ class Component extends DCLogic {
     const host = location.hostname || '';
     const base = /(^|\.)(assistantready\.com|gladweprepared\.com)$/.test(host) ? location.origin + location.pathname : 'https://gladweprepared.com/';
     const pillBtn = 'display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #2F6FDF;background:#FFFFFF;color:#2F6FDF;font-weight:800;font-size:14px;text-decoration:none';
-    const makeShare = (key, label, title, text, hash) => {
-      const url = hash === null ? '' : base + (hash || '');
+    const makeShare = (key, label, title, text, hash, fullUrl) => {
+      const url = fullUrl || (hash === null ? '' : base + (hash || ''));
       const body = url ? text + ' ' + url : text;
       const open = s.shareOpen === key;
       return { open, label, expanded: open ? 'true' : 'false', groupLabel: 'Ways to share', msg: open ? s.shareMsg : '',
@@ -1313,7 +1313,10 @@ class Component extends DCLogic {
     const guides = GUIDES.filter((g) => s.sit === 'all' || g.sits.includes(s.sit)).map((g) => {
       const open = s.openGuide === g.id;
       const f = g.fact ? HISTORY[g.fact] : null;
-      const sh = makeShare('g-' + g.id, 'Share this guide', g.title, 'This short guide could help us: "' + g.title + '."', '#guide-' + g.id);
+      // Each guide also has its own page (guides/<slug>.html, built by .github/scripts/gwp_pages.js).
+      const page = typeof GUIDE_PAGES !== 'undefined' ? GUIDE_PAGES[g.id] : '';
+      const pageUrl = page ? base.replace(/[^/]*$/, '') + page : '';
+      const sh = makeShare('g-' + g.id, 'Share this guide', g.title, 'This short guide could help us: "' + g.title + '."', '#guide-' + g.id, pageUrl);
       return { id: g.id, anchor: 'guide-' + g.id, title: g.title, summary: g.summary, time: g.time, open, expanded: open ? 'true' : 'false',
         cls: open ? 'gwp-guide gwp-guide-open' : 'gwp-guide',
         openLabel: open ? 'Close guide' : 'Open guide',
@@ -1326,6 +1329,7 @@ class Component extends DCLogic {
         warn: g.warn.map((t) => ({ text: t })),
         hasFact: !!f, fact: f || { yr: '', h: '', t: '', src: '', url: '' },
         sources: g.sources.map(([name, url]) => ({ name, url })),
+        hasPage: !!page, page: page || '',
         hasFaq: !!(typeof GUIDE_FAQS !== 'undefined' && GUIDE_FAQS[g.id]),
         faq: ((typeof GUIDE_FAQS !== 'undefined' && GUIDE_FAQS[g.id]) || []).map(([q, a]) => ({ q, a })),
         share: sh,

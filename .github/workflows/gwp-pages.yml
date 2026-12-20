@@ -38,8 +38,13 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Rebuild guide pages from app.js"
+          changed=$(git diff --name-only HEAD~1 HEAD)
           for i in 1 2 3; do
-            git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && exit 0
+            if git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}; then
+              sleep 60
+              python3 .github/scripts/indexnow.py $changed
+              exit 0
+            fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done

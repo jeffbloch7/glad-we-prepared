@@ -1,0 +1,28 @@
+/* Built by .github/scripts/gwp_pages.js from app.js. Do not edit by hand. */
+const GUIDE_PAGES = {
+ "cash": "guides/cards-and-atms-not-working.html",
+ "cell": "guides/cell-phone-service-down.html",
+ "pharmacy": "guides/cyberattack-pharmacy-doctor-hospital.html",
+ "appsdown": "guides/apps-websites-cloud-services-down.html",
+ "contact": "guides/stay-in-touch-when-phones-are-down.html",
+ "backup": "guides/back-up-files-ransomware.html",
+ "locked": "guides/locked-out-of-email-or-social-media.html",
+ "scammed": "guides/money-stolen-online-what-to-do.html",
+ "idtheft": "guides/identity-stolen-what-to-do.html",
+ "freeze": "guides/freeze-your-credit-all-3-bureaus.html",
+ "wikipedia": "guides/keep-wikipedia-offline.html",
+ "car": "guides/charge-phone-laptop-from-car.html",
+ "generator": "guides/generator-well-pump-propane.html",
+ "freezer": "guides/fridge-freezer-food-safety-power-outage.html",
+ "water": "guides/make-water-safe-to-drink.html",
+ "heat": "guides/stay-warm-without-power.html",
+ "medical": "guides/medical-needs-power-outage.html",
+ "cook": "guides/cook-without-power.html",
+ "cool": "guides/stay-cool-without-air-conditioning.html",
+ "smoke": "guides/wildfire-smoke-protect-your-lungs.html",
+ "flood": "guides/flooded-basement-safety.html",
+ "evacuate": "guides/evacuate-with-family-and-pets.html",
+ "tornado": "guides/tornado-warning-where-to-shelter.html",
+ "quake": "guides/earthquake-what-to-do.html",
+ "travel": "guides/disaster-while-traveling.html"
+};

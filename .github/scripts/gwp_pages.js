@@ -482,6 +482,9 @@ function main() {
   // Remove pages for guides that no longer exist.
   fs.readdirSync(outDir).filter((f) => f.endsWith('.html') && !keep.has(f)).forEach((f) => fs.unlinkSync(path.join(outDir, f)));
   fs.writeFileSync(path.join(outDir, 'index.html'), guideIndex(data, bySlug));
+  // Map of guide id -> its page, so the planner can link and share each guide's own page.
+  fs.writeFileSync(path.join(ROOT, 'guide-pages.js'), '/* Built by .github/scripts/gwp_pages.js from app.js. Do not edit by hand. */\nconst GUIDE_PAGES = ' +
+    JSON.stringify(Object.fromEntries(data.GUIDES.map((g) => [g.id, `guides/${slugOf(g)}.html`])), null, 1) + ';\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap(data));
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), llms(data));
   fs.writeFileSync(path.join(ROOT, 'robots.txt'), ROBOTS);
