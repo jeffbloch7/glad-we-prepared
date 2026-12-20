@@ -65,6 +65,8 @@ KINDS = [
         'name': 'power outage',
         'query': '("power outage" OR "power outages" OR "without power" OR "lost power" OR blackout)',
         'must': re.compile(r'\b(power outages?|without power|lost power|lose power|losing power|power (is |was )?(out|restored|cut)|(power|grid|electric\w*) blackouts?|blackouts? (hit|across|leave|leaves|left))\b', re.I),
+        # Big power outages are rarer, so look back further before giving up.
+        'days': 14,
         'avoid': re.compile(r'\b(tv|television|broadcast|media|movie|film|game|album|song|nfl|nba|league|club)\b', re.I),
     },
 ]
@@ -88,8 +90,8 @@ def fetch(url, timeout=30):
         return r.read()
 
 
-def search(query):
-    q = f'{query} {SITE_Q} when:{MAX_AGE_DAYS}d'
+def search(query, days):
+    q = f'{query} {SITE_Q} when:{days}d'
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode(
         {'q': q, 'hl': 'en-US', 'gl': 'US', 'ceid': 'US:en'})
     root = ET.fromstring(fetch(url))
@@ -116,9 +118,10 @@ def search(query):
 
 def pick(kind, used):
     matches = []
-    for item in search(kind['query']):
+    days = kind.get('days', MAX_AGE_DAYS)
+    for item in search(kind['query'], days):
         t = item['title']
-        if NOW - item['when'] > dt.timedelta(days=MAX_AGE_DAYS):
+        if NOW - item['when'] > dt.timedelta(days=days):
             continue
         if SKIP.search(t) or kind['avoid'].search(t) or not kind['must'].search(t):
             continue
