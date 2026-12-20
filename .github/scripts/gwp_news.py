@@ -60,8 +60,8 @@ GDELT_THREAT = '(cyberattack OR ransomware OR hackers OR "data breach" OR scam O
 GDELT_QUERY = GDELT_AI + ' ' + GDELT_THREAT + ' sourcelang:english'
 X_QUERY = '(AI OR deepfake OR "voice clone") (cyberattack OR ransomware OR hacked OR scam OR breach) lang:en -is:retweet'
 
-MAX_STORIES = 40
-MAX_AGE_DAYS = 4
+MAX_STORIES = 60
+MAX_AGE_DAYS = 7
 
 
 def get(url, headers=None, timeout=40):
