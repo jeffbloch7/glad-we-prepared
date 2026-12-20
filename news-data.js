@@ -1,6 +1,6 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-20T18:07Z",
+ "updated": "2026-12-20T20:27Z",
  "news": [
   {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -414,11 +414,11 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 63,
+  "score": 60,
   "level": "calm",
   "day": "2026-12-19",
-  "vsTypical": 1.51,
-  "weekTrend": 2.35,
+  "vsTypical": 1.38,
+  "weekTrend": 2.3,
   "history": [
    {
     "d": "2026-10-06",
@@ -658,7 +658,7 @@ window.GWP_NEWS = {
    },
    {
     "d": "2026-12-19",
-    "v": 0.11793
+    "v": 0.10807
    }
   ],
   "headlines": [
@@ -675,7 +675,5 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
- ]
+ "problems": []
 };
