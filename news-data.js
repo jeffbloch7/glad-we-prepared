@@ -1,6 +1,6 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-20T17:59Z",
+ "updated": "2026-12-20T18:00Z",
  "news": [
   {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -661,7 +661,18 @@ window.GWP_NEWS = {
     "v": 0.11793
    }
   ],
-  "headlines": []
+  "headlines": [
+   {
+    "title": "AI Impersonation Scam Targets Cuban-American Immigration Lawyer, Steals Nearly $10, 000",
+    "url": "https://www.cubaheadlines.com/articles/348748",
+    "outlet": "cubaheadlines.com"
+   },
+   {
+    "title": "No holiday from hacks as cyber attacks hobble retailers",
+    "url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
+    "outlet": "portnews.com.au"
+   }
+  ]
  },
  "x": null,
  "problems": []
