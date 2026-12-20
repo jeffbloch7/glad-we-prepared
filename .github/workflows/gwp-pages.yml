@@ -8,6 +8,8 @@ on:
     paths:
       - 'prepared/app.js'
       - 'app.js'
+      - 'faqs.js'
+      - 'ai-levels.js'
       - '.github/scripts/gwp_pages.js'
   workflow_dispatch:
 

@@ -1301,6 +1301,8 @@ class Component extends DCLogic {
         warn: g.warn.map((t) => ({ text: t })),
         hasFact: !!f, fact: f || { yr: '', h: '', t: '', src: '', url: '' },
         sources: g.sources.map(([name, url]) => ({ name, url })),
+        hasFaq: !!(typeof GUIDE_FAQS !== 'undefined' && GUIDE_FAQS[g.id]),
+        faq: ((typeof GUIDE_FAQS !== 'undefined' && GUIDE_FAQS[g.id]) || []).map(([q, a]) => ({ q, a })),
         share: sh,
         print: () => {
           document.body.setAttribute('data-print', 'guide');

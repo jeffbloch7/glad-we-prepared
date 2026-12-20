@@ -21,3 +21,7 @@
   .ai-header, .gd-share, .gd-foot, .gd-crumbs { display: none !important; }
   .gd-now, .gd-warn, .ai-card { break-inside: avoid; }
 }
+.gd-faq h3 { font-size: 17px; margin: 14px 0 4px; }
+.gd-faq h3:first-of-type { margin-top: 4px; }
+.gd-faq p { margin: 0; }
+.gd-h3 { font-size: 17px; margin: 0 0 6px; }

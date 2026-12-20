@@ -35,7 +35,17 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 ## Other sections
 
 - [All guides by situation](https://gladweprepared.com/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
-- [AI or not AI](https://gladweprepared.com/ai.html): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
+- [AI or not AI](https://gladweprepared.com/ai/): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
+  - [Level 1: What is AI, anyway?](https://gladweprepared.com/ai/level-1-what-is-ai.html): AI is software that learns patterns from lots of examples, instead of only following rules a person wrote.
+  - [Level 2: How chatbots really work](https://gladweprepared.com/ai/level-2-how-chatbots-work.html): A chatbot is a giant word-prediction machine that has read a huge amount of text. Even its makers cannot fully explain how it does what it does.
+  - [Level 3: AI in everyday life: the good and the tricky](https://gladweprepared.com/ai/level-3-ai-in-everyday-life.html): AI is already saving lives in hospitals and classrooms, and it is already being used to scam, fake and manipulate. Both are true at once.
+  - [Level 4: Jobs, money and lessons from history](https://gladweprepared.com/ai/level-4-ai-jobs-and-money.html): Every big technology has killed some jobs and created others. The debate is whether AI is just the next one, or something new.
+  - [Level 5: Getting AI to do what we mean](https://gladweprepared.com/ai/level-5-getting-ai-to-do-what-we-mean.html): The hardest part of AI safety is not stopping evil robots. It is getting a powerful system to want what we actually meant, not just what we said.
+  - [Level 6: Meet the camps](https://gladweprepared.com/ai/level-6-ai-debate-camps.html): The AI debate is not just two sides. There are about seven camps, and understanding each one helps you see where other people are coming from.
+  - [Level 7: Power: who controls AI, and should AI control us?](https://gladweprepared.com/ai/level-7-who-controls-ai.html): Whoever controls the most powerful AI could gain enormous economic, military and political power. That raises two questions: who should hold it, and should AI ever hold it itself?
+  - [Level 8: The case that AI could get out of control](https://gladweprepared.com/ai/level-8-could-ai-get-out-of-control.html): The serious version of the "AI could end humanity" argument is not about evil robots. It is about goals, power and speed. Here it is, with the main responses.
+  - [Level 9: Thinking clearly: odds, values and proof](https://gladweprepared.com/ai/level-9-thinking-clearly-about-ai-risk.html): Smart people disagree about AI partly over facts, but mostly over how to act when nobody knows the odds. These are the tools to think it through.
+  - [Level 10: The rules, and the big debate](https://gladweprepared.com/ai/level-10-ai-rules-and-the-big-debate.html): Where AI rules stand today, the menu of options, and a debate between two tech CEOs and a scientist who wants it unplugged.
 - [AI news and AI Fear Index](https://gladweprepared.com/news.html): daily AI headlines from established outlets and a daily gauge of AI-related scam and cyberattack news.
 - [Complete Prep Kit](https://gladweprepared.com/kit.html): a $129 digital download with every guide offline, a printable family binder and a curated offline library.
 - [About Glad We Prepared](https://gladweprepared.com/about.html): how the advice is chosen and checked.
