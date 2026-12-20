@@ -1,6 +1,6 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-20T18:00Z",
+ "updated": "2026-12-20T18:07Z",
  "news": [
   {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -675,5 +675,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
