@@ -1,7 +1,23 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-20T16:00Z",
+ "updated": "2026-12-20T20:27Z",
  "news": [
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-20T17:26Z",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "tag": "AI"
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-20T16:10Z",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "tag": "AI"
+  },
   {
    "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
@@ -267,22 +283,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-18T01:32Z",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-   "tag": "AI"
-  },
-  {
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-17T22:16Z",
-   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "tag": "AI"
-  },
-  {
    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
    "outlet": "Ars Technica",
@@ -414,16 +414,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 87,
-  "level": "busy",
-  "day": "2026-12-17",
-  "vsTypical": 2.67,
-  "weekTrend": 1.85,
+  "score": 60,
+  "level": "calm",
+  "day": "2026-12-19",
+  "vsTypical": 1.38,
+  "weekTrend": 2.3,
   "history": [
-   {
-    "d": "2026-10-02",
-    "v": 0.04317
-   },
    {
     "d": "2026-10-06",
     "v": 0.03993
@@ -659,23 +655,25 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-17",
     "v": 0.20373
+   },
+   {
+    "d": "2026-12-19",
+    "v": 0.10807
    }
   ],
   "headlines": [
    {
-    "title": "Ghana Banking Cyberattack Is a Wake-Up Call: Are We Prepared for the Dark Side of AI? – Ghanamma. com",
-    "url": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-29/",
-    "outlet": "ghanamma.com"
+    "title": "AI Impersonation Scam Targets Cuban-American Immigration Lawyer, Steals Nearly $10, 000",
+    "url": "https://www.cubaheadlines.com/articles/348748",
+    "outlet": "cubaheadlines.com"
    },
    {
-    "title": "PM: Source of cyberattacks hard to track",
-    "url": "https://www.thestar.com.my/news/nation/2026/12/19/pm-source-of-cyberattacks-hard-to-track",
-    "outlet": "thestar.com.my"
+    "title": "No holiday from hacks as cyber attacks hobble retailers",
+    "url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
+    "outlet": "portnews.com.au"
    }
   ]
  },
  "x": null,
- "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
- ]
+ "problems": []
 };
