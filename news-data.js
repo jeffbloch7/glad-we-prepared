@@ -1,7 +1,71 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-21T20:08Z",
+ "updated": "2026-12-21T23:27Z",
  "news": [
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "outlet": "The Verge",
+   "date": "2026-12-21T23:05Z",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI…",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-21T22:46Z",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "tag": "AI"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-21T21:55Z",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "tag": "Safety"
+  },
+  {
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "outlet": "Wired",
+   "date": "2026-12-21T21:52Z",
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-21T21:35Z",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "tag": "Safety"
+  },
+  {
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-21T21:08Z",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "tag": "AI"
+  },
+  {
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-21T20:46Z",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "tag": "Safety"
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-21T20:14Z",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "tag": "AI"
+  },
   {
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -83,30 +147,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-21T14:53Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T14:52Z",
-   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T14:34Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "tag": "AI"
-  },
-  {
    "title": "Instinct is the first AI agent given access to Amazon listings",
    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
    "outlet": "The Verge",
@@ -161,14 +201,6 @@ window.GWP_NEWS = {
    "date": "2026-12-21T02:03Z",
    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
    "tag": "Safety"
-  },
-  {
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T01:00Z",
-   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-   "tag": "AI"
   },
   {
    "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
@@ -259,14 +291,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Of course AI can’t make GTA VI",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "outlet": "The Verge",
-   "date": "2026-12-19T14:00Z",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled…",
-   "tag": "AI"
-  },
-  {
    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
    "outlet": "Wired",
@@ -315,14 +339,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-   "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-   "outlet": "Wired",
-   "date": "2026-12-18T11:00Z",
-   "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-   "tag": "AI"
-  },
-  {
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -360,14 +376,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-16T18:47Z",
    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "tag": "AI"
-  },
-  {
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-16T17:49Z",
-   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
    "tag": "AI"
   },
   {
@@ -669,10 +677,29 @@ window.GWP_NEWS = {
     "v": 0.12247
    }
   ],
-  "headlines": []
+  "headlines": [
+   {
+    "title": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
+    "url": "http://www.reflector.com/news/national/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/article_3a2681b5-256e-58df-a483-dfd0a6ab6e27.html",
+    "outlet": "reflector.com"
+   },
+   {
+    "title": "AI-powered hacking kits supercharge cyber criminals",
+    "url": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
+    "outlet": "ewn.co.za"
+   },
+   {
+    "title": "Australia Home Affairs hit by cyber incident as wave of attacks disrupt Woolworths and Aldi",
+    "url": "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
+    "outlet": "fortune.com"
+   },
+   {
+    "title": "Businesses may have only minutes to patch vulnerabilities as AI accelerates cyberattacks: Nadella",
+    "url": "http://www.caribbeanherald.com/news/279515803/businesses-may-have-only-minutes-to-patch-vulnerabilities-as-ai-accelerates-cyberattacks-nadella",
+    "outlet": "caribbeanherald.com"
+   }
+  ]
  },
  "x": null,
- "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
- ]
+ "problems": []
 };
