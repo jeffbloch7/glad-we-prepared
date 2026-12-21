@@ -1,6 +1,6 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-21T00:55Z",
+ "updated": "2026-12-21T01:06Z",
  "news": [
   {
    "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
@@ -661,19 +661,10 @@ window.GWP_NEWS = {
     "v": 0.12247
    }
   ],
-  "headlines": [
-   {
-    "title": "AI Impersonation Scam Targets Cuban-American Immigration Lawyer, Steals Nearly $10, 000",
-    "url": "https://www.cubaheadlines.com/articles/348748",
-    "outlet": "cubaheadlines.com"
-   },
-   {
-    "title": "No holiday from hacks as cyber attacks hobble retailers",
-    "url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-    "outlet": "portnews.com.au"
-   }
-  ]
+  "headlines": []
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT headlines: HTTP Error 429: Too Many Requests"
+ ]
 };
