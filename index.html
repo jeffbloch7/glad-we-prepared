@@ -56,7 +56,7 @@
 <li><a href="guides/disaster-while-traveling.html">If disaster strikes while you are traveling</a></li>
 </ul>
 <!-- gwp-guides:end -->
-<p><a href="about.html">About</a> · <a href="privacy.html">Privacy</a></p>
+<p><a href="answers/index.html">Quick answers</a> · <a href="checklists/index.html">Printable checklists</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></p>
 </div></noscript></div>
   <script src="news-data.js?v=1" defer></script>
   <script src="news-badge.js?v=1" defer></script>
@@ -387,6 +387,7 @@
 <div class="gwp-noprint" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start">
 <span style="font-size: 15px; font-weight: 800; color: #1E8C57; min-height: 44px; display: inline-flex; align-items: center">{{ checkDone }} of {{ checkTotal }} done</span>
 <button onClick="{{ printList }}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: none; background: #2F6FDF; color: #FFFFFF; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 #1F55B8">Print checklist</button>
+<a data-href="{{ checkPdf }}" download style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px; text-decoration: none">Download PDF</a>
 <div class="gwp-noprint" style="position: relative">
 <button onClick="{{ shareList.toggle }}" aria-expanded="{{ shareList.expanded }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{ shareList.label }}</button>
 <sc-if value="{{ shareList.open }}" hint-placeholder-val="{{ false }}">
@@ -822,7 +823,7 @@
 </div>
 </div>
 </section>
-<footer style="margin-top: 48px; font-size: 13px; color: #5F6368; line-height: 1.5; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between"><span>General safety information, not professional advice. In an emergency, call 911.</span><nav aria-label="Site" style="font-weight: 700"><a href="guides/index.html">Step-by-step how-tos</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></nav></footer>
+<footer style="margin-top: 48px; font-size: 13px; color: #5F6368; line-height: 1.5; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between"><span>General safety information, not professional advice. In an emergency, call 911.</span><nav aria-label="Site" style="font-weight: 700"><a href="guides/index.html">Step-by-step how-tos</a> · <a href="answers/index.html">Quick answers</a> · <a href="checklists/index.html">Printable checklists</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></nav></footer>
 </main>
 </div>
 
@@ -830,6 +831,7 @@
 <a class="gwp-kit-fab" href="kit.html"><span aria-hidden="true">★</span> Complete Prep Kit</a>
   <script src="faqs.js?v=1"></script>
   <script src="guide-pages.js?v=1"></script>
-  <script src="app.js?v=33"></script>
+  <script src="checklist-pdfs.js?v=1"></script>
+  <script src="app.js?v=34"></script>
 </body>
 </html>

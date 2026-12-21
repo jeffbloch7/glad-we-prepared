@@ -1438,7 +1438,7 @@ class Component extends DCLogic {
       showCost: !!s.showCost, costPressed: s.showCost ? 'true' : 'false', costLabel: s.showCost ? 'Hide cost estimates' : 'Show cost estimates',
       toggleCost: () => this.setState({ showCost: !this.state.showCost }),
       costToggleStyle: 'min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:800;' + (s.showCost ? 'background:#1E8C57;color:#fff;border:2px solid #1E8C57' : 'background:#fff;color:#1E8C57;border:2px solid #BFE3CF'),
-      noActions, checklist, checkDone, checkTotal: checkIds.length, checkNote, foundation, hasFoundation, foundationTitle,
+      noActions, checklist, checkDone, checkTotal: checkIds.length, checkNote, checkPdf: (typeof CHECKLIST_PDFS !== 'undefined' && CHECKLIST_PDFS[curRaw.n]) || 'checklists/index.html', foundation, hasFoundation, foundationTitle,
       saveCode: s.saveCode || '', hasSaveCode: !!s.saveCode, saveMsg: s.saveMsg || '', restoreText: s.restoreText || '',
       makeCode: () => this.setState({ saveCode: window.gwpEncode(this.state), saveMsg: 'Here is your save code. Copy it or download it, and keep it somewhere safe.' }),
       copyCode: () => {

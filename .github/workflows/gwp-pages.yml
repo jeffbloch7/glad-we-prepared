@@ -1,5 +1,6 @@
 # Glad We Prepared: rebuild the one-page guides, sitemap and llms.txt
-# whenever the guide data (app.js) or the builder changes. Free on public repositories.
+# whenever the guide data (app.js, faqs.js, answers.js) or the builder changes,
+# and print the level checklists to PDF. Free on public repositories.
 name: Glad We Prepared guide pages
 
 on:
@@ -9,6 +10,9 @@ on:
       - 'prepared/app.js'
       - 'app.js'
       - 'faqs.js'
+      - 'answers.js'
+      - '.github/scripts/gwp_pdfs.js'
+      - 'guides.css'
       - 'ai-levels.js'
       - '.github/scripts/gwp_pages.js'
   workflow_dispatch:
@@ -23,7 +27,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,6 +35,11 @@ jobs:
           node-version: '20'
       - name: Build guide pages
         run: node .github/scripts/gwp_pages.js
+      - name: Print the checklists to PDF
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+          node .github/scripts/gwp_pdfs.js
       - name: Save if anything changed
         run: |
           git config user.name "Glad We Prepared page builder"

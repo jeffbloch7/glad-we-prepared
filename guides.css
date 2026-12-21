@@ -25,3 +25,42 @@
 .gd-faq h3:first-of-type { margin-top: 4px; }
 .gd-faq p { margin: 0; }
 .gd-h3 { font-size: 17px; margin: 0 0 6px; }
+/* Quick answers */
+.qa-title { font-size: 34px; }
+.qa-answer p { margin: 0; font-size: 19px; line-height: 1.5; }
+.qa-guide .ai-btn { white-space: normal; text-align: left; }
+/* Printable checklists */
+.ck-title span { color: #5F6368; font-weight: 700; font-size: 0.7em; }
+.ck-caution { background: #FBE4E1; border: 2px solid #E8A39B; border-radius: 14px; padding: 10px 14px; font-weight: 700; }
+.ck-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+.ck-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+.ck-group { break-inside: avoid; }
+.ck-group h2 { font-size: 19px; font-weight: 800; margin: 6px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #2F6FDF; }
+.ck-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ck-group li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.4; }
+.ck-box { flex: none; width: 16px; height: 16px; margin-top: 3px; border: 2px solid #1A1A1A; border-radius: 3px; }
+.ck-tag { font-style: normal; font-size: 12px; font-weight: 700; color: #5F6368; background: #EEF1F6; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+.ck-practice { margin-top: 18px; border-top: 1px solid #ECEDEF; padding-top: 8px; break-inside: avoid; }
+.ck-practice h2 { font-size: 17px; margin: 0 0 4px; }
+.ck-practice p { margin: 0; }
+@media (max-width: 600px) { .ck-grid { grid-template-columns: 1fr; } .qa-title { font-size: 28px; } }
+@media print {
+  .ck-actions { display: none !important; }
+  .ck-main { max-width: none; padding: 0; }
+  .ck-title { font-size: 26px; margin: 0 0 6px; }
+  .ck-lead { font-size: 14px; }
+  .ck-group li { font-size: 13px; gap: 8px; }
+  .ck-group h2 { font-size: 15px; }
+  .ck-grid { gap: 8px 22px; }
+  .gwp-kit-fab { display: none !important; }
+  .ck-practice p { font-size: 13px; }
+  .ck-group ul { gap: 5px; }
+  .ck-group li { line-height: 1.3; }
+  .ck-box { width: 13px; height: 13px; margin-top: 1px; }
+  .ck-tag { font-size: 10px; }
+  .ck-practice h2 { font-size: 14px; }
+  .ck-foot { font-size: 10px; margin: 8px 0 0; }
+  .ck-brand { margin: 0; }
+  .gd-main { padding-top: 0 !important; padding-bottom: 0 !important; }
+  main article { margin: 0; }
+}
