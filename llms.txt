@@ -13,6 +13,7 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 - [Stay in touch when phones and internet are down](https://gladweprepared.com/guides/stay-in-touch-when-phones-are-down.html): Text instead of calling, save your battery, and have a backup plan on paper.
 - [Back up your photos and files so ransomware can't take them](https://gladweprepared.com/guides/back-up-files-ransomware.html): One unplugged backup means a hacker, a broken laptop or a lost phone can't take your memories.
 - [Locked out of your email or social media](https://gladweprepared.com/guides/locked-out-of-email-or-social-media.html): Get back in, kick the hacker out, and warn your contacts.
+- [Protect your bank and retirement accounts from hackers](https://gladweprepared.com/guides/protect-bank-accounts-from-hackers.html): FDIC insurance does not cover hacking or scams. Split your banks, turn on alerts, report fast, and know the gaps.
 - [If money is stolen online](https://gladweprepared.com/guides/money-stolen-online-what-to-do.html): Act fast, call whoever moved the money, and report it.
 - [If your identity is stolen](https://gladweprepared.com/guides/identity-stolen-what-to-do.html): Report it, lock your credit, and follow a free recovery plan.
 - [Lock your credit at all 3 credit bureaus](https://gladweprepared.com/guides/freeze-your-credit-all-3-bureaus.html): A free credit freeze stops strangers from opening accounts in your name.
