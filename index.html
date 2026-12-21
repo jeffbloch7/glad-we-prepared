@@ -70,8 +70,8 @@
 <button onClick="{{ shareSite.toggle }}" aria-expanded="{{ shareSite.expanded }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: none; background: #2F6FDF; color: #FFFFFF; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 #1F55B8"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{ shareSite.label }}</button>
 <sc-if value="{{ shareSite.open }}" hint-placeholder-val="{{ false }}">
 <div class="gwp-pop" role="group" aria-label="{{ shareSite.groupLabel }}" style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #F7F9FD; border: 2px solid #DCE6F7; border-radius: 14px; padding: 12px; color: #1A1A1A; position: absolute; right: 0; top: 100%; z-index: 5; width: min(320px, calc(100vw - 48px)); box-shadow: 0 8px 24px rgba(0,0,0,0.12)">
-<a href="{{ shareSite.sms }}" style="{{ shareSite.pill }}">Text message</a>
-<a href="{{ shareSite.mail }}" style="{{ shareSite.pill }}">Email</a>
+<a data-href="{{ shareSite.sms }}" style="{{ shareSite.pill }}">Text message</a>
+<a data-href="{{ shareSite.mail }}" style="{{ shareSite.pill }}">Email</a>
 <button onClick="{{ shareSite.copy }}" style="{{ shareSite.pill }}">{{ shareSite.copyLabel }}</button>
 <sc-if value="{{ shareSite.hasNative }}" hint-placeholder-val="{{ false }}"><button onClick="{{ shareSite.native }}" style="{{ shareSite.pill }}">More apps</button></sc-if>
 <span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F; word-break: break-all">{{ shareSite.msg }}</span>
@@ -111,7 +111,7 @@
 </div>
 <nav id="gwp-plans" tabindex="-1" aria-label="Site areas: PLANS" style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px; max-width: 820px">
 <sc-for list="{{ areas }}" as="ar" hint-placeholder-count="5">
-<sc-if value="{{ ar.isLink }}" hint-placeholder-val="{{ false }}"><a href="{{ ar.href }}" style="{{ ar.style }};text-decoration:none">
+<sc-if value="{{ ar.isLink }}" hint-placeholder-val="{{ false }}"><a data-href="{{ ar.href }}" style="{{ ar.style }};text-decoration:none">
 <span style="{{ ar.iconStyle }}">{{ ar.icon }}</span>
 <span style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; text-align: left"><span style="font-size: 21px; font-weight: 800">{{ ar.name }}</span><span style="font-size: 15px; font-weight: 600; color: #5F6368">{{ ar.blurb }}</span></span>
 <span style="{{ ar.arrowStyle }}" aria-hidden="true">›</span>
@@ -159,7 +159,7 @@
 <sc-if value="{{ g.hasFact }}" hint-placeholder-val="{{ false }}">
 <div style="background: #F1EBFA; border-radius: 12px; padding: 14px 16px; font-size: 15px; line-height: 1.5">
 <div style="font-size: 13px; font-weight: 800; letter-spacing: 0.12em; color: #6B3FA0; margin-bottom: 6px">THIS HAPPENED BEFORE · {{ g.fact.yr }}</div>
-<strong>{{ g.fact.h }}.</strong> {{ g.fact.t }} <a href="{{ g.fact.url }}" style="font-weight: 700">{{ g.fact.src }}</a>
+<strong>{{ g.fact.h }}.</strong> {{ g.fact.t }} <a data-href="{{ g.fact.url }}" style="font-weight: 700">{{ g.fact.src }}</a>
 </div>
 </sc-if>
 <div style="background: #FFF6E5; border: 2px solid #F2B33D; border-radius: 14px; padding: 16px 18px">
@@ -189,21 +189,21 @@
 <sc-for list="{{ g.faq }}" as="qa" hint-placeholder-count="3"><div style="margin: 0 0 10px"><div style="font-weight: 800; font-size: 15px; line-height: 1.4">{{ qa.q }}</div><div style="font-size: 15px; line-height: 1.5; color: #3C4043">{{ qa.a }}</div></div></sc-for>
 </div>
 </sc-if>
-<div style="font-size: 13px; color: #5F6368; line-height: 1.6">Sources: <sc-for list="{{ g.sources }}" as="src" hint-placeholder-count="2"><a href="{{ src.url }}" style="font-weight: 700; margin-right: 12px">{{ src.name }}</a></sc-for></div>
+<div style="font-size: 13px; color: #5F6368; line-height: 1.6">Sources: <sc-for list="{{ g.sources }}" as="src" hint-placeholder-count="2"><a data-href="{{ src.url }}" style="font-weight: 700; margin-right: 12px">{{ src.name }}</a></sc-for></div>
 <div class="gwp-noprint" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start">
 <div class="gwp-noprint" style="position: relative">
 <button onClick="{{ g.share.toggle }}" aria-expanded="{{ g.share.expanded }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: none; background: #2F6FDF; color: #FFFFFF; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 #1F55B8"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{ g.share.label }}</button>
 <sc-if value="{{ g.share.open }}" hint-placeholder-val="{{ false }}">
 <div role="group" aria-label="{{ g.share.groupLabel }}" style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #F7F9FD; border: 2px solid #DCE6F7; border-radius: 14px; padding: 12px; color: #1A1A1A">
-<a href="{{ g.share.sms }}" style="{{ g.share.pill }}">Text message</a>
-<a href="{{ g.share.mail }}" style="{{ g.share.pill }}">Email</a>
+<a data-href="{{ g.share.sms }}" style="{{ g.share.pill }}">Text message</a>
+<a data-href="{{ g.share.mail }}" style="{{ g.share.pill }}">Email</a>
 <button onClick="{{ g.share.copy }}" style="{{ g.share.pill }}">{{ g.share.copyLabel }}</button>
 <sc-if value="{{ g.share.hasNative }}" hint-placeholder-val="{{ false }}"><button onClick="{{ g.share.native }}" style="{{ g.share.pill }}">More apps</button></sc-if>
 <span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F; word-break: break-all">{{ g.share.msg }}</span>
 </div>
 </sc-if>
 </div>
-<sc-if value="{{ g.hasPage }}" hint-placeholder-val="{{ false }}"><a href="{{ g.page }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px; text-decoration: none">Open as its own page</a></sc-if>
+<sc-if value="{{ g.hasPage }}" hint-placeholder-val="{{ false }}"><a data-href="{{ g.page }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px; text-decoration: none">Open as its own page</a></sc-if>
 <button onClick="{{ g.print }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px">Print this guide</button>
 <button onClick="{{ g.toggle }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px">Close</button>
 </div>
@@ -357,7 +357,7 @@
 <span style="{{ t.flagStyle }}">{{ t.flag }}</span>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; flex-grow: 1; color: #1A1A1A">{{ t.text }}</p>
 <sc-if value="{{ t.showCost }}" hint-placeholder-val="{{ false }}"><div style="{{ t.costStyle }}">Cost: {{ t.cost }}</div></sc-if>
-<div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
+<div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a data-href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
 <sc-if value="{{ t.justAdded }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size: 13px; line-height: 1.4; font-weight: 700; color: #17633F; padding-right: 52px">Added to My plan. <button onClick="{{ t.goPlan }}" style="background: none; border: none; padding: 0; color: #1458B8; font-weight: 800; font-size: 13px; text-decoration: underline">See it and send it to yourself</button></div></sc-if>
 <div style="display: flex; gap: 8px; align-items: center">
 <button onClick="{{ t.collect }}" aria-pressed="{{ t.pressed }}" style="{{ t.btnStyle }}">{{ t.btnLabel }}</button>
@@ -387,8 +387,8 @@
 <button onClick="{{ shareList.toggle }}" aria-expanded="{{ shareList.expanded }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #2F6FDF; background: #FFFFFF; color: #2F6FDF; font-weight: 800; font-size: 14px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{ shareList.label }}</button>
 <sc-if value="{{ shareList.open }}" hint-placeholder-val="{{ false }}">
 <div role="group" aria-label="{{ shareList.groupLabel }}" style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #F7F9FD; border: 2px solid #DCE6F7; border-radius: 14px; padding: 12px; color: #1A1A1A">
-<a href="{{ shareList.sms }}" style="{{ shareList.pill }}">Text message</a>
-<a href="{{ shareList.mail }}" style="{{ shareList.pill }}">Email</a>
+<a data-href="{{ shareList.sms }}" style="{{ shareList.pill }}">Text message</a>
+<a data-href="{{ shareList.mail }}" style="{{ shareList.pill }}">Email</a>
 <button onClick="{{ shareList.copy }}" style="{{ shareList.pill }}">{{ shareList.copyLabel }}</button>
 <sc-if value="{{ shareList.hasNative }}" hint-placeholder-val="{{ false }}"><button onClick="{{ shareList.native }}" style="{{ shareList.pill }}">More apps</button></sc-if>
 <span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F; word-break: break-all">{{ shareList.msg }}</span>
@@ -432,8 +432,8 @@
 <button onClick="{{ shareMsg.toggle }}" aria-expanded="{{ shareMsg.expanded }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: none; background: #2F6FDF; color: #FFFFFF; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 #1F55B8"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{ shareMsg.label }}</button>
 <sc-if value="{{ shareMsg.open }}" hint-placeholder-val="{{ false }}">
 <div role="group" aria-label="{{ shareMsg.groupLabel }}" style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #F7F9FD; border: 2px solid #DCE6F7; border-radius: 14px; padding: 12px; color: #1A1A1A">
-<a href="{{ shareMsg.sms }}" style="{{ shareMsg.pill }}">Text message</a>
-<a href="{{ shareMsg.mail }}" style="{{ shareMsg.pill }}">Email</a>
+<a data-href="{{ shareMsg.sms }}" style="{{ shareMsg.pill }}">Text message</a>
+<a data-href="{{ shareMsg.mail }}" style="{{ shareMsg.pill }}">Email</a>
 <button onClick="{{ shareMsg.copy }}" style="{{ shareMsg.pill }}">{{ shareMsg.copyLabel }}</button>
 <sc-if value="{{ shareMsg.hasNative }}" hint-placeholder-val="{{ false }}"><button onClick="{{ shareMsg.native }}" style="{{ shareMsg.pill }}">More apps</button></sc-if>
 <span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F; word-break: break-all">{{ shareMsg.msg }}</span>
@@ -464,8 +464,8 @@
 <sc-if value="{{ hasPlan }}" hint-placeholder-val="{{ false }}">
 <div class="gwp-noprint" style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
 <span style="font-weight: 800; font-size: 15px; margin-right: 4px">Send it to yourself:</span>
-<a href="{{ sendPlan.mail }}" style="{{ sendPlan.mainPill }}">Email my plan</a>
-<a href="{{ sendPlan.sms }}" style="{{ sendPlan.pill }}">Text my plan</a>
+<a data-href="{{ sendPlan.mail }}" style="{{ sendPlan.mainPill }}">Email my plan</a>
+<a data-href="{{ sendPlan.sms }}" style="{{ sendPlan.pill }}">Text my plan</a>
 <button onClick="{{ sendPlan.copy }}" style="{{ sendPlan.pill }}">Copy the list</button>
 <span role="status" aria-live="polite" style="flex-basis: 100%; font-size: 13px; font-weight: 700; color: #17633F">{{ sendPlan.msg }}</span>
 </div>
@@ -546,7 +546,7 @@
 <sc-for list="{{ quotes }}" as="q" hint-placeholder-count="3">
 <figure style="margin: 0; background: #F7F9FD; border-left: 6px solid #0F7C8C; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
 <blockquote style="margin: 0; font-size: 17px; line-height: 1.5; font-weight: 600">"{{ q.text }}"</blockquote>
-<figcaption style="font-size: 13px; line-height: 1.5; color: #5F6368"><strong style="color: #1A1A1A">{{ q.who }}</strong><br><a href="{{ q.url }}" style="font-weight: 700">{{ q.where }}</a></figcaption>
+<figcaption style="font-size: 13px; line-height: 1.5; color: #5F6368"><strong style="color: #1A1A1A">{{ q.who }}</strong><br><a data-href="{{ q.url }}" style="font-weight: 700">{{ q.where }}</a></figcaption>
 </figure>
 </sc-for>
 </div>
@@ -555,7 +555,7 @@
 <p style="margin: 0 0 12px; color: #5F6368; font-size: 15px; line-height: 1.55">Got a suspicious call, text or website? These are the places to check and report.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px">
 <sc-for list="{{ scamLinks }}" as="l" hint-placeholder-count="4">
-<li style="background: #F7F9FD; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.5"><a href="{{ l.url }}" style="font-weight: 800">{{ l.name }}</a><br>{{ l.what }}</li>
+<li style="background: #F7F9FD; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.5"><a data-href="{{ l.url }}" style="font-weight: 800">{{ l.name }}</a><br>{{ l.what }}</li>
 </sc-for>
 </ul>
 </div>
@@ -608,7 +608,7 @@
 <span style="{{ t.flagStyle }}">{{ t.flag }}</span>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; flex-grow: 1; color: #1A1A1A">{{ t.text }}</p>
 <sc-if value="{{ t.showCost }}" hint-placeholder-val="{{ false }}"><div style="{{ t.costStyle }}">Cost: {{ t.cost }}</div></sc-if>
-<div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
+<div style="font-size: 12px; color: #5F6368; padding-right: 48px; min-height: 42px; display: flex; align-items: flex-end"><span>Source: <a data-href="{{ t.url }}" style="font-weight: 700">{{ t.src }}</a></span></div>
 <sc-if value="{{ t.justAdded }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size: 13px; line-height: 1.4; font-weight: 700; color: #17633F; padding-right: 52px">Added to My plan. <button onClick="{{ t.goPlan }}" style="background: none; border: none; padding: 0; color: #1458B8; font-weight: 800; font-size: 13px; text-decoration: underline">See it and send it to yourself</button></div></sc-if>
 <div style="display: flex; gap: 8px; align-items: center">
 <button onClick="{{ t.collect }}" aria-pressed="{{ t.pressed }}" style="{{ t.btnStyle }}">{{ t.btnLabel }}</button>
@@ -713,7 +713,7 @@
 </ul>
 <p style="margin: 0 0 12px"><strong>Time and cost:</strong> {{ k.effort }}</p>
 <p style="margin: 0 0 12px; padding: 10px 14px; border-radius: 10px; background: #FDECEC; border-left: 4px solid #B44A4A"><strong>Stay safe:</strong> {{ k.safety }}</p>
-<p style="margin: 0; font-size: 13px; color: #5F6368">Learn more: <sc-for list="{{ k.links }}" as="ln" hint-placeholder-count="2"><a href="{{ ln.url }}" style="font-weight: 700; margin-right: 12px">{{ ln.name }}</a></sc-for></p>
+<p style="margin: 0; font-size: 13px; color: #5F6368">Learn more: <sc-for list="{{ k.links }}" as="ln" hint-placeholder-count="2"><a data-href="{{ ln.url }}" style="font-weight: 700; margin-right: 12px">{{ ln.name }}</a></sc-for></p>
 </div>
 </sc-if>
 </div>
@@ -760,7 +760,7 @@
 <div style="font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: #6B3FA0">{{ h.yr }}</div>
 <div style="font-weight: 800; font-size: 18px; line-height: 1.3">{{ h.h }}</div>
 <p style="font-size: 14px; line-height: 1.55; margin: 0; flex-grow: 1">{{ h.t }}</p>
-<a href="{{ h.url }}" style="font-size: 13px; font-weight: 700">{{ h.src }}</a>
+<a data-href="{{ h.url }}" style="font-size: 13px; font-weight: 700">{{ h.src }}</a>
 </div>
 </sc-for>
 </div>
@@ -793,7 +793,7 @@
 <div style="font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #5F6368; margin-bottom: 12px">Keep going: more PLANS</div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <sc-for list="{{ areas }}" as="ar" hint-placeholder-count="5">
-<sc-if value="{{ ar.isLink }}" hint-placeholder-val="{{ false }}"><a href="{{ ar.href }}" style="{{ ar.miniStyle }}"><span style="{{ ar.miniIcon }}">{{ ar.icon }}</span>{{ ar.name }}</a></sc-if>
+<sc-if value="{{ ar.isLink }}" hint-placeholder-val="{{ false }}"><a data-href="{{ ar.href }}" style="{{ ar.miniStyle }}"><span style="{{ ar.miniIcon }}">{{ ar.icon }}</span>{{ ar.name }}</a></sc-if>
 <sc-if value="{{ ar.isBtn }}" hint-placeholder-val="{{ true }}"><button onClick="{{ ar.jump }}" aria-current="{{ ar.pressed }}" style="{{ ar.miniStyle }}"><span style="{{ ar.miniIcon }}">{{ ar.icon }}</span>{{ ar.name }}</button></sc-if>
 </sc-for>
 </div>
