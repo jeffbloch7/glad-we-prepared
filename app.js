@@ -94,6 +94,11 @@
         el.removeAttribute('value');
         el.value = val;
         el.__gwpValue = val;
+      } else if (name === 'data-href') {
+        // Template links are written as data-href so search engines never
+        // crawl the raw {{ ... }} text as a page address; filled in as href.
+        el.removeAttribute(name);
+        el.setAttribute('href', val);
       } else {
         el.setAttribute(name, val);
       }
