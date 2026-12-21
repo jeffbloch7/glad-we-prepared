@@ -53,7 +53,8 @@ KINDS = [
         'name': 'cyberattack',
         'query': '(cyberattack OR ransomware OR "data breach" OR hackers)',
         'must': re.compile(r'\b(cyber ?attacks?|cyber-attacks?|ransomware|data breach\w*|breach\w*|hack\w*)\b', re.I),
-        'avoid': re.compile(r'\b(hackathon|life ?hacks?)\b', re.I),
+        # Court cases and settlements are old news, not a fresh attack.
+        'avoid': re.compile(r'\b(hackathon|life ?hacks?|settles?|settlement|lawsuits?|sues|sued|sentenced|pleads?|charged|indicted|convicted|fined)\b', re.I),
     },
     {
         'name': 'tech outage',
