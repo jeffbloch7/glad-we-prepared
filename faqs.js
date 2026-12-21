@@ -47,6 +47,12 @@ const GUIDE_FAQS = {
     ['Should I pay someone to recover my account?', 'No. Never pay someone who offers to "recover" your account. Use only the official recovery pages.'],
     ['If my email was hacked, is my bank at risk?', 'It can be, because hackers use email to reset other passwords. Change your bank passwords too.']
   ],
+  bankhack: [
+    ['Does FDIC insurance cover money stolen by hackers?', 'No. FDIC insurance protects your money if your bank fails. The FDIC says it does not protect against losses due to theft or fraud. For personal accounts, a rule called Regulation E may limit your loss if you report it fast.'],
+    ['How fast do I need to report a hacked bank account?', 'Within 2 business days of finding out, your loss is capped at $50. After that it can be up to $500, and if you don\'t report within 60 days after your statement shows the problem, you could lose everything taken after that.'],
+    ['Are wire transfers and business accounts protected?', 'Not by Regulation E. Bank wires are left out, and the rule covers only personal, family and household accounts, so accounts for a small business, LLC or rental property get none of its federal limits.'],
+    ['Should I keep my money in more than one bank?', 'It helps. Use at least two separate banks, with one local bank or credit union you can visit, and keep only about 30 to 45 days of bill money in everyday checking.']
+  ],
   scammed: [
     ['What should I do first if a scammer took my money?', 'Call the company you paid through right away and ask them to reverse the payment, using the number on your card or in the official app. Then report it at ReportFraud.ftc.gov and ic3.gov.'],
     ['Can I get money back from Zelle, Venmo or a bank transfer?', 'Ask. For a bank transfer or Zelle, call your bank or credit union and ask them to reverse it. For Venmo, Cash App or PayPal, report it in the app and ask for a reversal.'],

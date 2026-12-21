@@ -45,6 +45,7 @@ const SLUGS = {
   tornado: 'tornado-warning-where-to-shelter',
   quake: 'earthquake-what-to-do',
   cash: 'cards-and-atms-not-working',
+  bankhack: 'protect-bank-accounts-from-hackers',
   contact: 'stay-in-touch-when-phones-are-down',
   cool: 'stay-cool-without-air-conditioning',
   smoke: 'wildfire-smoke-protect-your-lungs',

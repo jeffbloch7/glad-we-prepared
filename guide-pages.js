@@ -7,6 +7,7 @@ const GUIDE_PAGES = {
  "contact": "guides/stay-in-touch-when-phones-are-down.html",
  "backup": "guides/back-up-files-ransomware.html",
  "locked": "guides/locked-out-of-email-or-social-media.html",
+ "bankhack": "guides/protect-bank-accounts-from-hackers.html",
  "scammed": "guides/money-stolen-online-what-to-do.html",
  "idtheft": "guides/identity-stolen-what-to-do.html",
  "freeze": "guides/freeze-your-credit-all-3-bureaus.html",
