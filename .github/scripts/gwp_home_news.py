@@ -10,8 +10,8 @@ The home page shows 3 recent, real disruptions, one of each kind:
   3. a power outage (orange lightning card)
 
 For each kind it searches Google News, limited to well-known news outlets,
-and picks the newest story from the last few days whose headline clearly
-matches. It then rewrites only the date, the headline and the link inside
+and picks the newest US story from the last week (2 weeks for power
+outages) whose headline clearly matches. It then rewrites only the date, the headline and the link inside
 that card in index.html (between the home-news markers). The icons and
 styles stay as they are.
 
@@ -70,17 +70,15 @@ KINDS = [
         'avoid': re.compile(r'\b(tv|television|broadcast|media|movie|film|game|album|song|nfl|nba|league|club)\b', re.I),
     },
 ]
-MAX_AGE_DAYS = 4
-# Our readers are mostly in the US, so a US story from the last 2 days wins
-# over a newer story from elsewhere.
-US_DAYS = 2
+# US stories only (Jeff, 2026-12-21), so look back a week for each card.
+MAX_AGE_DAYS = 7
 STATES = ('Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|'
           'Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|'
           'Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|'
           'North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|'
           'South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming')
 US_WORDS = re.compile(r'\b(U\.S\.|US|USA|America\w*|nationwide|' + STATES + r'|Los Angeles|Chicago|Houston|Phoenix|'
-                      r'Atlanta|Seattle|Boston|Dallas|Denver|Miami|Detroit|FAA|FBI|CISA|FEMA|Verizon|AT&T|T-Mobile|'
+                      r'Puerto Rico|Virgin Islands|Guam|Atlanta|Seattle|Boston|Dallas|Denver|Miami|Detroit|FAA|FBI|CISA|FEMA|Verizon|AT&T|T-Mobile|'
                       r'Comcast|Xfinity|Spectrum|Microsoft|Google|Amazon|AWS|Apple|Meta|Cloudflare|PG&E|Duke Energy)\b')
 
 
@@ -130,10 +128,11 @@ def pick(kind, used):
             continue
         item['key'] = key
         matches.append(item)
-    if not matches:
+    # Only stories that clearly happened in the US.
+    us = [i for i in matches if US_WORDS.search(i['title'])]
+    if not us:
         return None
-    us = [i for i in matches if US_WORDS.search(i['title']) and NOW - i['when'] <= dt.timedelta(days=US_DAYS)]
-    best = (us or matches)[0]
+    best = us[0]
     used.add(best['key'])
     return best
 
