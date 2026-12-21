@@ -33,6 +33,43 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 - [Earthquake: what to do during and after](https://gladweprepared.com/guides/earthquake-what-to-do.html): Drop, cover and hold on, then stay safe through aftershocks.
 - [If disaster strikes while you are traveling](https://gladweprepared.com/guides/disaster-while-traveling.html): What to do before you go, in the first hour, and if you are stuck far from home.
 
+## Quick answers
+
+- [Do credit cards and ATMs work during a power outage or cyberattack?](https://gladweprepared.com/answers/do-cards-and-atms-work-in-a-power-outage.html): Often not.
+- [Can I call 911 if my phone says "SOS only" or has no service?](https://gladweprepared.com/answers/can-i-call-911-with-no-cell-service.html): Try 911 anyway.
+- [Does FDIC insurance cover money stolen by hackers?](https://gladweprepared.com/answers/does-fdic-insurance-cover-hacked-bank-accounts.html): No.
+- [My pharmacy was hit by a cyberattack. How do I get my medicine?](https://gladweprepared.com/answers/pharmacy-cyberattack-how-to-get-my-medicine.html): Call ahead before you go, and bring your prescription bottles or prescription numbers.
+- [Someone called offering to fix an app or internet outage. Is it a scam?](https://gladweprepared.com/answers/is-someone-calling-to-fix-an-outage-a-scam.html): Yes, treat it as a scam.
+- [How do I reach my family when phones and internet are down?](https://gladweprepared.com/answers/how-to-reach-family-when-phones-are-down.html): Text instead of calling, keep it short, and check in with one out-of-town contact.
+- [Should I pay if ransomware locks my files?](https://gladweprepared.com/answers/should-i-pay-a-ransomware-demand.html): No.
+- [My email was hacked. What do I do first?](https://gladweprepared.com/answers/email-account-hacked-what-to-do.html): Use the official account recovery page, then change your password and sign out of all devices.
+- [Can I get my money back after a Zelle, Venmo or bank transfer scam?](https://gladweprepared.com/answers/can-i-get-money-back-from-zelle-or-venmo-scam.html): Ask right away.
+- [What is the first thing to do if my identity is stolen?](https://gladweprepared.com/answers/identity-stolen-first-step.html): Report it at IdentityTheft.gov.
+- [How do I freeze my credit, and is it free?](https://gladweprepared.com/answers/how-to-freeze-your-credit-for-free.html): Yes, it is free to place and to lift, and it does not hurt your credit score.
+- [How do I download Wikipedia to use offline?](https://gladweprepared.com/answers/download-wikipedia-for-offline-use.html): Install the free Kiwix app, open its online library, search "Wikipedia," and pick English and a size that fits your free space.
+- [Is it safe to run my car in the garage to charge my phone?](https://gladweprepared.com/answers/is-it-safe-to-run-car-in-garage-to-charge-phone.html): No.
+- [How far from the house should a generator be?](https://gladweprepared.com/answers/how-far-should-a-generator-be-from-the-house.html): Run a portable generator outdoors only, more than 20 feet from windows, doors and vents, and out of rain and snow.
+- [How long does food stay safe in the fridge without power?](https://gladweprepared.com/answers/how-long-does-food-last-in-fridge-without-power.html): About 4 hours if the door stays closed.
+- [How much bleach do I add to make water safe to drink?](https://gladweprepared.com/answers/how-much-bleach-to-purify-water.html): Add 8 drops of plain, unscented 6% bleach per gallon (6 drops if it is 8.25%).
+- [Is it safe to heat my house with a gas stove or oven?](https://gladweprepared.com/answers/is-it-safe-to-heat-house-with-gas-oven.html): No.
+- [How do I keep insulin cold during a power outage?](https://gladweprepared.com/answers/how-to-keep-insulin-cold-in-power-outage.html): Keep insulin and other refrigerated medicines in a cooler with ice, without letting them freeze.
+- [Can I use a grill or camp stove indoors if I open a window?](https://gladweprepared.com/answers/can-i-use-a-grill-or-camp-stove-indoors.html): No.
+- [Do fans help in extreme heat?](https://gladweprepared.com/answers/do-fans-help-in-extreme-heat.html): Only when it is below 90°F indoors.
+- [Do cloth masks protect against wildfire smoke?](https://gladweprepared.com/answers/do-cloth-masks-protect-from-wildfire-smoke.html): No.
+- [Is it safe to walk into a flooded basement?](https://gladweprepared.com/answers/is-it-safe-to-walk-in-a-flooded-basement.html): Not if the power might be on.
+- [How much moving water can sweep away a car?](https://gladweprepared.com/answers/how-much-water-can-sweep-away-a-car.html): 12 inches of rushing water can carry away most cars, and 6 inches of fast-moving water can knock an adult off their feet.
+- [Where is the safest place in a house during a tornado?](https://gladweprepared.com/answers/safest-place-in-a-house-during-a-tornado.html): A basement, or a small room without windows on the lowest floor, such as a center hallway, bathroom or closet.
+- [Should you stand in a doorway during an earthquake?](https://gladweprepared.com/answers/should-you-stand-in-a-doorway-during-an-earthquake.html): No.
+- [Is a U.S. government evacuation from another country free?](https://gladweprepared.com/answers/is-a-us-government-evacuation-abroad-free.html): No.
+
+## Free printable checklists
+
+- [Level 1 checklist: Weekend ready (3 days)](https://gladweprepared.com/checklists/level-1-3-day-emergency-checklist.html) (PDF: https://gladweprepared.com/checklists/level-1-3-day-emergency-checklist.pdf): A storm or outage knocks out power, cards and ATMs for a few days.
+- [Level 2 checklist: Two weeks steady (2 weeks)](https://gladweprepared.com/checklists/level-2-2-week-emergency-checklist.html) (PDF: https://gladweprepared.com/checklists/level-2-2-week-emergency-checklist.pdf): A regional disaster leaves banks, cards or the internet down for one to two weeks.
+- [Level 3 checklist: Three-month cushion (3 months)](https://gladweprepared.com/checklists/level-3-3-month-emergency-checklist.html) (PDF: https://gladweprepared.com/checklists/level-3-3-month-emergency-checklist.pdf): A job loss, a price spike, or months of patchy store shelves.
+- [Level 4 checklist: Self-reliant home (6 to 12 months)](https://gladweprepared.com/checklists/level-4-6-to-12-month-self-reliance-checklist.html) (PDF: https://gladweprepared.com/checklists/level-4-6-to-12-month-self-reliance-checklist.pdf): A long regional breakdown in food and fuel supply chains.
+- [Level 5 checklist: Collapse planning (1 year +)](https://gladweprepared.com/checklists/level-5-collapse-planning-reading-list.html) (PDF: https://gladweprepared.com/checklists/level-5-collapse-planning-reading-list.pdf): A lasting breakdown of law and order.
+
 ## Other sections
 
 - [All guides by situation](https://gladweprepared.com/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.

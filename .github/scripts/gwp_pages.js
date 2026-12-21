@@ -71,6 +71,13 @@ function loadData() {
   // Common questions per guide live in faqs.js (GUIDE_FAQS), shared with the planner.
   const fp = path.join(ROOT, 'faqs.js');
   data.FAQS = fs.existsSync(fp) ? new Function(fs.readFileSync(fp, 'utf8') + '\n;return GUIDE_FAQS;')() : {};
+  // Quick answers (answers.js): one searched question per page, linked to its guide.
+  const qp = path.join(ROOT, 'answers.js');
+  data.ANSWERS = fs.existsSync(qp) ? new Function(fs.readFileSync(qp, 'utf8') + '\n;return QUICK_ANSWERS;')() : [];
+  // Prepare levels (const L = [...] inside the planner's render code).
+  const ls = src.indexOf('const L = [');
+  const le = ls < 0 ? -1 : src.indexOf('\n    ];', ls);
+  data.LEVELS = ls < 0 || le < 0 ? [] : new Function(src.slice(ls, le + 7) + '\n;return L;')();
   return data;
 }
 
@@ -106,7 +113,7 @@ function head({ title, desc, canonical, depth, type, ld }) {
   <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${up}prepared.css?v=6">
   <link rel="stylesheet" href="${up}ai.css?v=1">
-  <link rel="stylesheet" href="${up}guides.css?v=1">
+  <link rel="stylesheet" href="${up}guides.css?v=2">
   <script type="application/ld+json">${json(ld)}</script>
 </head>
 <body>
@@ -122,7 +129,7 @@ function head({ title, desc, canonical, depth, type, ld }) {
 function foot(depth) {
   const up = depth ? '../' : '';
   return `<footer class="ai-wrap ai-footer gd-foot">
-  <nav aria-label="Site"><a href="${up}index.html">Home</a> · <a href="${up}guides/index.html">Step-by-step how-tos</a> · <a href="${up}ai.html">AI or not AI</a> · <a href="${up}news.html">AI news</a> · <a href="${up}about.html">About</a> · <a href="${up}privacy.html">Privacy</a></nav>
+  <nav aria-label="Site"><a href="${up}index.html">Home</a> · <a href="${up}guides/index.html">Step-by-step how-tos</a> · <a href="${up}answers/index.html">Quick answers</a> · <a href="${up}checklists/index.html">Printable checklists</a> · <a href="${up}ai.html">AI or not AI</a> · <a href="${up}news.html">AI news</a> · <a href="${up}about.html">About</a> · <a href="${up}privacy.html">Privacy</a></nav>
   <p>General safety information, not professional advice. In an emergency, call 911. Small steps. Less worry.</p>
   <p>We never collect or sell your personal data.</p>
 </footer>
@@ -207,6 +214,7 @@ ${faq.length ? `    <section class="ai-card gd-faq" aria-labelledby="faq">
 ${faq.map(([q, a]) => `      <h3>${esc(q)}</h3>
       <p>${esc(a)}</p>`).join('\n')}
     </section>
+` : ''}${data.ANSWERS.some((qa) => qa.guide === g.id) ? `    <p class="ai-small">Quick answer: ${data.ANSWERS.filter((qa) => qa.guide === g.id).map((qa) => `<a href="../answers/${qa.slug}.html">${esc(qa.q)}</a>`).join(' · ')}</p>
 ` : ''}    <section class="ai-card" aria-labelledby="src">
       <h2 id="src">Sources</h2>
       <ul>
@@ -253,10 +261,158 @@ ${groups.map(([name, gs]) => `  <section class="ai-card">
 ` + foot(1);
 }
 
+// ---------- Quick answers ----------
+function answerPage(qa, data, bySlug) {
+  const g = data.GUIDES.find((x) => x.id === qa.guide);
+  const url = `${SITE}/answers/${qa.slug}.html`;
+  const gUrl = `${SITE}/guides/${bySlug[g.id]}.html`;
+  const srcs = g.sources.filter((s) => /^https?:/.test(s[1]));
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'FAQPage', '@id': url + '#faq', url, inLanguage: 'en-US', dateModified: CHECKED_ISO,
+      isPartOf: { '@type': 'WebSite', name: 'Glad We Prepared', url: SITE + '/' },
+      mainEntity: [{ '@type': 'Question', name: qa.q, acceptedAnswer: { '@type': 'Answer', text: qa.a + ' ' + qa.points.join(' '), url } }],
+      citation: srcs.map((s) => ({ '@type': 'CreativeWork', name: s[0], url: s[1] })),
+      relatedLink: gUrl },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Glad We Prepared', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Quick answers', item: SITE + '/answers/' },
+      { '@type': 'ListItem', position: 3, name: qa.q, item: url }] }
+  ] };
+  const more = data.ANSWERS.filter((x) => x.slug !== qa.slug && x.guide !== qa.guide);
+  const pick = [];
+  for (let i = 0; pick.length < 3 && i < more.length; i++) pick.push(more[(data.ANSWERS.indexOf(qa) * 7 + i * 5) % more.length]);
+  const related = [...new Set(pick)];
+  return head({ title: `${qa.q} | Glad We Prepared`, desc: qa.a.length > 155 ? qa.a.slice(0, qa.a.lastIndexOf(' ', 152)) + '...' : qa.a, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main">
+  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Quick answers</a></nav>
+  <article>
+    <p class="ai-kicker">Quick answer</p>
+    <h1 class="gd-title qa-title">${esc(qa.q)}</h1>
+    <section class="gd-now qa-answer" aria-label="Short answer">
+      <p>${esc(qa.a)}</p>
+    </section>
+    <section class="ai-card" aria-labelledby="what">
+      <h2 id="what">What to do</h2>
+      <ul>
+      ${qa.points.map((t) => `<li>${esc(t)}</li>`).join('\n      ')}
+      </ul>
+    </section>
+    <section class="ai-card qa-guide" aria-labelledby="full">
+      <h2 id="full">The full step-by-step guide</h2>
+      <p><a class="ai-btn" href="../guides/${bySlug[g.id]}.html">${esc(g.title)}</a></p>
+      <p class="ai-small">${esc(g.summary)}</p>
+    </section>
+    <section class="ai-card" aria-labelledby="src">
+      <h2 id="src">Sources</h2>
+      <ul>
+      ${srcs.map((s) => `<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('\n      ')}
+      </ul>
+      <p class="ai-small">Facts checked ${CHECKED}. General safety information, not professional advice.</p>
+    </section>
+${related.length ? `    <section class="ai-card" aria-labelledby="more">
+      <h2 id="more">More quick answers</h2>
+      <ul>
+      ${related.map((r) => `<li><a href="${r.slug}.html">${esc(r.q)}</a></li>`).join('\n      ')}
+      </ul>
+    </section>
+` : ''}  </article>
+</main>
+` + foot(1);
+}
+
+function answerIndex(data) {
+  const url = `${SITE}/answers/`;
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Quick answers to common emergency questions', url,
+    hasPart: data.ANSWERS.map((qa) => ({ '@type': 'WebPage', name: qa.q, url: `${SITE}/answers/${qa.slug}.html` })) };
+  return head({ title: 'Quick answers to common emergency questions | Glad We Prepared', desc: `${data.ANSWERS.length} short, sourced answers: cyberattacks, scams, card and phone outages, power outages, storms and more. Each links to a full step-by-step guide.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  <h1 class="gd-title">Quick answers</h1>
+  <p class="ai-lead gd-lead">Short, sourced answers to the questions people search for most when something goes wrong. Each one links to a full step-by-step guide.</p>
+  <section class="ai-card">
+    <ul class="gd-list">
+    ${data.ANSWERS.map((qa) => `<li><a href="${qa.slug}.html">${esc(qa.q)}</a></li>`).join('\n    ')}
+    </ul>
+  </section>
+</main>
+` + foot(1);
+}
+
+// ---------- Printable checklists (HTML here; .github/scripts/gwp_pdfs.js prints each to PDF) ----------
+const CK_TOPICS = [['money', 'Money'], ['comms', 'Communications'], ['food', 'Food and water'], ['family', 'Family check-ins'], ['ai', 'AI-era safety']];
+const CK_SLUGS = { 1: '3-day-emergency-checklist', 2: '2-week-emergency-checklist', 3: '3-month-emergency-checklist', 4: '6-to-12-month-self-reliance-checklist', 5: 'collapse-planning-reading-list' };
+const ckSlug = (l) => `level-${l.n}-` + (CK_SLUGS[l.n] || l.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+const ckNote = (l) => l.flagKey === 'conflict' ? 'Use caution: some tips at this level conflict with historical evidence. Treat it as reading, not a to-do list.'
+  : l.flagKey === 'caution' ? 'Optional: build this level only if it fits your budget, space and interests.' : '';
+
+function checklistPage(l, levels) {
+  const url = `${SITE}/checklists/${ckSlug(l)}.html`;
+  const upTo = levels.slice(0, l.n);
+  const groups = CK_TOPICS.map(([k, label]) => [label, upTo.reduce((a, lv) => a.concat((lv[k] || []).map((t) => [lv.n, t])), [])]).filter((x) => x[1].length);
+  const count = groups.reduce((n, g) => n + g[1].length, 0);
+  const title = `Level ${l.n} checklist: ${l.name} (${l.dur})`;
+  const desc = `A free printable ${l.dur} preparedness checklist: ${count} steps for money, communications, food and water, family and AI-era safety${l.n > 1 ? ', including everything from the earlier levels' : ''}. Download the PDF or print this page.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Article', headline: title, description: desc, url, inLanguage: 'en-US', dateModified: CHECKED_ISO, isAccessibleForFree: true,
+      publisher: { '@type': 'Organization', name: 'Glad We Prepared', url: SITE + '/' },
+      associatedMedia: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: `${SITE}/checklists/${ckSlug(l)}.pdf` } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Glad We Prepared', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Printable checklists', item: SITE + '/checklists/' },
+      { '@type': 'ListItem', position: 3, name: title, item: url }] }
+  ] };
+  const note = ckNote(l);
+  return head({ title: `${title} | Free printable PDF | Glad We Prepared`, desc, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main ck-main">
+  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Printable checklists</a></nav>
+  <article>
+    <p class="ai-kicker ck-brand">Glad We Prepared · Printable checklist</p>
+    <h1 class="gd-title ck-title">Level ${l.n} checklist: ${esc(l.name)} <span>(${esc(l.dur)})</span></h1>
+    <p class="ai-lead gd-lead ck-lead">For when: ${esc(l.scenario)} ${l.n > 1 ? `Includes everything from ${l.n === 2 ? 'Level 1' : 'Levels 1 to ' + (l.n - 1)}, marked, so nothing basic gets skipped.` : 'This is the starting point most experts agree on.'}</p>
+${note ? `    <p class="ck-caution">${esc(note)}</p>\n` : ''}    <p class="ck-actions"><a class="ai-btn" href="${ckSlug(l)}.pdf" download>Download the PDF</a> <button type="button" class="ai-btn ai-btn-o" id="gd-print">Print this page</button></p>
+    <div class="ck-grid">
+${groups.map(([label, items]) => `      <section class="ck-group">
+        <h2>${esc(label)}</h2>
+        <ul>
+        ${items.map(([n, t]) => `<li><span class="ck-box" aria-hidden="true"></span><span>${esc(t)}${n < l.n ? ` <em class="ck-tag">Level ${n}</em>` : ''}</span></li>`).join('\n        ')}
+        </ul>
+      </section>`).join('\n')}
+    </div>
+    <section class="ck-practice">
+      <h2>Practice it</h2>
+      <p>${esc(l.practice)}</p>
+      <p class="ai-small ck-foot">${count} steps. Free from gladweprepared.com, where you can tick these off and find step-by-step how-tos. Based on guidance from ${esc(l.backers)}. Checked ${CHECKED}.</p>
+    </section>
+  </article>
+</main>
+` + foot(1);
+}
+
+function checklistIndex(levels) {
+  const url = `${SITE}/checklists/`;
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free printable emergency preparedness checklists', url,
+    hasPart: levels.map((l) => ({ '@type': 'WebPage', name: `Level ${l.n} checklist: ${l.name}`, url: `${SITE}/checklists/${ckSlug(l)}.html` })) };
+  return head({ title: 'Free printable emergency checklists (PDF) | Glad We Prepared', desc: 'Free printable preparedness checklists from 3 days to a year: money, communications, food and water, family and AI-era safety. PDF, no sign-up.', canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  <h1 class="gd-title">Free printable checklists</h1>
+  <p class="ai-lead gd-lead">One page per level, from a 3-day kit to a year. Each level includes the earlier ones, so nothing basic gets skipped. Print it and take it to the store. No sign-up.</p>
+  <section class="ai-card">
+    <ul class="gd-list">
+    ${levels.map((l) => `<li><a href="${ckSlug(l)}.html">Level ${l.n}: ${esc(l.name)} (${esc(l.dur)})</a> · <a href="${ckSlug(l)}.pdf" download>PDF</a><br><span class="ai-small">${esc(l.scenario)}${ckNote(l) ? ' ' + esc(ckNote(l)) : ''}</span></li>`).join('\n    ')}
+    </ul>
+  </section>
+</main>
+` + foot(1);
+}
+
+function writeDir(dir, pages) {
+  fs.mkdirSync(dir, { recursive: true });
+  const keep = new Set(Object.keys(pages));
+  Object.entries(pages).forEach(([f, html]) => fs.writeFileSync(path.join(dir, f), html));
+  fs.readdirSync(dir).filter((f) => f.endsWith('.html') && !keep.has(f)).forEach((f) => fs.unlinkSync(path.join(dir, f)));
+}
+
 function sitemap(data) {
   const pages = ['', 'guides/', 'kit.html', 'ai.html', 'news.html', 'about.html', 'privacy.html']
     .concat(data.GUIDES.map((g) => `guides/${slugOf(g)}.html`))
-    .concat(data.AI ? ['ai/'].concat(data.AI.levels.map((l) => `ai/${aiSlug(l)}.html`)) : []);
+    .concat(data.AI ? ['ai/'].concat(data.AI.levels.map((l) => `ai/${aiSlug(l)}.html`)) : [])
+    .concat(data.ANSWERS.length ? ['answers/'].concat(data.ANSWERS.map((qa) => `answers/${qa.slug}.html`)) : [])
+    .concat(data.LEVELS.length ? ['checklists/'].concat(data.LEVELS.map((l) => `checklists/${ckSlug(l)}.html`)) : []);
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${p === 'news.html' ? new Date().toISOString().slice(0, 10) : CHECKED_ISO}</lastmod></url>`).join('\n')}
@@ -275,7 +431,15 @@ Each guide opens with a "Do this now" list, then detailed steps, safety warnings
 
 ${data.GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${slugOf(g)}.html): ${g.summary}`).join('\n')}
 
-## Other sections
+${data.ANSWERS.length ? `## Quick answers
+
+${data.ANSWERS.map((qa) => `- [${qa.q}](${SITE}/answers/${qa.slug}.html): ${qa.a.split(/(?<=\.)\s/)[0]}`).join('\n')}
+
+` : ''}${data.LEVELS.length ? `## Free printable checklists
+
+${data.LEVELS.map((l) => `- [Level ${l.n} checklist: ${l.name} (${l.dur})](${SITE}/checklists/${ckSlug(l)}.html) (PDF: ${SITE}/checklists/${ckSlug(l)}.pdf): ${l.scenario}`).join('\n')}
+
+` : ''}## Other sections
 
 - [All guides by situation](${SITE}/guides/): guides grouped by cyberattack, bank, phone or internet outage, scams, power outage, winter storm, tornado, earthquake, hurricane or flood, heat wave, wildfire smoke and travel.
 - [AI or not AI](${SITE}/ai/): a 10-level, both-sides guide to the debate about artificial intelligence, with sourced quotes.
@@ -438,7 +602,7 @@ function aiLevelPage(ai, l) {
       { '@type': 'ListItem', position: 3, name: `Level ${l.n}: ${l.title}`, item: url }] }
   ] };
   return head({ title: `${title} | Glad We Prepared`, desc: l.oneLine, canonical: url, depth: 1, type: 'article', ld })
-    .replace('guides.css?v=1">', 'guides.css?v=1">') + h + foot(1);
+    .replace('guides.css?v=2">', 'guides.css?v=2">') + h + foot(1);
 }
 
 function aiIndex(ai) {
@@ -486,6 +650,19 @@ function main() {
   // Map of guide id -> its page, so the planner can link and share each guide's own page.
   fs.writeFileSync(path.join(ROOT, 'guide-pages.js'), '/* Built by .github/scripts/gwp_pages.js from app.js. Do not edit by hand. */\nconst GUIDE_PAGES = ' +
     JSON.stringify(Object.fromEntries(data.GUIDES.map((g) => [g.id, `guides/${slugOf(g)}.html`])), null, 1) + ';\n');
+  if (data.ANSWERS.length) {
+    const bad = data.ANSWERS.filter((qa) => !bySlug[qa.guide]);
+    if (bad.length) throw new Error('Quick answers point to unknown guides: ' + bad.map((qa) => qa.slug).join(', '));
+    writeDir(path.join(ROOT, 'answers'), Object.assign({ 'index.html': answerIndex(data) },
+      ...data.ANSWERS.map((qa) => ({ [qa.slug + '.html']: answerPage(qa, data, bySlug) }))));
+  }
+  if (data.LEVELS.length) {
+    writeDir(path.join(ROOT, 'checklists'), Object.assign({ 'index.html': checklistIndex(data.LEVELS) },
+      ...data.LEVELS.map((l) => ({ [ckSlug(l) + '.html']: checklistPage(l, data.LEVELS) }))));
+    // Map of level -> PDF, so the planner can offer the download.
+    fs.writeFileSync(path.join(ROOT, 'checklist-pdfs.js'), '/* Built by .github/scripts/gwp_pages.js. Do not edit by hand. */\nconst CHECKLIST_PDFS = ' +
+      JSON.stringify(Object.fromEntries(data.LEVELS.map((l) => [l.n, `checklists/${ckSlug(l)}.pdf`])), null, 1) + ';\n');
+  }
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap(data));
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), llms(data));
   fs.writeFileSync(path.join(ROOT, 'robots.txt'), ROBOTS);
@@ -511,7 +688,7 @@ function main() {
     const ah2 = ah.replace(/(<!-- gwp-ai:start[^>]*-->\n)[\s\S]*?(<!-- gwp-ai:end -->)/, (m, a, b) => a + al + b);
     if (ah2 !== ah) fs.writeFileSync(ap, ah2);
   }
-  console.log(`Built ${data.GUIDES.length} guide pages, ${data.AI ? data.AI.levels.length + ' AI level pages, ' : ''}guides/index.html, sitemap.xml, llms.txt, robots.txt, about.html, privacy.html`);
+  console.log(`Built ${data.GUIDES.length} guide pages, ${data.AI ? data.AI.levels.length + ' AI level pages, ' : ''}${data.ANSWERS.length} quick answers, ${data.LEVELS.length} checklists, guides/index.html, sitemap.xml, llms.txt, robots.txt, about.html, privacy.html`);
 }
 
 main();
