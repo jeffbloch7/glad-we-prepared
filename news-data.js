@@ -1,7 +1,23 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-20T20:27Z",
+ "updated": "2026-12-21T00:55Z",
  "news": [
+  {
+   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+   "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+   "outlet": "The Guardian",
+   "date": "2026-12-20T22:03Z",
+   "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take…",
+   "tag": "AI"
+  },
+  {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-20T21:48Z",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "tag": "AI"
+  },
   {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -139,14 +155,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "‘It’s me but not me’: can AI give good beauty advice?",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-   "outlet": "The Guardian",
-   "date": "2026-12-19T12:00Z",
-   "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following…",
-   "tag": "AI"
-  },
-  {
    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
    "outlet": "Wired",
@@ -216,14 +224,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-18T16:33Z",
    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-18T16:00Z",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
    "tag": "AI"
   },
   {
@@ -414,16 +414,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 60,
+  "score": 67,
   "level": "calm",
-  "day": "2026-12-19",
-  "vsTypical": 1.38,
-  "weekTrend": 2.3,
+  "day": "2026-12-20",
+  "vsTypical": 1.53,
+  "weekTrend": 1.25,
   "history": [
-   {
-    "d": "2026-10-06",
-    "v": 0.03993
-   },
    {
     "d": "2026-10-08",
     "v": 0.0203
@@ -659,6 +655,10 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-19",
     "v": 0.10807
+   },
+   {
+    "d": "2026-12-20",
+    "v": 0.12247
    }
   ],
   "headlines": [
