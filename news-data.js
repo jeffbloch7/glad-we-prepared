@@ -1,7 +1,143 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-21T23:27Z",
+ "updated": "2026-12-22T17:54Z",
  "news": [
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T16:41Z",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "tag": "AI"
+  },
+  {
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "outlet": "The Record",
+   "date": "2026-12-22T16:20Z",
+   "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "tag": "Safety"
+  },
+  {
+   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T16:00Z",
+   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team…",
+   "tag": "AI"
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T15:45Z",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "tag": "AI"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T15:00Z",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI changed work in 2026 – just not how most predicted",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T14:33Z",
+   "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the…",
+   "tag": "AI"
+  },
+  {
+   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T14:00Z",
+   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in…",
+   "tag": "AI"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T13:33Z",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "tag": "AI"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "outlet": "The Verge",
+   "date": "2026-12-22T13:27Z",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "outlet": "The Record",
+   "date": "2026-12-22T12:19Z",
+   "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next…",
+   "tag": "Safety"
+  },
+  {
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T11:00Z",
+   "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T11:00Z",
+   "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…",
+   "tag": "AI"
+  },
+  {
+   "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T11:00Z",
+   "summary": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a…",
+   "tag": "AI"
+  },
+  {
+   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "outlet": "Wired",
+   "date": "2026-12-22T11:00Z",
+   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-22T10:00Z",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
+   "tag": "AI"
+  },
+  {
+   "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+   "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T07:00Z",
+   "summary": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T00:01Z",
+   "summary": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that…",
+   "tag": "AI"
+  },
   {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -55,7 +191,7 @@ window.GWP_NEWS = {
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
    "date": "2026-12-21T20:46Z",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "tag": "Safety"
   },
   {
@@ -91,46 +227,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
-   "outlet": "The Guardian",
-   "date": "2026-12-21T18:25Z",
-   "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding In Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be…",
-   "tag": "AI"
-  },
-  {
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T18:13Z",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T18:05Z",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "tag": "AI"
-  },
-  {
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T17:42Z",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T16:42Z",
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-   "tag": "AI"
-  },
-  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -152,14 +248,6 @@ window.GWP_NEWS = {
    "outlet": "The Verge",
    "date": "2026-12-21T14:00Z",
    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon…",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-   "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-   "outlet": "The Guardian",
-   "date": "2026-12-21T12:35Z",
-   "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs…",
    "tag": "AI"
   },
   {
@@ -203,22 +291,6 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-   "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-   "outlet": "The Guardian",
-   "date": "2026-12-20T22:03Z",
-   "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take…",
-   "tag": "AI"
-  },
-  {
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "outlet": "The Guardian",
-   "date": "2026-12-20T14:00Z",
-   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of…",
-   "tag": "Safety"
-  },
-  {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "outlet": "The Verge",
@@ -235,30 +307,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
-   "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-   "outlet": "The Guardian",
-   "date": "2026-12-20T08:00Z",
-   "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture…",
-   "tag": "Safety"
-  },
-  {
-   "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-   "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-   "outlet": "The Guardian",
-   "date": "2026-12-20T07:00Z",
-   "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and…",
-   "tag": "Safety"
-  },
-  {
-   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-   "outlet": "The Guardian",
-   "date": "2026-12-20T02:27Z",
-   "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on…",
-   "tag": "Safety"
-  },
-  {
    "title": "I asked an AI bot to make my phone calls. Here's what happened",
    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -272,22 +320,6 @@ window.GWP_NEWS = {
    "outlet": "BBC News",
    "date": "2026-12-19T23:05Z",
    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "tag": "AI"
-  },
-  {
-   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "outlet": "The Guardian",
-   "date": "2026-12-19T17:00Z",
-   "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive…",
-   "tag": "Safety"
-  },
-  {
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "outlet": "The Verge",
-   "date": "2026-12-19T15:00Z",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
    "tag": "AI"
   },
   {
@@ -328,14 +360,6 @@ window.GWP_NEWS = {
    "outlet": "Wired",
    "date": "2026-12-18T16:00Z",
    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-   "tag": "AI"
-  },
-  {
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-   "outlet": "Wired",
-   "date": "2026-12-18T12:00Z",
-   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
    "tag": "AI"
   },
   {
@@ -409,14 +433,6 @@ window.GWP_NEWS = {
    "date": "2026-12-14T18:07Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor…",
    "tag": "AI"
-  },
-  {
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-14T10:00Z",
-   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those…",
-   "tag": "AI"
   }
  ],
  "outlets": [
@@ -430,16 +446,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 67,
-  "level": "calm",
-  "day": "2026-12-20",
-  "vsTypical": 1.53,
-  "weekTrend": 1.25,
+  "score": 81,
+  "level": "busy",
+  "day": "2026-12-21",
+  "vsTypical": 2.04,
+  "weekTrend": 1.38,
   "history": [
-   {
-    "d": "2026-10-08",
-    "v": 0.0203
-   },
    {
     "d": "2026-10-10",
     "v": 0.04473
@@ -675,28 +687,42 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-20",
     "v": 0.12247
+   },
+   {
+    "d": "2026-12-21",
+    "v": 0.1714
    }
   ],
   "headlines": [
    {
-    "title": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
-    "url": "http://www.reflector.com/news/national/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/article_3a2681b5-256e-58df-a483-dfd0a6ab6e27.html",
-    "outlet": "reflector.com"
+    "title": "Asia sees US$136. 5 billion in scam losses as gangs increasingly exploit AI – Thailand Business News",
+    "url": "https://www.thailand-business-news.com/finance/340445-asia-sees-us136-5-billion-in-scam-losses-as-gangs-increasingly-exploit-ai",
+    "outlet": "thailand-business-news.com"
    },
    {
-    "title": "AI-powered hacking kits supercharge cyber criminals",
-    "url": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
-    "outlet": "ewn.co.za"
+    "title": "AI-powered cyberattacks spark modern fears prepper are readying for",
+    "url": "https://www.perthnow.com.au/news/technology/ai-powered-cyberattacks-spark-modern-fears-preppers-are-readying-for-c-23324811",
+    "outlet": "perthnow.com.au"
    },
    {
-    "title": "Australia Home Affairs hit by cyber incident as wave of attacks disrupt Woolworths and Aldi",
-    "url": "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
-    "outlet": "fortune.com"
+    "title": "More Tales from the AI Apocalypse Artex Cyberhacking Edition",
+    "url": "https://www.dailykos.com/stories/2026/12/21/800144966/community/more-tales-from-the-ai-apocalypse-cyberhacking-edition/",
+    "outlet": "dailykos.com"
    },
    {
-    "title": "Businesses may have only minutes to patch vulnerabilities as AI accelerates cyberattacks: Nadella",
-    "url": "http://www.caribbeanherald.com/news/279515803/businesses-may-have-only-minutes-to-patch-vulnerabilities-as-ai-accelerates-cyberattacks-nadella",
-    "outlet": "caribbeanherald.com"
+    "title": "Spain traffic authority hit by cyberattack, services disrupted",
+    "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+    "outlet": "aljazeera.com"
+   },
+   {
+    "title": "Shareholders cannot afford to ignore cybersecurity breaches",
+    "url": "https://www.businesstimes.com.sg/opinion-features/shareholders-cannot-afford-ignore-cybersecurity-breaches",
+    "outlet": "businesstimes.com.sg"
+   },
+   {
+    "title": "Cyberattacks disrupt online services at Duke and Carnegie Mellon – NBC Chicago",
+    "url": "https://www.nbcchicago.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/4031685/",
+    "outlet": "nbcchicago.com"
    }
   ]
  },
