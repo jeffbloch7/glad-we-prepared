@@ -115,6 +115,9 @@ function head({ title, desc, canonical, depth, type, ld }) {
   <link rel="stylesheet" href="${up}ai.css?v=1">
   <link rel="stylesheet" href="${up}guides.css?v=2">
   <script type="application/ld+json">${json(ld)}</script>
+  <!-- Anonymous visit counter (GoatCounter, no cookies). The site name is added so all sites can share one account. -->
+  <script>window.goatcounter = { path: function () { return location.host.replace(/^www\\./, '') + location.pathname; } };</script>
+  <script data-goatcounter="https://myassistantready.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="ai-header">
@@ -498,6 +501,7 @@ const PRIVACY = `  <p class="ai-lead gd-lead">Short version: we never collect or
     <ul>
       <li>No accounts and no sign-in.</li>
       <li>No advertising or tracking cookies, and no analytics that follow you around the web.</li>
+      <li>We count page visits with GoatCounter, a simple counter that uses no cookies and stores no personal data. It tells us how many people visited, not who they are.</li>
       <li>We do not sell, rent or share personal information.</li>
     </ul>
   </section>
