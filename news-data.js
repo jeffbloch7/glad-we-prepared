@@ -1,7 +1,47 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-22T17:54Z",
+ "updated": "2026-12-22T21:48Z",
  "news": [
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T21:13Z",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-22T20:43Z",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "tag": "AI"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "outlet": "The Verge",
+   "date": "2026-12-22T19:43Z",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "outlet": "The Guardian",
+   "date": "2026-12-22T18:30Z",
+   "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer”…",
+   "tag": "AI"
+  },
+  {
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "outlet": "Wired",
+   "date": "2026-12-22T18:00Z",
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+   "tag": "AI"
+  },
   {
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -39,7 +79,7 @@ window.GWP_NEWS = {
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "outlet": "TechCrunch",
    "date": "2026-12-22T15:00Z",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "tag": "AI"
   },
   {
@@ -73,14 +113,6 @@ window.GWP_NEWS = {
    "date": "2026-12-22T13:27Z",
    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google…",
    "tag": "AI"
-  },
-  {
-   "title": "AI agents used in hacking campaign targeting US, European defense industries",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-   "outlet": "The Record",
-   "date": "2026-12-22T12:19Z",
-   "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next…",
-   "tag": "Safety"
   },
   {
    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
@@ -128,14 +160,6 @@ window.GWP_NEWS = {
    "outlet": "The Guardian",
    "date": "2026-12-22T07:00Z",
    "summary": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the…",
-   "tag": "AI"
-  },
-  {
-   "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T00:01Z",
-   "summary": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that…",
    "tag": "AI"
   },
   {
@@ -193,22 +217,6 @@ window.GWP_NEWS = {
    "date": "2026-12-21T20:46Z",
    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "tag": "Safety"
-  },
-  {
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T20:14Z",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "tag": "AI"
-  },
-  {
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T19:30Z",
-   "summary": "Pricing will remain the same for both models.",
-   "tag": "AI"
   },
   {
    "title": "Why biologists sense an AI reckoning ahead",
@@ -291,14 +299,6 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "outlet": "The Verge",
-   "date": "2026-12-20T11:59Z",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has…",
-   "tag": "AI"
-  },
-  {
    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
    "outlet": "Wired",
@@ -352,14 +352,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-18T16:33Z",
    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "tag": "AI"
-  },
-  {
-   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-   "outlet": "Wired",
-   "date": "2026-12-18T16:00Z",
-   "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
    "tag": "AI"
   },
   {
@@ -424,14 +416,6 @@ window.GWP_NEWS = {
    "outlet": "MIT Technology Review",
    "date": "2026-12-15T08:24Z",
    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
-   "tag": "AI"
-  },
-  {
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-14T18:07Z",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor…",
    "tag": "AI"
   }
  ],
