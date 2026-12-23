@@ -1,7 +1,103 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-22T21:48Z",
+ "updated": "2026-12-23T17:47Z",
  "news": [
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "outlet": "The Guardian",
+   "date": "2026-12-23T17:14Z",
+   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on…",
+   "tag": "AI"
+  },
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-23T16:43Z",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "tag": "Safety"
+  },
+  {
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "outlet": "The Verge",
+   "date": "2026-12-23T16:07Z",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of…",
+   "tag": "AI"
+  },
+  {
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-23T16:01Z",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "tag": "AI"
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "outlet": "The Verge",
+   "date": "2026-12-23T15:13Z",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude…",
+   "tag": "AI"
+  },
+  {
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "outlet": "The Guardian",
+   "date": "2026-12-23T14:38Z",
+   "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that…",
+   "tag": "AI"
+  },
+  {
+   "title": "Friend’s AI pendant is now $999 per month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "outlet": "The Verge",
+   "date": "2026-12-23T14:03Z",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-23T12:36Z",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "tag": "AI"
+  },
+  {
+   "title": "This $99 phone has a vibe-codable OS",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "outlet": "The Verge",
+   "date": "2026-12-23T10:39Z",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS…",
+   "tag": "AI"
+  },
+  {
+   "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "outlet": "Wired",
+   "date": "2026-12-23T10:30Z",
+   "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "outlet": "The Guardian",
+   "date": "2026-12-23T10:03Z",
+   "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators…",
+   "tag": "AI"
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "outlet": "The Verge",
+   "date": "2026-12-22T22:54Z",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the…",
+   "tag": "AI"
+  },
   {
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -15,7 +111,7 @@ window.GWP_NEWS = {
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "outlet": "TechCrunch",
    "date": "2026-12-22T20:43Z",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "tag": "AI"
   },
   {
@@ -49,14 +145,6 @@ window.GWP_NEWS = {
    "date": "2026-12-22T16:41Z",
    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
    "tag": "AI"
-  },
-  {
-   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-   "outlet": "The Record",
-   "date": "2026-12-22T16:20Z",
-   "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-   "tag": "Safety"
   },
   {
    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
@@ -95,7 +183,7 @@ window.GWP_NEWS = {
    "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
    "outlet": "The Guardian",
    "date": "2026-12-22T14:00Z",
-   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in…",
+   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings…",
    "tag": "AI"
   },
   {
@@ -123,22 +211,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T11:00Z",
-   "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been…",
-   "tag": "AI"
-  },
-  {
-   "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T11:00Z",
-   "summary": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a…",
-   "tag": "AI"
-  },
-  {
    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
    "outlet": "Wired",
@@ -152,22 +224,6 @@ window.GWP_NEWS = {
    "outlet": "MIT Technology Review",
    "date": "2026-12-22T10:00Z",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
-   "tag": "AI"
-  },
-  {
-   "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-   "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T07:00Z",
-   "summary": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the…",
-   "tag": "AI"
-  },
-  {
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "outlet": "The Verge",
-   "date": "2026-12-21T23:05Z",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI…",
    "tag": "AI"
   },
   {
@@ -195,14 +251,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T21:35Z",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "tag": "Safety"
-  },
-  {
    "title": "When AI can outthink us, what still makes humans special?",
    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
    "outlet": "Ars Technica",
@@ -227,14 +275,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "outlet": "The Verge",
-   "date": "2026-12-21T19:00Z",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before…",
-   "tag": "AI"
-  },
-  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -243,35 +283,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "outlet": "The Verge",
-   "date": "2026-12-21T15:00Z",
-   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid…",
-   "tag": "AI"
-  },
-  {
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "outlet": "The Verge",
-   "date": "2026-12-21T14:00Z",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon…",
-   "tag": "AI"
-  },
-  {
    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
    "outlet": "Ars Technica",
    "date": "2026-12-21T12:00Z",
    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "tag": "AI"
-  },
-  {
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "outlet": "The Verge",
-   "date": "2026-12-21T12:00Z",
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most…",
    "tag": "AI"
   },
   {
@@ -289,14 +305,6 @@ window.GWP_NEWS = {
    "date": "2026-12-21T10:45Z",
    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
    "tag": "AI"
-  },
-  {
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "outlet": "The Verge",
-   "date": "2026-12-21T02:03Z",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
-   "tag": "Safety"
   },
   {
    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -320,14 +328,6 @@ window.GWP_NEWS = {
    "outlet": "BBC News",
    "date": "2026-12-19T23:05Z",
    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "tag": "AI"
-  },
-  {
-   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "outlet": "Wired",
-   "date": "2026-12-19T11:00Z",
-   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
    "tag": "AI"
   },
   {
@@ -355,14 +355,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-18T07:06Z",
-   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "tag": "AI"
-  },
-  {
    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
    "outlet": "Ars Technica",
@@ -387,14 +379,6 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-16T18:47Z",
-   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "tag": "AI"
-  },
-  {
    "title": "Modernizing enterprise infrastructure for AI",
    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
    "outlet": "MIT Technology Review",
@@ -409,14 +393,6 @@ window.GWP_NEWS = {
    "date": "2026-12-16T13:00Z",
    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
    "tag": "AI"
-  },
-  {
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-15T08:24Z",
-   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be…",
-   "tag": "AI"
   }
  ],
  "outlets": [
@@ -430,16 +406,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 81,
+  "score": 82,
   "level": "busy",
-  "day": "2026-12-21",
-  "vsTypical": 2.04,
-  "weekTrend": 1.38,
+  "day": "2026-12-22",
+  "vsTypical": 2.03,
+  "weekTrend": 1.14,
   "history": [
-   {
-    "d": "2026-10-10",
-    "v": 0.04473
-   },
    {
     "d": "2026-10-15",
     "v": 0.05203
@@ -675,38 +647,17 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-21",
     "v": 0.1714
+   },
+   {
+    "d": "2026-12-22",
+    "v": 0.1739
    }
   ],
   "headlines": [
    {
-    "title": "Asia sees US$136. 5 billion in scam losses as gangs increasingly exploit AI – Thailand Business News",
-    "url": "https://www.thailand-business-news.com/finance/340445-asia-sees-us136-5-billion-in-scam-losses-as-gangs-increasingly-exploit-ai",
-    "outlet": "thailand-business-news.com"
-   },
-   {
-    "title": "AI-powered cyberattacks spark modern fears prepper are readying for",
-    "url": "https://www.perthnow.com.au/news/technology/ai-powered-cyberattacks-spark-modern-fears-preppers-are-readying-for-c-23324811",
-    "outlet": "perthnow.com.au"
-   },
-   {
-    "title": "More Tales from the AI Apocalypse Artex Cyberhacking Edition",
-    "url": "https://www.dailykos.com/stories/2026/12/21/800144966/community/more-tales-from-the-ai-apocalypse-cyberhacking-edition/",
-    "outlet": "dailykos.com"
-   },
-   {
-    "title": "Spain traffic authority hit by cyberattack, services disrupted",
-    "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-    "outlet": "aljazeera.com"
-   },
-   {
-    "title": "Shareholders cannot afford to ignore cybersecurity breaches",
-    "url": "https://www.businesstimes.com.sg/opinion-features/shareholders-cannot-afford-ignore-cybersecurity-breaches",
-    "outlet": "businesstimes.com.sg"
-   },
-   {
-    "title": "Cyberattacks disrupt online services at Duke and Carnegie Mellon – NBC Chicago",
-    "url": "https://www.nbcchicago.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/4031685/",
-    "outlet": "nbcchicago.com"
+    "title": "Why Recovery Needs the Same Focus as Cyberattack Prevention ( eBook )",
+    "url": "https://www.govinfosecurity.com/whitepapers/recovery-needs-same-focus-as-cyberattack-prevention-ebook-w-16995",
+    "outlet": "govinfosecurity.com"
    }
   ]
  },
