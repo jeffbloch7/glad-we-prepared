@@ -1,7 +1,31 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-23T17:47Z",
+ "updated": "2026-12-23T21:49Z",
  "news": [
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-23T18:51Z",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "tag": "AI"
+  },
+  {
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-23T18:30Z",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "tag": "AI"
+  },
+  {
+   "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+   "outlet": "The Guardian",
+   "date": "2026-12-23T17:56Z",
+   "summary": "Continue reading...",
+   "tag": "Safety"
+  },
   {
    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
@@ -203,14 +227,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T11:00Z",
-   "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients…",
-   "tag": "AI"
-  },
-  {
    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
    "outlet": "Wired",
@@ -233,14 +249,6 @@ window.GWP_NEWS = {
    "date": "2026-12-21T22:46Z",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "tag": "AI"
-  },
-  {
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-21T21:55Z",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "tag": "Safety"
   },
   {
    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -360,14 +368,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-17T21:45Z",
    "summary": "OpenAI canceled plans to unveil the gadget this year.",
-   "tag": "AI"
-  },
-  {
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-17T19:18Z",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
    "tag": "AI"
   },
   {
@@ -662,5 +662,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
