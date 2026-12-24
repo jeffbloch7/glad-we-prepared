@@ -1,13 +1,101 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-23T21:49Z",
+ "updated": "2026-12-24T17:36Z",
  "news": [
+  {
+   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T17:00Z",
+   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI…",
+   "tag": "AI"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-24T16:01Z",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "tag": "AI"
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-24T15:00Z",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "tag": "AI"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "outlet": "The Verge",
+   "date": "2026-12-24T13:08Z",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content…",
+   "tag": "AI"
+  },
+  {
+   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T12:00Z",
+   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are…",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "outlet": "The Verge",
+   "date": "2026-12-24T10:50Z",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "outlet": "MIT Technology Review",
+   "date": "2026-12-24T10:00Z",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+   "tag": "AI"
+  },
+  {
+   "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+   "url": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T09:00Z",
+   "summary": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief…",
+   "tag": "AI"
+  },
+  {
+   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T07:00Z",
+   "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more…",
+   "tag": "Safety"
+  },
+  {
+   "title": "How the Guardian reported 2026 – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T03:00Z",
+   "summary": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner . “There are some green shoots all…",
+   "tag": "AI"
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-23T22:19Z",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "tag": "AI"
+  },
   {
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "outlet": "TechCrunch",
    "date": "2026-12-23T18:51Z",
-   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
    "tag": "AI"
   },
   {
@@ -19,11 +107,19 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-23T18:12Z",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "tag": "AI"
+  },
+  {
    "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
    "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
    "outlet": "The Guardian",
    "date": "2026-12-23T17:56Z",
-   "summary": "Continue reading...",
+   "summary": "Discover and buy more of Ben’s cartoons here Order your own print of this cartoon from the Guardian Print Shop Ben’s latest book, Drawn to the Chaos, is available to order now Continue reading...",
    "tag": "Safety"
   },
   {
@@ -107,14 +203,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "outlet": "The Guardian",
-   "date": "2026-12-23T10:03Z",
-   "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators…",
-   "tag": "AI"
-  },
-  {
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "outlet": "The Verge",
@@ -139,91 +227,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "outlet": "The Verge",
-   "date": "2026-12-22T19:43Z",
-   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even…",
-   "tag": "AI"
-  },
-  {
-   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T18:30Z",
-   "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer”…",
-   "tag": "AI"
-  },
-  {
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
    "outlet": "Wired",
    "date": "2026-12-22T18:00Z",
    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "tag": "AI"
-  },
-  {
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T16:41Z",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "tag": "AI"
-  },
-  {
-   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T16:00Z",
-   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team…",
-   "tag": "AI"
-  },
-  {
-   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T15:45Z",
-   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-   "tag": "AI"
-  },
-  {
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T15:00Z",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI changed work in 2026 – just not how most predicted",
-   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T14:33Z",
-   "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the…",
-   "tag": "AI"
-  },
-  {
-   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-   "outlet": "The Guardian",
-   "date": "2026-12-22T14:00Z",
-   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings…",
-   "tag": "AI"
-  },
-  {
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T13:33Z",
-   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-   "tag": "AI"
-  },
-  {
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "outlet": "The Verge",
-   "date": "2026-12-22T13:27Z",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google…",
    "tag": "AI"
   },
   {
@@ -307,22 +315,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-   "outlet": "Wired",
-   "date": "2026-12-21T10:45Z",
-   "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-   "tag": "AI"
-  },
-  {
-   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-   "outlet": "Wired",
-   "date": "2026-12-20T10:30Z",
-   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-   "tag": "AI"
-  },
-  {
    "title": "I asked an AI bot to make my phone calls. Here's what happened",
    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -377,22 +369,6 @@ window.GWP_NEWS = {
    "date": "2026-12-17T09:40Z",
    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a…",
    "tag": "Safety"
-  },
-  {
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-16T13:30Z",
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key…",
-   "tag": "AI"
-  },
-  {
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-16T13:00Z",
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they…",
-   "tag": "AI"
   }
  ],
  "outlets": [
