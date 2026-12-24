@@ -1,7 +1,39 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-24T17:36Z",
+ "updated": "2026-12-24T21:49Z",
  "news": [
+  {
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T21:41Z",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…",
+   "tag": "AI"
+  },
+  {
+   "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+   "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T19:00Z",
+   "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical…",
+   "tag": "AI"
+  },
+  {
+   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-24T18:55Z",
+   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media…",
+   "tag": "AI"
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "outlet": "The Verge",
+   "date": "2026-12-24T18:00Z",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
+   "tag": "AI"
+  },
   {
    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
    "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
@@ -115,22 +147,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
-   "outlet": "The Guardian",
-   "date": "2026-12-23T17:56Z",
-   "summary": "Discover and buy more of Ben’s cartoons here Order your own print of this cartoon from the Guardian Print Shop Ben’s latest book, Drawn to the Chaos, is available to order now Continue reading...",
-   "tag": "Safety"
-  },
-  {
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "outlet": "The Guardian",
-   "date": "2026-12-23T17:14Z",
-   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on…",
-   "tag": "AI"
-  },
-  {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "outlet": "TechCrunch",
@@ -163,14 +179,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "outlet": "The Guardian",
-   "date": "2026-12-23T14:38Z",
-   "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that…",
-   "tag": "AI"
-  },
-  {
    "title": "Friend’s AI pendant is now $999 per month",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
    "outlet": "The Verge",
@@ -200,14 +208,6 @@ window.GWP_NEWS = {
    "outlet": "Wired",
    "date": "2026-12-23T10:30Z",
    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-   "tag": "AI"
-  },
-  {
-   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "outlet": "The Verge",
-   "date": "2026-12-22T22:54Z",
-   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the…",
    "tag": "AI"
   },
   {
