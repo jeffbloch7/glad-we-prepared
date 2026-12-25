@@ -86,7 +86,11 @@ const slugOf = (g) => SLUGS[g.id] || g.id.toLowerCase().replace(/[^a-z0-9]+/g, '
 const robots = INDEXABLE ? 'index, follow, max-snippet:-1, max-image-preview:large' : 'noindex, nofollow';
 const json = (o) => JSON.stringify(o, null, 1).replace(/</g, '\\u003c');
 
-function head({ title, desc, canonical, depth, type, ld }) {
+// The "you are here" trail under the header: [[name, link], ..., [this page]].
+const crumbBar = (trail) => `<nav class="gwp-crumbs" aria-label="You are here"><ol>${trail.map(([name, href]) =>
+  href ? `<li><a href="${href}">${esc(name)}</a></li>` : `<li><span aria-current="page">${esc(name)}</span></li>`).join('')}</ol></nav>`;
+
+function head({ title, desc, canonical, depth, type, ld, crumbs }) {
   const up = depth ? '../' : '';
   return `<!doctype html>
 <html lang="en">
@@ -111,8 +115,8 @@ function head({ title, desc, canonical, depth, type, ld }) {
   <meta name="twitter:image" content="https://gladweprepared.com/share.png">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${up}prepared.css?v=6">
-  <link rel="stylesheet" href="${up}ai.css?v=1">
+  <link rel="stylesheet" href="${up}prepared.css?v=9">
+  <link rel="stylesheet" href="${up}ai.css?v=2">
   <link rel="stylesheet" href="${up}guides.css?v=2">
   <script type="application/ld+json">${json(ld)}</script>
   <!-- Anonymous visit counter (GoatCounter, no cookies). The site name is added so all sites can share one account. -->
@@ -126,6 +130,7 @@ function head({ title, desc, canonical, depth, type, ld }) {
     <a class="ai-back" href="${up}guides/index.html">All step-by-step how-tos</a>
   </div>
 </header>
+${crumbBar([['Home', up + 'index.html'], ...crumbs])}
 `;
 }
 
@@ -181,8 +186,7 @@ function guidePage(g, data, bySlug) {
   ] };
 
   const list = (items) => items.map((t) => `<li>${esc(t)}</li>`).join('\n      ');
-  return head({ title: `${g.title} | Glad We Prepared`, desc: g.summary, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main">
-  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Step-by-step how-tos</a></nav>
+  return head({ crumbs: [['Step-by-step how-tos', 'index.html'], [g.title]], title: `${g.title} | Glad We Prepared`, desc: g.summary, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main">
   <article>
     <p class="ai-kicker">Step-by-step how-to · ${esc(g.time)}</p>
     <h1 class="gd-title">${esc(g.title)}</h1>
@@ -245,7 +249,7 @@ function guideIndex(data, bySlug) {
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'How-to guides for cyberattacks, tech outages, power outages and storms', url,
     hasPart: data.GUIDES.map((g) => ({ '@type': 'Article', headline: g.title, url: `${SITE}/guides/${slugOf(g)}.html` })) };
   const groups = data.SITS.filter((s) => s[0] !== 'all').map((s) => [s[1], data.GUIDES.filter((g) => g.sits.includes(s[0]))]).filter((x) => x[1].length);
-  return head({ title: 'How-to guides for cyberattacks, outages and storms | Glad We Prepared', desc: `${data.GUIDES.length} short, sourced guides: what to do first, then step by step. Cyberattacks, card, phone and internet outages, scams, power outages, storms and more.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  return head({ crumbs: [['Step-by-step how-tos']], title: 'How-to guides for cyberattacks, outages and storms | Glad We Prepared', desc: `${data.GUIDES.length} short, sourced guides: what to do first, then step by step. Cyberattacks, card, phone and internet outages, scams, power outages, storms and more.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
   <h1 class="gd-title">Step-by-step how-tos: for cyber or natural disasters</h1>
   <p class="ai-lead gd-lead">Each guide starts with what to do right now, then the steps, with sources from the CDC, FEMA, Ready.gov and other official agencies.</p>
   <section class="ai-card">
@@ -285,8 +289,7 @@ function answerPage(qa, data, bySlug) {
   const pick = [];
   for (let i = 0; pick.length < 3 && i < more.length; i++) pick.push(more[(data.ANSWERS.indexOf(qa) * 7 + i * 5) % more.length]);
   const related = [...new Set(pick)];
-  return head({ title: `${qa.q} | Glad We Prepared`, desc: qa.a.length > 155 ? qa.a.slice(0, qa.a.lastIndexOf(' ', 152)) + '...' : qa.a, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main">
-  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Quick answers</a></nav>
+  return head({ crumbs: [['Quick answers', 'index.html'], [qa.q]], title: `${qa.q} | Glad We Prepared`, desc: qa.a.length > 155 ? qa.a.slice(0, qa.a.lastIndexOf(' ', 152)) + '...' : qa.a, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main">
   <article>
     <p class="ai-kicker">Quick answer</p>
     <h1 class="gd-title qa-title">${esc(qa.q)}</h1>
@@ -326,7 +329,7 @@ function answerIndex(data) {
   const url = `${SITE}/answers/`;
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Quick answers to common emergency questions', url,
     hasPart: data.ANSWERS.map((qa) => ({ '@type': 'WebPage', name: qa.q, url: `${SITE}/answers/${qa.slug}.html` })) };
-  return head({ title: 'Quick answers to common emergency questions | Glad We Prepared', desc: `${data.ANSWERS.length} short, sourced answers: cyberattacks, scams, card and phone outages, power outages, storms and more. Each links to a full step-by-step guide.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  return head({ crumbs: [['Quick answers']], title: 'Quick answers to common emergency questions | Glad We Prepared', desc: `${data.ANSWERS.length} short, sourced answers: cyberattacks, scams, card and phone outages, power outages, storms and more. Each links to a full step-by-step guide.`, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
   <h1 class="gd-title">Quick answers</h1>
   <p class="ai-lead gd-lead">Short, sourced answers to the questions people search for most when something goes wrong. Each one links to a full step-by-step guide.</p>
   <section class="ai-card">
@@ -362,8 +365,7 @@ function checklistPage(l, levels) {
       { '@type': 'ListItem', position: 3, name: title, item: url }] }
   ] };
   const note = ckNote(l);
-  return head({ title: `${title} | Free printable PDF | Glad We Prepared`, desc, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main ck-main">
-  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Printable checklists</a></nav>
+  return head({ crumbs: [['Printable checklists', 'index.html'], [`Level ${l.n}: ${l.name}`]], title: `${title} | Free printable PDF | Glad We Prepared`, desc, canonical: url, depth: 1, type: 'article', ld }) + `<main class="ai-wrap gd-main ck-main">
   <article>
     <p class="ai-kicker ck-brand">Glad We Prepared · Printable checklist</p>
     <h1 class="gd-title ck-title">Level ${l.n} checklist: ${esc(l.name)} <span>(${esc(l.dur)})</span></h1>
@@ -391,7 +393,7 @@ function checklistIndex(levels) {
   const url = `${SITE}/checklists/`;
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free printable emergency preparedness checklists', url,
     hasPart: levels.map((l) => ({ '@type': 'WebPage', name: `Level ${l.n} checklist: ${l.name}`, url: `${SITE}/checklists/${ckSlug(l)}.html` })) };
-  return head({ title: 'Free printable emergency checklists (PDF) | Glad We Prepared', desc: 'Free printable preparedness checklists from 3 days to a year: money, communications, food and water, family and AI-era safety. PDF, no sign-up.', canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  return head({ crumbs: [['Printable checklists']], title: 'Free printable emergency checklists (PDF) | Glad We Prepared', desc: 'Free printable preparedness checklists from 3 days to a year: money, communications, food and water, family and AI-era safety. PDF, no sign-up.', canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
   <h1 class="gd-title">Free printable checklists</h1>
   <p class="ai-lead gd-lead">One page per level, from a 3-day kit to a year. Each level includes the earlier ones, so nothing basic gets skipped. Print it and take it to the store. No sign-up.</p>
   <section class="ai-card">
@@ -458,7 +460,7 @@ function simplePage(file, title, desc, h1, body, data) {
   const url = `${SITE}/${file}`;
   const ld = { '@context': 'https://schema.org', '@type': file === 'about.html' ? 'AboutPage' : 'WebPage', name: title, url, description: desc,
     dateModified: CHECKED_ISO, publisher: { '@type': 'Organization', name: 'Glad We Prepared', url: SITE + '/' } };
-  const html = head({ title: `${title} | Glad We Prepared`, desc, canonical: url, depth: 0, ld })
+  const html = head({ crumbs: [[title]], title: `${title} | Glad We Prepared`, desc, canonical: url, depth: 0, ld })
     .replace(/="\.\.\//g, '="') + `<main class="ai-wrap gd-main">
   <h1 class="gd-title">${esc(h1)}</h1>
 ${body}
@@ -542,7 +544,6 @@ function aiLevelPage(ai, l) {
   const url = `${SITE}/ai/${slug}.html`;
   const title = `AI or not AI, Level ${l.n}: ${l.title}`;
   let h = `<main class="ai-wrap gd-main">
-  <nav class="gd-crumbs ai-small" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">AI or not AI</a></nav>
   <article>
   <div class="ai-level-head"><p class="ai-kicker">AI or not AI · Level ${l.n} of 10</p>
   <h1>${esc(l.title)}</h1>
@@ -605,7 +606,7 @@ function aiLevelPage(ai, l) {
       { '@type': 'ListItem', position: 2, name: 'AI or not AI', item: `${SITE}/ai/` },
       { '@type': 'ListItem', position: 3, name: `Level ${l.n}: ${l.title}`, item: url }] }
   ] };
-  return head({ title: `${title} | Glad We Prepared`, desc: l.oneLine, canonical: url, depth: 1, type: 'article', ld })
+  return head({ crumbs: [['AI or not AI', 'index.html'], [`Level ${l.n}: ${l.title}`]], title: `${title} | Glad We Prepared`, desc: l.oneLine, canonical: url, depth: 1, type: 'article', ld })
     .replace('guides.css?v=2">', 'guides.css?v=2">') + h + foot(1);
 }
 
@@ -614,7 +615,7 @@ function aiIndex(ai) {
   const desc = 'A calm, 10-level guide to the AI debate that shows both sides: what AI is, jobs, scams, who controls it, the risks, and the rules being argued over.';
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'AI or not AI: a 10-level guide to the AI debate', url, description: desc,
     hasPart: ai.levels.map((l) => ({ '@type': 'Article', headline: `Level ${l.n}: ${l.title}`, url: `${SITE}/ai/${aiSlug(l)}.html` })) };
-  return head({ title: 'AI or not AI: a 10-level guide to the AI debate | Glad We Prepared', desc, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
+  return head({ crumbs: [['AI or not AI']], title: 'AI or not AI: a 10-level guide to the AI debate | Glad We Prepared', desc, canonical: url, depth: 1, ld }) + `<main class="ai-wrap gd-main">
   <p class="ai-kicker">AI or not AI</p>
   <h1 class="gd-title">A 10-level guide to the AI debate</h1>
   <p class="ai-lead gd-lead">${esc(desc)} Start at Level 1 or jump to what interests you. We present many sides and do not tell you what to think.</p>

@@ -1,6 +1,5 @@
 /* Glad We Prepared: one-page guides, guide list, About and Privacy. Builds on ai.css. */
 .gd-main { max-width: 760px; }
-.gd-crumbs { margin: 0 0 8px; }
 .gd-title { font-size: 40px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin: 4px 0 12px; }
 .gd-lead { margin: 0 0 12px; text-align: left; }
 .gd-sits { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
@@ -18,7 +17,7 @@
 .gd-foot nav { font-weight: 700; margin-bottom: 8px; }
 @media (max-width: 600px) { .gd-title { font-size: 30px; } }
 @media print {
-  .ai-header, .gd-share, .gd-foot, .gd-crumbs { display: none !important; }
+  .ai-header, .gd-share, .gd-foot { display: none !important; }
   .gd-now, .gd-warn, .ai-card { break-inside: avoid; }
 }
 .gd-faq h3 { font-size: 17px; margin: 14px 0 4px; }
