@@ -123,7 +123,14 @@
     var selStart = focusId && active.selectionStart, selEnd = focusId && active.selectionEnd;
     var frag = document.createDocumentFragment();
     kids(tpl, vals, frag);
+    // Keep the same video element across redraws, so it never restarts mid-play.
+    var oldVideo = document.getElementById('gwp-video');
+    var wasPlaying = oldVideo && !oldVideo.paused && !oldVideo.ended;
+    var newVideo = frag.querySelector('#gwp-video');
+    if (oldVideo && newVideo) newVideo.replaceWith(oldVideo);
     root.replaceChildren(frag);
+    if (wasPlaying && oldVideo.isConnected) { var pl = oldVideo.play(); if (pl && pl.catch) pl.catch(function () {}); }
+    syncAddress();
     if (focusId) {
       var again = document.getElementById(focusId);
       if (again) {
@@ -134,6 +141,22 @@
       var next = root.querySelectorAll('button, a, textarea')[focusIdx];
       if (next) next.focus({ preventScroll: true });
     }
+  }
+
+  // Give each section and open guide its own address, so the browser's Back button
+  // steps back through them instead of leaving the site.
+  var lastHash = null, fromAddress = false;
+  function syncAddress() {
+    if (!comp.hashFor) return;
+    var want = comp.hashFor();
+    var changed = lastHash !== null && want !== lastHash;
+    lastHash = want;
+    if (!changed || fromAddress) return;
+    try { history.pushState(null, '', want || location.pathname + location.search); } catch (e) { /* not allowed here */ }
+  }
+  function followAddress() {
+    fromAddress = true;
+    try { comp.openFromHash(location.hash); } finally { fromAddress = false; }
   }
 
   // Jump to a section after switching areas: smooth scroll (unless reduced motion), then move focus there.
@@ -181,8 +204,8 @@
     render();
     // Shared links open the right guide or checklist, e.g. #guide-water or #checklist-2.
     if (comp.openFromHash) {
-      comp.openFromHash(location.hash);
-      window.addEventListener('hashchange', function () { comp.openFromHash(location.hash); });
+      followAddress();
+      window.addEventListener('hashchange', followAddress);
     }
   };
 })();
@@ -223,7 +246,8 @@ const HISTORY = {
 };
 const HISTORY_ORDER = ['sugar', 'embargo', 'northridge', 'chicago', 'blackout', 'tsunami', 'rita', 'joplin', 'maria', 'irma', 'harvey', 'equifax', 'covid', 'texas', 'pipeline', 'jackson', 'smoke', 'change', 'att', 'ascension', 'crowdstrike', 'valencia', 'ic3', 'aws'];
 
-const areaId = (k) => (k === 'howto' ? 'gwp-howto' : 'gwp-area-' + k);
+const areaId = () => 'gwp-section'; // every section opens at its title
+const AREA_HASH = { prep: '#prepare', learn: '#learn', good: '#news', howto: '#howto' };
 
 const SKILLS = [
   { id: 'garden', name: 'Gardening', builds: 'fresh food, a reason to meet neighbors',
@@ -918,7 +942,39 @@ class Component extends DCLogic {
       needs: "Please refill Mom's prescription by phone and check on Aunt Ruth. Next text Friday 6 pm."
     };
   }
+  hashFor() {
+    const s = this.state;
+    if (s.area === 'howto' && s.openGuide) return '#guide-' + s.openGuide;
+    return AREA_HASH[s.area] || '';
+  }
+  goHome(e) {
+    if (e && e.preventDefault) e.preventDefault();
+    this.setState({ area: null, openCat: null, openGuide: null, shareOpen: null });
+    window.scrollTo(0, 0);
+    const c = document.getElementById('gwp-crumbs');
+    if (c) c.focus({ preventScroll: true });
+  }
+  // The "you are here" trail at the top of the page.
+  crumbs(areas, levelName) {
+    const s = this.state;
+    const trail = [['Home', () => this.goHome(), 'index.html']];
+    const here = areas.find((a) => a.here);
+    if (here) trail.push([here.name, () => { this.setState({ openCat: null, openGuide: null, shareOpen: null }); window.gwpGo('gwp-section'); }, AREA_HASH[s.area]]);
+    if (s.area === 'howto' && s.openCat) {
+      const cat = GUIDE_CATS.find((c) => c.k === s.openCat);
+      trail.push([cat.name, () => { this.setState({ openGuide: null, shareOpen: null }); window.gwpGo('gcat-' + cat.k); }, '#howto']);
+      const g = s.openGuide && GUIDES.find((x) => x.id === s.openGuide);
+      if (g) trail.push([g.title, null, '']);
+    }
+    if (s.area === 'prep') trail.push(['Level ' + s.level + ': ' + levelName, null, '']);
+    return trail.map(([name, go, href], i) => {
+      const last = i === trail.length - 1;
+      return { name, href, isLink: !last, isHere: last, cls: i === 2 && !last ? 'gwp-crumb-mid' : '',
+        go: (e) => { e.preventDefault(); go(); } };
+    });
+  }
   openFromHash(hash) {
+    if (!hash) { if (this.state.area) this.goHome(); return; }
     const g = /^#guide-([a-z]+)$/.exec(hash || '');
     if (g && GUIDES.some((x) => x.id === g[1])) {
       this.setState({ area: 'howto', sit: 'all', openCat: catOf(g[1]), openGuide: g[1], shareOpen: null });
@@ -926,7 +982,7 @@ class Component extends DCLogic {
       return;
     }
     const ar = { '#prepare': 'prep', '#learn': 'learn', '#news': 'good', '#howto': 'howto' }[hash || ''];
-    if (ar) { this.setState({ area: ar, shareOpen: null }); window.gwpGo(areaId(ar)); return; }
+    if (ar) { this.setState({ area: ar, openGuide: null, shareOpen: null }); window.gwpGo(areaId(ar)); return; }
     const c = /^#checklist-([1-5])$/.exec(hash || '');
     if (c) {
       this.setState({ area: 'prep', level: Number(c[1]), shareOpen: null });
@@ -953,7 +1009,7 @@ class Component extends DCLogic {
     const areas = A.map((a) => {
       const on = a.k === s.area;
       return { name: a.name, icon: a.icon, blurb: a.blurb, pressed: on ? 'true' : 'false', isLink: !!a.href, isBtn: !a.href, href: a.href || '',
-        pick: () => { const opening = this.state.area !== a.k; this.setState({ area: opening ? a.k : null }); if (opening) window.gwpGo(areaId(a.k)); },
+        pick: () => { this.setState({ area: a.k }); window.gwpGo(areaId(a.k)); },
         jump: () => { this.setState({ area: a.k }); window.gwpGo(areaId(a.k)); },
         here: on, notHere: !on,
         miniStyle: 'display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px 6px 6px;border-radius:999px;text-decoration:none;font-weight:800;font-size:15px;color:#1A1A1A;background:' + (on ? a.tint : '#FFFFFF') + ';border:2px solid ' + (on ? a.color : '#E1E4EA'),
@@ -1420,6 +1476,7 @@ class Component extends DCLogic {
     const scamLinks = SCAM_LINKS.map((l) => Object.assign({ note: false }, l));
     return {
       areas, showHowto: s.area === 'howto', showPrep: s.area === 'prep', showLearn: s.area === 'learn', showGood: s.area === 'good', showPlansBar: !!s.area,
+      isHome: !s.area, here: areas.find((a) => a.here) || areas[0], goHome: (e) => this.goHome(e), crumbs: this.crumbs(areas, cur.name),
       goPrep: () => { this.setState({ area: 'prep' }); window.gwpGo('gwp-levels'); },
       goHowto: () => { this.setState({ area: 'howto' }); window.gwpGo('gwp-guides'); },
       goAiTips: () => { this.setState({ area: 'learn', deckLevel: 'all', deckTopic: 'ai' }); window.gwpGo('gwp-deck'); },

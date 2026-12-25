@@ -1,7 +1,9 @@
 /* AI or not AI: styles. Matches the Glad We Prepared look (Inter, white cards, blue-to-purple accent). */
 body { font-family: Inter, system-ui, sans-serif; color: #1A1A1A; line-height: 1.55; }
 .ai-wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
-.ai-header { background: #fff; border-bottom: 1px solid #ECEDEF; position: sticky; top: 0; z-index: 10; }
+.ai-header { background: #fff; border-bottom: 1px solid #ECEDEF; }
+.ai-sticky { position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 1px solid #ECEDEF; }
+.ai-sticky .gwp-crumbs { position: static; }
 .ai-header-row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 10px; }
 .ai-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: #1A1A1A; text-decoration: none; }
 .ai-logo { width: 30px; height: 30px; border-radius: 9px; background: #1A1A1A; color: #F2B33D; display: flex; align-items: center; justify-content: center; font-size: 16px; }

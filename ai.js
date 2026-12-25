@@ -176,6 +176,13 @@
     document.title = (n ? 'Level ' + n + ': ' + LEVELS[n - 1].title + ' · ' : cur === 'cheat' ? 'Cheat sheet · ' : '') + 'AI or not AI · Glad We Prepared';
     var curPill = document.querySelector('.ai-topnav a[aria-current="page"]');
     if (curPill && curPill.scrollIntoView) curPill.scrollIntoView({ block: 'nearest', inline: 'center' });
+    // "You are here" trail
+    var trail = document.querySelector('#ai-crumbs ol');
+    if (trail) {
+      var page = n ? 'Level ' + n + ': ' + LEVELS[n - 1].title : cur === 'cheat' ? 'Cheat sheet' : '';
+      trail.innerHTML = '<li><a href="index.html">Home</a></li>' + (page ? '<li><a href="#start">AI or not AI</a></li><li><span aria-current="page"></span></li>' : '<li><span aria-current="page">AI or not AI</span></li>');
+      if (page) trail.querySelector('[aria-current]').textContent = page;
+    }
     window.scrollTo(0, 0);
     var t = document.getElementById('ai-title');
     if (t && hash) t.focus({ preventScroll: true });
