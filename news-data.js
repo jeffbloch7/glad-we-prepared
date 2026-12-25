@@ -1,6 +1,6 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-25T17:32Z",
+ "updated": "2026-12-25T21:49Z",
  "news": [
   {
    "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
@@ -337,14 +337,6 @@ window.GWP_NEWS = {
    "date": "2026-12-18T16:33Z",
    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "tag": "AI"
-  },
-  {
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-17T21:45Z",
-   "summary": "OpenAI canceled plans to unveil the gadget this year.",
-   "tag": "AI"
   }
  ],
  "outlets": [
@@ -358,20 +350,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 82,
-  "level": "busy",
-  "day": "2026-12-22",
-  "vsTypical": 2.03,
-  "weekTrend": 1.14,
+  "score": 53,
+  "level": "calm",
+  "day": "2026-12-24",
+  "vsTypical": 1.18,
+  "weekTrend": 0.63,
   "history": [
-   {
-    "d": "2026-10-15",
-    "v": 0.05203
-   },
-   {
-    "d": "2026-10-16",
-    "v": 0.0842
-   },
    {
     "d": "2026-10-17",
     "v": 0.05393
@@ -603,18 +587,20 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-22",
     "v": 0.1739
+   },
+   {
+    "d": "2026-12-23",
+    "v": 0.11867
+   },
+   {
+    "d": "2026-12-24",
+    "v": 0.10117
    }
   ],
-  "headlines": [
-   {
-    "title": "Why Recovery Needs the Same Focus as Cyberattack Prevention ( eBook )",
-    "url": "https://www.govinfosecurity.com/whitepapers/recovery-needs-same-focus-as-cyberattack-prevention-ebook-w-16995",
-    "outlet": "govinfosecurity.com"
-   }
-  ]
+  "headlines": []
  },
  "x": null,
  "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
+  "GDELT headlines: HTTP Error 429: Too Many Requests"
  ]
 };
