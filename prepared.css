@@ -58,6 +58,6 @@ html { scroll-padding-top: 48px; }
 }
 @media print { .gwp-crumbs { display: none !important; } }
 /* Home page title and video. */
-.gwp-h1-main { font-size: 44px; line-height: 1.12; letter-spacing: -0.02em; font-weight: 800; margin: 0 auto 12px; max-width: 760px; color: #1A1A1A; text-wrap: balance; }
+.gwp-h1-main { font-size: 42px; line-height: 1.12; letter-spacing: -0.02em; font-weight: 800; margin: 0 auto 12px; max-width: 900px; color: #1A1A1A; text-wrap: balance; }
 .gwp-video { display: block; width: 100%; max-width: 680px; height: auto; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: 18px; background: #1A1A1A; }
-@media (max-width: 600px) { .gwp-h1-main { font-size: 32px; } }
+@media (max-width: 600px) { .gwp-h1-main { font-size: 30px; } }
