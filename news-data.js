@@ -1,13 +1,61 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-24T21:49Z",
+ "updated": "2026-12-25T17:32Z",
  "news": [
+  {
+   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+   "outlet": "The Guardian",
+   "date": "2026-12-25T17:30Z",
+   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of…",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+   "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+   "outlet": "The Guardian",
+   "date": "2026-12-25T17:26Z",
+   "summary": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism I was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” (…",
+   "tag": "AI"
+  },
+  {
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "outlet": "The Guardian",
+   "date": "2026-12-25T15:10Z",
+   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address…",
+   "tag": "AI"
+  },
+  {
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-25T05:00Z",
+   "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against…",
+   "tag": "AI"
+  },
+  {
+   "title": "Experience: I turned myself into a human chatbot",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+   "outlet": "The Guardian",
+   "date": "2026-12-25T05:00Z",
+   "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for…",
+   "tag": "AI"
+  },
   {
    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
    "outlet": "The Guardian",
-   "date": "2026-12-24T21:41Z",
+   "date": "2026-12-25T00:33Z",
    "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…",
+   "tag": "AI"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-24T22:32Z",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "tag": "AI"
   },
   {
@@ -35,14 +83,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T17:00Z",
-   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI…",
-   "tag": "AI"
-  },
-  {
    "title": "Why tech made us feel insane this year",
    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
    "outlet": "TechCrunch",
@@ -67,14 +107,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T12:00Z",
-   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are…",
-   "tag": "AI"
-  },
-  {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "outlet": "The Verge",
@@ -88,30 +120,6 @@ window.GWP_NEWS = {
    "outlet": "MIT Technology Review",
    "date": "2026-12-24T10:00Z",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
-   "tag": "AI"
-  },
-  {
-   "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
-   "url": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T09:00Z",
-   "summary": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief…",
-   "tag": "AI"
-  },
-  {
-   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T07:00Z",
-   "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more…",
-   "tag": "Safety"
-  },
-  {
-   "title": "How the Guardian reported 2026 – podcast",
-   "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T03:00Z",
-   "summary": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner . “There are some green shoots all…",
    "tag": "AI"
   },
   {
@@ -195,14 +203,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "This $99 phone has a vibe-codable OS",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "outlet": "The Verge",
-   "date": "2026-12-23T10:39Z",
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS…",
-   "tag": "AI"
-  },
-  {
    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "outlet": "Wired",
@@ -216,14 +216,6 @@ window.GWP_NEWS = {
    "outlet": "TechCrunch",
    "date": "2026-12-22T21:13Z",
    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI agents are asking questions about their consciousness",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T20:43Z",
-   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "tag": "AI"
   },
   {
@@ -323,14 +315,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-19T23:05Z",
-   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "tag": "AI"
-  },
-  {
    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
    "outlet": "Ars Technica",
@@ -361,14 +345,6 @@ window.GWP_NEWS = {
    "date": "2026-12-17T21:45Z",
    "summary": "OpenAI canceled plans to unveil the gadget this year.",
    "tag": "AI"
-  },
-  {
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-17T09:40Z",
-   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a…",
-   "tag": "Safety"
   }
  ],
  "outlets": [
