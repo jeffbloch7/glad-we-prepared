@@ -1,7 +1,71 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-25T21:49Z",
+ "updated": "2026-12-26T16:48Z",
  "news": [
+  {
+   "title": "The year the big tech backlash got real",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "outlet": "The Guardian",
+   "date": "2026-12-26T16:00Z",
+   "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in…",
+   "tag": "AI"
+  },
+  {
+   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "outlet": "The Guardian",
+   "date": "2026-12-26T13:00Z",
+   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found…",
+   "tag": "AI"
+  },
+  {
+   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "outlet": "The Guardian",
+   "date": "2026-12-26T11:00Z",
+   "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they…",
+   "tag": "AI"
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "outlet": "Wired",
+   "date": "2026-12-26T10:30Z",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "tag": "AI"
+  },
+  {
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "outlet": "The Guardian",
+   "date": "2026-12-26T08:08Z",
+   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in…",
+   "tag": "AI"
+  },
+  {
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "outlet": "The Guardian",
+   "date": "2026-12-26T08:00Z",
+   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that…",
+   "tag": "AI"
+  },
+  {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-26T00:15Z",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "tag": "AI"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-25T23:25Z",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "tag": "AI"
+  },
   {
    "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
@@ -27,51 +91,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T05:00Z",
-   "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against…",
-   "tag": "AI"
-  },
-  {
-   "title": "Experience: I turned myself into a human chatbot",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T05:00Z",
-   "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for…",
-   "tag": "AI"
-  },
-  {
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T00:33Z",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…",
-   "tag": "AI"
-  },
-  {
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "outlet": "TechCrunch",
    "date": "2026-12-24T22:32Z",
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "tag": "AI"
-  },
-  {
-   "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-   "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T19:00Z",
-   "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical…",
-   "tag": "AI"
-  },
-  {
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-24T18:55Z",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media…",
    "tag": "AI"
   },
   {
@@ -211,14 +235,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-22T21:13Z",
-   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "tag": "AI"
-  },
-  {
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
    "outlet": "Wired",
@@ -307,14 +323,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-20T00:40Z",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "tag": "AI"
-  },
-  {
    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
    "outlet": "Ars Technica",
@@ -328,14 +336,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-18T17:00Z",
    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-   "tag": "AI"
-  },
-  {
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-18T16:33Z",
-   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "tag": "AI"
   }
  ],
@@ -601,6 +601,6 @@ window.GWP_NEWS = {
  },
  "x": null,
  "problems": [
-  "GDELT headlines: HTTP Error 429: Too Many Requests"
+  "GDELT index: HTTP Error 429: Too Many Requests"
  ]
 };
