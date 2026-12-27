@@ -1,7 +1,39 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-26T20:38Z",
+ "updated": "2026-12-27T17:18Z",
  "news": [
+  {
+   "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+   "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+   "outlet": "The Guardian",
+   "date": "2026-12-27T16:03Z",
+   "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI…",
+   "tag": "Safety"
+  },
+  {
+   "title": "AI-generated words and images require human oversight | Letters",
+   "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+   "outlet": "The Guardian",
+   "date": "2026-12-27T16:02Z",
+   "summary": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters ( Signs of the times: how AI tools are taking takeaway posters into the…",
+   "tag": "AI"
+  },
+  {
+   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "outlet": "The Guardian",
+   "date": "2026-12-27T14:00Z",
+   "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people…",
+   "tag": "AI"
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-26T21:30Z",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "tag": "Safety"
+  },
   {
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -72,30 +104,6 @@ window.GWP_NEWS = {
    "outlet": "TechCrunch",
    "date": "2026-12-25T23:25Z",
    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "tag": "AI"
-  },
-  {
-   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T17:30Z",
-   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of…",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-   "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T17:26Z",
-   "summary": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism I was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” (…",
-   "tag": "AI"
-  },
-  {
-   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-   "outlet": "The Guardian",
-   "date": "2026-12-25T15:10Z",
-   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address…",
    "tag": "AI"
   },
   {
@@ -179,14 +187,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-23T18:12Z",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "tag": "AI"
-  },
-  {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "outlet": "The Verge",
@@ -267,14 +267,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "outlet": "Wired",
-   "date": "2026-12-21T21:52Z",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "tag": "AI"
-  },
-  {
    "title": "When AI can outthink us, what still makes humans special?",
    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
    "outlet": "Ars Technica",
@@ -312,22 +304,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2026-12-21T12:00Z",
    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "tag": "AI"
-  },
-  {
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-   "outlet": "Wired",
-   "date": "2026-12-21T12:00Z",
-   "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "tag": "AI"
-  },
-  {
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-18T21:59Z",
-   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "tag": "AI"
   }
  ],
@@ -598,5 +574,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
