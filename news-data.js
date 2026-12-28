@@ -1,7 +1,119 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-27T21:14Z",
+ "updated": "2026-12-28T21:25Z",
  "news": [
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-28T20:33Z",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "tag": "AI"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "outlet": "The Verge",
+   "date": "2026-12-28T15:13Z",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\"…",
+   "tag": "AI"
+  },
+  {
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T14:35Z",
+   "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | Spirals | Episode 1",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T14:00Z",
+   "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm. The Guardian…",
+   "tag": "AI"
+  },
+  {
+   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+   "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T13:41Z",
+   "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
+   "tag": "AI"
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "outlet": "Ars Technica",
+   "date": "2026-12-28T13:00Z",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "tag": "AI"
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "outlet": "The Verge",
+   "date": "2026-12-28T13:00Z",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I…",
+   "tag": "AI"
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "outlet": "The Verge",
+   "date": "2026-12-28T12:30Z",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary…",
+   "tag": "AI"
+  },
+  {
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "outlet": "The Verge",
+   "date": "2026-12-28T12:00Z",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing…",
+   "tag": "AI"
+  },
+  {
+   "title": "Bakers bemoan impossible cake designs inspired by AI",
+   "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T12:00Z",
+   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers…",
+   "tag": "AI"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-28T08:55Z",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T03:00Z",
+   "summary": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian…",
+   "tag": "AI"
+  },
+  {
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "outlet": "The Guardian",
+   "date": "2026-12-28T00:39Z",
+   "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…",
+   "tag": "AI"
+  },
+  {
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "date": "2026-12-28T00:20Z",
+   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "tag": "AI"
+  },
   {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -35,19 +147,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-   "outlet": "The Guardian",
-   "date": "2026-12-27T14:00Z",
-   "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people…",
-   "tag": "AI"
-  },
-  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "outlet": "TechCrunch",
    "date": "2026-12-26T21:30Z",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "tag": "Safety"
   },
   {
@@ -59,51 +163,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "The year the big tech backlash got real",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-   "outlet": "The Guardian",
-   "date": "2026-12-26T16:00Z",
-   "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in…",
-   "tag": "AI"
-  },
-  {
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "outlet": "The Guardian",
-   "date": "2026-12-26T13:00Z",
-   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found…",
-   "tag": "AI"
-  },
-  {
-   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-   "outlet": "The Guardian",
-   "date": "2026-12-26T11:00Z",
-   "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they…",
-   "tag": "AI"
-  },
-  {
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
    "outlet": "Wired",
    "date": "2026-12-26T10:30Z",
    "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "tag": "AI"
-  },
-  {
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "outlet": "The Guardian",
-   "date": "2026-12-26T08:08Z",
-   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in…",
-   "tag": "AI"
-  },
-  {
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "outlet": "The Guardian",
-   "date": "2026-12-26T08:00Z",
-   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that…",
    "tag": "AI"
   },
   {
@@ -136,22 +200,6 @@ window.GWP_NEWS = {
    "outlet": "The Verge",
    "date": "2026-12-24T18:00Z",
    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
-   "tag": "AI"
-  },
-  {
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-24T16:01Z",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "tag": "AI"
-  },
-  {
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-24T15:00Z",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "tag": "AI"
   },
   {
@@ -203,22 +251,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "outlet": "The Verge",
-   "date": "2026-12-23T15:13Z",
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude…",
-   "tag": "AI"
-  },
-  {
-   "title": "Friend’s AI pendant is now $999 per month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "outlet": "The Verge",
-   "date": "2026-12-23T14:03Z",
-   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices…",
-   "tag": "AI"
-  },
-  {
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -232,22 +264,6 @@ window.GWP_NEWS = {
    "outlet": "Wired",
    "date": "2026-12-23T10:30Z",
    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-   "tag": "AI"
-  },
-  {
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "outlet": "Wired",
-   "date": "2026-12-22T18:00Z",
-   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "tag": "AI"
-  },
-  {
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "outlet": "Wired",
-   "date": "2026-12-22T11:00Z",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
    "tag": "AI"
   },
   {
@@ -275,27 +291,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-21T20:46Z",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "tag": "Safety"
-  },
-  {
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "outlet": "MIT Technology Review",
    "date": "2026-12-21T19:26Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
-   "tag": "AI"
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-21T15:54Z",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "tag": "AI"
   },
   {
