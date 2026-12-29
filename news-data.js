@@ -1,7 +1,119 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-29T00:51Z",
+ "updated": "2026-12-29T18:39Z",
  "news": [
+  {
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T18:11Z",
+   "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in…",
+   "tag": "AI"
+  },
+  {
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T17:50Z",
+   "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a…",
+   "tag": "Safety"
+  },
+  {
+   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T17:00Z",
+   "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart…",
+   "tag": "AI"
+  },
+  {
+   "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+   "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T16:29Z",
+   "summary": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Today in tech, we’re…",
+   "tag": "AI"
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-29T16:05Z",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-29T15:45Z",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "tag": "AI"
+  },
+  {
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "outlet": "The Record",
+   "date": "2026-12-29T15:45Z",
+   "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+   "tag": "Safety"
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "outlet": "The Verge",
+   "date": "2026-12-29T13:57Z",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
+   "tag": "AI"
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "outlet": "The Verge",
+   "date": "2026-12-29T13:00Z",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
+   "tag": "AI"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "outlet": "The Verge",
+   "date": "2026-12-29T13:00Z",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
+   "tag": "AI"
+  },
+  {
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T13:00Z",
+   "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "outlet": "The Verge",
+   "date": "2026-12-29T11:11Z",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
+   "tag": "AI"
+  },
+  {
+   "title": "Get Ready for AI in Your Brain",
+   "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+   "outlet": "Wired",
+   "date": "2026-12-29T11:00Z",
+   "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+   "tag": "AI"
+  },
+  {
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T10:09Z",
+   "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment…",
+   "tag": "AI"
+  },
   {
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -51,14 +163,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-   "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T13:41Z",
-   "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
-   "tag": "AI"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "outlet": "Ars Technica",
@@ -91,30 +195,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Bakers bemoan impossible cake designs inspired by AI",
-   "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T12:00Z",
-   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers…",
-   "tag": "AI"
-  },
-  {
-   "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
-   "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T03:00Z",
-   "summary": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian…",
-   "tag": "AI"
-  },
-  {
-   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T00:39Z",
-   "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…",
-   "tag": "AI"
-  },
-  {
    "title": "Indian courts have more than 50 million pending cases - can AI help?",
    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC News",
@@ -139,36 +219,12 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-   "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-   "outlet": "The Guardian",
-   "date": "2026-12-27T16:03Z",
-   "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI…",
-   "tag": "Safety"
-  },
-  {
-   "title": "AI-generated words and images require human oversight | Letters",
-   "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-   "outlet": "The Guardian",
-   "date": "2026-12-27T16:02Z",
-   "summary": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters ( Signs of the times: how AI tools are taking takeaway posters into the…",
-   "tag": "AI"
-  },
-  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "outlet": "TechCrunch",
    "date": "2026-12-26T21:30Z",
    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "tag": "Safety"
-  },
-  {
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-26T18:25Z",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "tag": "AI"
   },
   {
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -184,38 +240,6 @@ window.GWP_NEWS = {
    "outlet": "BBC News",
    "date": "2026-12-26T00:15Z",
    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "tag": "AI"
-  },
-  {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-25T23:25Z",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "tag": "AI"
-  },
-  {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "outlet": "The Verge",
-   "date": "2026-12-24T18:00Z",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
-   "tag": "AI"
-  },
-  {
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "outlet": "The Verge",
-   "date": "2026-12-24T13:08Z",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content…",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "outlet": "The Verge",
-   "date": "2026-12-24T10:50Z",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed…",
    "tag": "AI"
   },
   {
@@ -235,14 +259,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "outlet": "The Verge",
-   "date": "2026-12-23T16:07Z",
-   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of…",
-   "tag": "AI"
-  },
-  {
    "title": "US AI regulations, from principles to (a lack of) actions",
    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
    "outlet": "Ars Technica",
@@ -259,27 +275,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "outlet": "Wired",
-   "date": "2026-12-23T10:30Z",
-   "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-   "tag": "AI"
-  },
-  {
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "outlet": "MIT Technology Review",
    "date": "2026-12-22T10:00Z",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-21T22:46Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "tag": "AI"
   },
   {
@@ -297,14 +297,6 @@ window.GWP_NEWS = {
    "date": "2026-12-21T19:26Z",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
    "tag": "AI"
-  },
-  {
-   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-21T12:00Z",
-   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "tag": "AI"
   }
  ],
  "outlets": [
@@ -318,24 +310,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 53,
+  "score": 47,
   "level": "calm",
-  "day": "2026-12-25",
-  "vsTypical": 1.18,
-  "weekTrend": 0.64,
+  "day": "2026-12-28",
+  "vsTypical": 0.94,
+  "weekTrend": 0.53,
   "history": [
-   {
-    "d": "2026-10-18",
-    "v": 0.05703
-   },
-   {
-    "d": "2026-10-19",
-    "v": 0.0477
-   },
-   {
-    "d": "2026-10-20",
-    "v": 0.05957
-   },
    {
     "d": "2026-10-21",
     "v": 0.0653
@@ -563,18 +543,24 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-25",
     "v": 0.1054
+   },
+   {
+    "d": "2026-12-26",
+    "v": 0.13187
+   },
+   {
+    "d": "2026-12-27",
+    "v": 0.1061
+   },
+   {
+    "d": "2026-12-28",
+    "v": 0.0989
    }
   ],
-  "headlines": [
-   {
-    "title": "Scam alert: 9 global online scams to watch for, according to the UAE Central Bank",
-    "url": "https://www.emirates247.com/uae-guide/scam-alert-9-global-online-scams-to-watch-for-according-to-the-uae-central-bank/9259",
-    "outlet": "emirates247.com"
-   }
-  ]
+  "headlines": []
  },
  "x": null,
  "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
+  "GDELT headlines: HTTP Error 429: Too Many Requests"
  ]
 };
