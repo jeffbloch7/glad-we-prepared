@@ -1,7 +1,31 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-29T18:39Z",
+ "updated": "2026-12-29T22:34Z",
  "news": [
+  {
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T22:09Z",
+   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "outlet": "The Guardian",
+   "date": "2026-12-29T21:57Z",
+   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated…",
+   "tag": "Safety"
+  },
+  {
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "outlet": "The Record",
+   "date": "2026-12-29T19:45Z",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "tag": "AI"
+  },
   {
    "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
    "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
@@ -147,22 +171,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T14:35Z",
-   "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
-   "tag": "AI"
-  },
-  {
-   "title": "Black Box: The Chatbots | Spirals | Episode 1",
-   "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-   "outlet": "The Guardian",
-   "date": "2026-12-28T14:00Z",
-   "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm. The Guardian…",
-   "tag": "AI"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "outlet": "Ars Technica",
@@ -280,22 +288,6 @@ window.GWP_NEWS = {
    "outlet": "MIT Technology Review",
    "date": "2026-12-22T10:00Z",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study…",
-   "tag": "AI"
-  },
-  {
-   "title": "When AI can outthink us, what still makes humans special?",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-21T21:08Z",
-   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-   "tag": "AI"
-  },
-  {
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-21T19:26Z",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes…",
    "tag": "AI"
   }
  ],
