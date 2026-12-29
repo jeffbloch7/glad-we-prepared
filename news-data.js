@@ -1,7 +1,23 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-28T21:25Z",
+ "updated": "2026-12-29T00:51Z",
  "news": [
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-28T22:30Z",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "tag": "Safety"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-28T21:27Z",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "tag": "AI"
+  },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -80,14 +96,6 @@ window.GWP_NEWS = {
    "outlet": "The Guardian",
    "date": "2026-12-28T12:00Z",
    "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers…",
-   "tag": "AI"
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-28T08:55Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
    "tag": "AI"
   },
   {
@@ -184,14 +192,6 @@ window.GWP_NEWS = {
    "outlet": "TechCrunch",
    "date": "2026-12-25T23:25Z",
    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "tag": "AI"
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-24T22:32Z",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "tag": "AI"
   },
   {
