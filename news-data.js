@@ -1,7 +1,15 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-30T18:20Z",
+ "updated": "2026-12-30T22:39Z",
  "news": [
+  {
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "outlet": "The Guardian",
+   "date": "2026-12-30T19:53Z",
+   "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage…",
+   "tag": "AI"
+  },
   {
    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
@@ -57,14 +65,6 @@ window.GWP_NEWS = {
    "date": "2026-12-30T13:00Z",
    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
    "tag": "AI"
-  },
-  {
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "outlet": "The Record",
-   "date": "2026-12-30T13:00Z",
-   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-   "tag": "Safety"
   },
   {
    "title": "The year AI hacked it all",
@@ -131,14 +131,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T08:00Z",
-   "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when…",
-   "tag": "AI"
-  },
-  {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "outlet": "TechCrunch",
@@ -160,14 +152,6 @@ window.GWP_NEWS = {
    "outlet": "The Verge",
    "date": "2026-12-29T22:44Z",
    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
-   "tag": "AI"
-  },
-  {
-   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-   "url": "https://therecord.media/playstation-privacy-policy-ai",
-   "outlet": "The Record",
-   "date": "2026-12-29T19:45Z",
-   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
    "tag": "AI"
   },
   {
@@ -572,14 +556,19 @@ window.GWP_NEWS = {
     "outlet": "businesstoday.in"
    },
    {
+    "title": "Suspected AI hack may have exposed 860, 000 travelers who visited South Korea – NaturalNews. com",
+    "url": "https://www.naturalnews.com/2026-12-30-ai-hack-exposed-travelers-south-korea.html",
+    "outlet": "naturalnews.com"
+   },
+   {
     "title": "$20 million in Asian bank hacks. Slower transfers in 2027?",
     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
     "outlet": "cnbc.com"
    },
    {
     "title": "Banks tighten cyber defences amid wave of year-end attacks",
-    "url": "https://www.aol.com/articles/banks-tighten-cyber-defences-amid-141219000.html",
-    "outlet": "aol.com"
+    "url": "https://bdnews24.com/business/z6ndysbeob",
+    "outlet": "bdnews24.com"
    },
    {
     "title": "Google hacked: Code behind advanced Gemini AI models stolen in Christmas cyberattack",
@@ -587,14 +576,9 @@ window.GWP_NEWS = {
     "outlet": "thenews.com.pk"
    },
    {
-    "title": "Orlando Health cyberattack: MyChart patient portals set to return Thursday amid federal lawsuit",
-    "url": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit",
-    "outlet": "fox13news.com"
-   },
-   {
-    "title": "South Korea says cyberattacks may have exposed foreign traveller immigration records",
-    "url": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records",
-    "outlet": "euronews.com"
+    "title": "Banks tighten cyber defences amid wave of attacks",
+    "url": "https://www.canberratimes.com.au/story/9415522/banks-tighten-cyber-defences-amid-wave-of-attacks/",
+    "outlet": "canberratimes.com.au"
    }
   ]
  },
