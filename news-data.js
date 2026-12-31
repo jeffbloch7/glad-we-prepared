@@ -1,21 +1,93 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-30T22:39Z",
+ "updated": "2026-12-31T18:31Z",
  "news": [
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-31T18:30Z",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T14:00Z",
+   "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to…",
+   "tag": "AI"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "outlet": "The Verge",
+   "date": "2026-12-31T12:00Z",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands…",
+   "tag": "AI"
+  },
+  {
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T12:00Z",
+   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close…",
+   "tag": "AI"
+  },
+  {
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T12:00Z",
+   "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had…",
+   "tag": "AI"
+  },
+  {
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "outlet": "Wired",
+   "date": "2026-12-31T10:30Z",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T06:00Z",
+   "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike…",
+   "tag": "AI"
+  },
+  {
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T05:00Z",
+   "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are…",
+   "tag": "AI"
+  },
+  {
+   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+   "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T05:00Z",
+   "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and…",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+   "outlet": "The Guardian",
+   "date": "2026-12-31T03:00Z",
+   "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to…",
+   "tag": "AI"
+  },
   {
    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
    "outlet": "The Guardian",
    "date": "2026-12-30T19:53Z",
    "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage…",
-   "tag": "AI"
-  },
-  {
-   "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T16:00Z",
-   "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more…",
    "tag": "AI"
   },
   {
@@ -43,22 +115,6 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T14:00Z",
-   "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes…",
-   "tag": "AI"
-  },
-  {
-   "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
-   "url": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T14:00Z",
-   "summary": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is a strange…",
-   "tag": "AI"
-  },
-  {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
    "outlet": "The Verge",
@@ -73,22 +129,6 @@ window.GWP_NEWS = {
    "date": "2026-12-30T12:00Z",
    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came…",
    "tag": "Safety"
-  },
-  {
-   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T12:00Z",
-   "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job…",
-   "tag": "AI"
-  },
-  {
-   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T11:46Z",
-   "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but…",
-   "tag": "AI"
   },
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -113,22 +153,6 @@ window.GWP_NEWS = {
    "date": "2026-12-30T10:47Z",
    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "tag": "Safety"
-  },
-  {
-   "title": "AI agents could be tasked with running disinformation drives, experts warn",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T08:00Z",
-   "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running…",
-   "tag": "AI"
-  },
-  {
-   "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-   "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T08:00Z",
-   "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a…",
-   "tag": "AI"
   },
   {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -187,14 +211,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "outlet": "The Verge",
-   "date": "2026-12-29T13:00Z",
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which…",
-   "tag": "AI"
-  },
-  {
    "title": "Get Ready for AI in Your Brain",
    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
    "outlet": "Wired",
@@ -216,14 +232,6 @@ window.GWP_NEWS = {
    "outlet": "TechCrunch",
    "date": "2026-12-28T21:27Z",
    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "tag": "AI"
-  },
-  {
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-28T20:33Z",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
    "tag": "AI"
   },
   {
@@ -265,30 +273,6 @@ window.GWP_NEWS = {
    "date": "2026-12-24T10:00Z",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
    "tag": "AI"
-  },
-  {
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-23T18:30Z",
-   "summary": "Without good prompts, AI writes too many words too quickly.",
-   "tag": "AI"
-  },
-  {
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "outlet": "Ars Technica",
-   "date": "2026-12-23T16:01Z",
-   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "tag": "AI"
-  },
-  {
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC News",
-   "date": "2026-12-23T12:36Z",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "tag": "AI"
   }
  ],
  "outlets": [
@@ -302,16 +286,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 46,
+  "score": 49,
   "level": "calm",
-  "day": "2026-12-29",
-  "vsTypical": 0.86,
-  "weekTrend": 0.58,
+  "day": "2026-12-30",
+  "vsTypical": 0.97,
+  "weekTrend": 0.93,
   "history": [
-   {
-    "d": "2026-10-22",
-    "v": 0.08553
-   },
    {
     "d": "2026-10-23",
     "v": 0.08013
@@ -547,23 +527,17 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-29",
     "v": 0.091
+   },
+   {
+    "d": "2026-12-30",
+    "v": 0.10253
    }
   ],
   "headlines": [
    {
-    "title": "From deepfakes to dark web leaks: RBI flags three emerging threats to your bank account",
-    "url": "https://www.businesstoday.in/industry/banks/story/from-deepfakes-to-dark-web-leaks-rbi-flags-three-emerging-threats-to-your-bank-account-576493-2026-12-30",
-    "outlet": "businesstoday.in"
-   },
-   {
     "title": "Suspected AI hack may have exposed 860, 000 travelers who visited South Korea – NaturalNews. com",
     "url": "https://www.naturalnews.com/2026-12-30-ai-hack-exposed-travelers-south-korea.html",
     "outlet": "naturalnews.com"
-   },
-   {
-    "title": "$20 million in Asian bank hacks. Slower transfers in 2027?",
-    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-    "outlet": "cnbc.com"
    },
    {
     "title": "Banks tighten cyber defences amid wave of year-end attacks",
@@ -571,14 +545,24 @@ window.GWP_NEWS = {
     "outlet": "bdnews24.com"
    },
    {
-    "title": "Google hacked: Code behind advanced Gemini AI models stolen in Christmas cyberattack",
-    "url": "https://www.thenews.com.pk/latest/1429669-google-hacked-code-behind-advanced-gemini-ai-models-stolen-in-christmas-cyberattack",
-    "outlet": "thenews.com.pk"
+    "title": "No one was ready: AI-powered hacks rattle governments, businesses in 2026",
+    "url": "https://bdnews24.com/technology/z033tsez3i",
+    "outlet": "bdnews24.com"
+   },
+   {
+    "title": "International Business: Banks tighten cyber defences amid wave of year-end attacks",
+    "url": "https://www.gdnonline.com:443/Details/1417289",
+    "outlet": "gdnonline.com"
    },
    {
     "title": "Banks tighten cyber defences amid wave of attacks",
     "url": "https://www.canberratimes.com.au/story/9415522/banks-tighten-cyber-defences-amid-wave-of-attacks/",
     "outlet": "canberratimes.com.au"
+   },
+   {
+    "title": "Rising Cyber Threats Put Sri Lanka Digital Economy Vision to Test-Opinion",
+    "url": "https://www.dailymirror.lk/opinion/Rising-Cyber-Threats-Put-Sri-Lankas-Digital-Economy-Vision-to-Test/172-358386",
+    "outlet": "dailymirror.lk"
    }
   ]
  },
