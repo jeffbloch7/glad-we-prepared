@@ -1,7 +1,15 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-31T18:31Z",
+ "updated": "2026-12-31T22:28Z",
  "news": [
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "outlet": "TechCrunch",
+   "date": "2026-12-31T19:27Z",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "tag": "AI"
+  },
   {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -225,14 +233,6 @@ window.GWP_NEWS = {
    "date": "2026-12-28T22:30Z",
    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
    "tag": "Safety"
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "outlet": "TechCrunch",
-   "date": "2026-12-28T21:27Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "tag": "AI"
   },
   {
    "title": "2026 was the year that AI changed security forever",
@@ -567,5 +567,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
