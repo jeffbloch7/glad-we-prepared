@@ -1,7 +1,15 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2027-01-01T18:47Z",
+ "updated": "2027-01-01T22:32Z",
  "news": [
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "outlet": "The Verge",
+   "date": "2027-01-01T21:08Z",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data…",
+   "tag": "Safety"
+  },
   {
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -203,14 +211,6 @@ window.GWP_NEWS = {
    "tag": "Safety"
   },
   {
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "outlet": "The Verge",
-   "date": "2026-12-29T22:44Z",
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
-   "tag": "AI"
-  },
-  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "outlet": "TechCrunch",
@@ -286,16 +286,12 @@ window.GWP_NEWS = {
   "The Record"
  ],
  "index": {
-  "score": 49,
-  "level": "calm",
-  "day": "2026-12-30",
-  "vsTypical": 0.97,
-  "weekTrend": 0.93,
+  "score": 74,
+  "level": "busy",
+  "day": "2026-12-31",
+  "vsTypical": 1.42,
+  "weekTrend": 0.92,
   "history": [
-   {
-    "d": "2026-10-23",
-    "v": 0.08013
-   },
    {
     "d": "2026-10-24",
     "v": 0.0663
@@ -531,43 +527,45 @@ window.GWP_NEWS = {
    {
     "d": "2026-12-30",
     "v": 0.10253
+   },
+   {
+    "d": "2026-12-31",
+    "v": 0.15093
    }
   ],
   "headlines": [
    {
-    "title": "Suspected AI hack may have exposed 860, 000 travelers who visited South Korea – NaturalNews. com",
-    "url": "https://www.naturalnews.com/2026-12-30-ai-hack-exposed-travelers-south-korea.html",
-    "outlet": "naturalnews.com"
+    "title": "The Year in Cybersecurity: AI, State-Sponsored Cyberwarfare, and the Quantum Computing Revolution",
+    "url": "https://pjmedia.com/julio-rivera/2026/12/31/the-year-in-cybersecurity-ai-state-sponsored-cyberwarfare-and-the-quantum-computing-revolution-n4960972",
+    "outlet": "pjmedia.com"
    },
    {
-    "title": "Banks tighten cyber defences amid wave of year-end attacks",
-    "url": "https://bdnews24.com/business/z6ndysbeob",
-    "outlet": "bdnews24.com"
+    "title": "Haryana to train govt officers in cybersecurity, AI threats and digital fraud prevention",
+    "url": "https://www.tribuneindia.com/news/haryana/haryana-to-train-govt-officers-in-cybersecurity-ai-threats-and-digital-fraud-prevention/",
+    "outlet": "tribuneindia.com"
    },
    {
-    "title": "No one was ready: AI-powered hacks rattle governments, businesses in 2026",
-    "url": "https://bdnews24.com/technology/z033tsez3i",
-    "outlet": "bdnews24.com"
+    "title": "France cyberattacks: France Titres, Parcoursup and major retailers hit",
+    "url": "https://www.connexionfrance.com/news/france-titres-parcoursup-monoprix-sephora-france-sees-more-cyberattacks/838543",
+    "outlet": "connexionfrance.com"
    },
    {
-    "title": "International Business: Banks tighten cyber defences amid wave of year-end attacks",
-    "url": "https://www.gdnonline.com:443/Details/1417289",
-    "outlet": "gdnonline.com"
+    "title": "Alberta diligent on cyberattacks but AI hacking swift and complex: Tech minister",
+    "url": "https://globalnews.ca/news/12211591/alberta-cyberattack-nate-glubish/",
+    "outlet": "globalnews.ca"
    },
    {
-    "title": "Banks tighten cyber defences amid wave of attacks",
-    "url": "https://www.canberratimes.com.au/story/9415522/banks-tighten-cyber-defences-amid-wave-of-attacks/",
-    "outlet": "canberratimes.com.au"
+    "title": "AI-powered scam industry: How a former operative used ChatGPT and Gemini to target vulnerable victims from a Cambodian compound",
+    "url": "https://www.smh.com.au/world/asia/this-man-got-a-copy-of-a-scam-group-s-computer-drive-this-is-what-it-revealed-20270101-p61plg.html",
+    "outlet": "smh.com.au"
    },
    {
-    "title": "Rising Cyber Threats Put Sri Lanka Digital Economy Vision to Test-Opinion",
-    "url": "https://www.dailymirror.lk/opinion/Rising-Cyber-Threats-Put-Sri-Lankas-Digital-Economy-Vision-to-Test/172-358386",
-    "outlet": "dailymirror.lk"
+    "title": "Technology minister says Alberta government moving at speed to strengthen security after cyberattack",
+    "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655",
+    "outlet": "cbc.ca"
    }
   ]
  },
  "x": null,
- "problems": [
-  "GDELT index: HTTP Error 429: Too Many Requests"
- ]
+ "problems": []
 };
