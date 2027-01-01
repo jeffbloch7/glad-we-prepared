@@ -1,7 +1,95 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2026-12-31T22:28Z",
+ "updated": "2027-01-01T18:47Z",
  "news": [
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "outlet": "The Verge",
+   "date": "2027-01-01T16:56Z",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have…",
+   "tag": "Safety"
+  },
+  {
+   "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+   "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T16:13Z",
+   "summary": "Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT scans in asymptomatic patients can detect evidence of…",
+   "tag": "AI"
+  },
+  {
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T15:00Z",
+   "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding…",
+   "tag": "AI"
+  },
+  {
+   "title": "Inside the lobbying war over the US AI laws",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T15:00Z",
+   "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my…",
+   "tag": "AI"
+  },
+  {
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T14:11Z",
+   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause…",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | The Line | Episode 5",
+   "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T14:00Z",
+   "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue…",
+   "tag": "AI"
+  },
+  {
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "outlet": "The Verge",
+   "date": "2027-01-01T13:00Z",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands…",
+   "tag": "Safety"
+  },
+  {
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "outlet": "Ars Technica",
+   "date": "2027-01-01T12:00Z",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "tag": "AI"
+  },
+  {
+   "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T12:00Z",
+   "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly…",
+   "tag": "AI"
+  },
+  {
+   "title": "US school group that educates children using AI prepares to open London branch",
+   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T12:00Z",
+   "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is…",
+   "tag": "AI"
+  },
+  {
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "outlet": "The Guardian",
+   "date": "2027-01-01T06:00Z",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new…",
+   "tag": "AI"
+  },
   {
    "title": "AI is coming up with math that even experts find strange",
    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -19,14 +107,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Black Box: The Chatbots | Life Raft | Episode 4",
-   "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T14:00Z",
-   "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to…",
-   "tag": "AI"
-  },
-  {
    "title": "2026’s biggest power play",
    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "outlet": "The Verge",
@@ -35,67 +115,11 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T12:00Z",
-   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close…",
-   "tag": "AI"
-  },
-  {
-   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T12:00Z",
-   "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had…",
-   "tag": "AI"
-  },
-  {
    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
    "outlet": "Wired",
    "date": "2026-12-31T10:30Z",
    "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T06:00Z",
-   "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike…",
-   "tag": "AI"
-  },
-  {
-   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T05:00Z",
-   "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are…",
-   "tag": "AI"
-  },
-  {
-   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
-   "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T05:00Z",
-   "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and…",
-   "tag": "AI"
-  },
-  {
-   "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
-   "url": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
-   "outlet": "The Guardian",
-   "date": "2026-12-31T03:00Z",
-   "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to…",
-   "tag": "AI"
-  },
-  {
-   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-   "outlet": "The Guardian",
-   "date": "2026-12-30T19:53Z",
-   "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage…",
    "tag": "AI"
   },
   {
@@ -203,22 +227,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "PlayStation has been training AI on your personal data for months",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "outlet": "The Verge",
-   "date": "2026-12-29T13:57Z",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
-   "tag": "AI"
-  },
-  {
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "outlet": "The Verge",
-   "date": "2026-12-29T13:00Z",
-   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
-   "tag": "AI"
-  },
-  {
    "title": "Get Ready for AI in Your Brain",
    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
    "outlet": "Wired",
@@ -264,14 +272,6 @@ window.GWP_NEWS = {
    "outlet": "BBC News",
    "date": "2026-12-26T00:15Z",
    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI is giving people an extreme case of future shock",
-   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "outlet": "MIT Technology Review",
-   "date": "2026-12-24T10:00Z",
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
    "tag": "AI"
   }
  ],
