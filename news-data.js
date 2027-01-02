@@ -1,7 +1,55 @@
 /* Made by .github/scripts/gwp_news.py. Do not edit by hand. */
 window.GWP_NEWS = {
- "updated": "2027-01-01T22:32Z",
+ "updated": "2027-01-02T17:18Z",
  "news": [
+  {
+   "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+   "url": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T14:00Z",
+   "summary": "From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian journalist Michael Safi spends an afternoon at the Double Six ranch…",
+   "tag": "AI"
+  },
+  {
+   "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+   "url": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T13:00Z",
+   "summary": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline Nova is an adorable puppy – and like all good dogs, keeps guard for her owner. She is there to warn them if they are doing something…",
+   "tag": "AI"
+  },
+  {
+   "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T13:00Z",
+   "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes that…",
+   "tag": "AI"
+  },
+  {
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T06:00Z",
+   "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that…",
+   "tag": "Safety"
+  },
+  {
+   "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T05:00Z",
+   "summary": "The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my advice From the White House through the Foreign Office to the European Commission, there is an atmosphere of gloomy resignation as…",
+   "tag": "AI"
+  },
+  {
+   "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Ep 6 – podcast",
+   "url": "https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast",
+   "outlet": "The Guardian",
+   "date": "2027-01-02T03:00Z",
+   "summary": "From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian journalist Michael Safi spends an afternoon at the Double Six ranch…",
+   "tag": "AI"
+  },
   {
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
@@ -35,30 +83,6 @@ window.GWP_NEWS = {
    "tag": "AI"
   },
   {
-   "title": "Inside the lobbying war over the US AI laws",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T15:00Z",
-   "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my…",
-   "tag": "AI"
-  },
-  {
-   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T14:11Z",
-   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause…",
-   "tag": "AI"
-  },
-  {
-   "title": "Black Box: The Chatbots | The Line | Episode 5",
-   "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T14:00Z",
-   "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue…",
-   "tag": "AI"
-  },
-  {
    "title": "Meet the new tech laws of 2027",
    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
    "outlet": "The Verge",
@@ -72,30 +96,6 @@ window.GWP_NEWS = {
    "outlet": "Ars Technica",
    "date": "2027-01-01T12:00Z",
    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-   "tag": "AI"
-  },
-  {
-   "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T12:00Z",
-   "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly…",
-   "tag": "AI"
-  },
-  {
-   "title": "US school group that educates children using AI prepares to open London branch",
-   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T12:00Z",
-   "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is…",
-   "tag": "AI"
-  },
-  {
-   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-   "outlet": "The Guardian",
-   "date": "2027-01-01T06:00Z",
-   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new…",
    "tag": "AI"
   },
   {
@@ -567,5 +567,7 @@ window.GWP_NEWS = {
   ]
  },
  "x": null,
- "problems": []
+ "problems": [
+  "GDELT index: HTTP Error 429: Too Many Requests"
+ ]
 };
